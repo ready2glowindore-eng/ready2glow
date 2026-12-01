@@ -32,7 +32,7 @@ PAGES = [
         "slug": "facial-cleanup-at-home-indore",
         "name": "Facial & Cleanup",
         "title": "Facial & Cleanup at Home in Indore | Ready2Glow",
-        "description": "Facial and cleanup at home for women in Indore – fruit facial, gold facial, D-Tan and deep-cleansing cleanup at your doorstep. Book on WhatsApp.",
+        "description": "Facials, cleanup, bleach, D-Tan and body polishing at home for women in Indore – fruit, gold, O3+ and Korean facials. Book on WhatsApp.",
         "h1": "Facial & Cleanup at Home in Indore",
         "intro": "Get fresh, glowing skin without leaving your home. Our beauticians bring a complete facial kit to your doorstep anywhere in Indore – from a quick deep-cleansing cleanup to a luxurious gold facial before a function.",
         "guide_title": "Which facial is right for you?",
@@ -56,15 +56,15 @@ PAGES = [
         "slug": "waxing-at-home-indore",
         "name": "Waxing",
         "title": "Waxing at Home in Indore – Arms, Legs & Body | Ready2Glow",
-        "description": "Waxing at home for women in Indore: full arms, full legs, underarms and full body waxing. Fresh strips and spatulas every time. Book on WhatsApp.",
+        "description": "Waxing at home for women in Indore – Honey, Rica, Chocolate and peel-off wax for arms, legs, full body, face and bikini. Book on WhatsApp.",
         "h1": "Waxing at Home in Indore",
         "intro": "Smooth, long-lasting results in the privacy of your home. Ready2Glow beauticians carry everything needed for clean, comfortable waxing – so you can skip the parlour queue and book a slot that suits you.",
-        "guide_title": "Waxing services we offer",
+        "guide_title": "Which wax should you choose?",
         "guide": [
-            ("Full Arms Waxing", "Complete arms from wrist to shoulder for smooth, hair-free skin."),
-            ("Full Legs Waxing", "Full legs from ankle to thigh – ideal before holidays and functions."),
-            ("Underarms Waxing", "Quick and hygienic, takes about 10 minutes."),
-            ("Full Body Waxing", "Head-to-toe waxing in a single appointment for completely smooth skin."),
+            ("Honey wax", "The classic, budget-friendly choice for normal skin and regular waxing."),
+            ("Rica wax", "Italian liposoluble wax that grips hair, not skin – less pain and redness, ideal for sensitive skin and underarms."),
+            ("Chocolate / roll-on wax", "A premium, gentle wax with a smooth finish – nice before functions and for tanned skin."),
+            ("Peel-off (stripless) wax", "Hardens and peels away without strips – the gentlest option for the face and bikini area."),
         ],
         "steps": ["Skin cleansed and prepped with powder", "Wax applied in the direction of hair growth", "Strip removed quickly against hair growth", "Soothing post-wax lotion applied"],
         "aftercare": ["Avoid hot showers, saunas and swimming for 24 hours.", "Skip deodorant and perfume on freshly waxed skin for a few hours.", "Wear loose clothing to reduce friction.", "Exfoliate gently after 2–3 days to prevent ingrown hair."],
@@ -310,9 +310,305 @@ GUIDES = {
 }
 
 # --------------------------------------------------------------------------
+# Service menu (tools/services.json is the single source of truth)
+# --------------------------------------------------------------------------
+SERVICES = json.load(open(os.path.join(ROOT, "tools", "services.json"), encoding="utf-8"))
+CATS = SERVICES["categories"]
+CAT_BY_ID = {c["id"]: c for c in CATS}
+PACKAGES = SERVICES["packages"]
+WA_LINK = "https://wa.me/918820369048"
+
+def rupee(n):
+    return "₹" + f"{n:,}"
+
+def img_exists(name):
+    return bool(name) and os.path.exists(os.path.join(ROOT, "images", name))
+
+ITEMS, ITEM_BY_ID, OPTION_BY_ID = [], {}, {}
+for c in CATS:
+    for g in c["groups"]:
+        for it in g["items"]:
+            if it["id"] in ITEM_BY_ID:
+                raise SystemExit(f"services.json: duplicate id {it['id']}")
+            it["cat"], it["group"] = c["id"], g["name"]
+            # image: the item's own photo ("image" also puts it in the home grid), else "thumb", else the group's, else the category's
+            it["img"] = next((x for x in (it.get("image"), it.get("thumb"), g.get("image"), c.get("image")) if img_exists(x)), "cleanup.jpg")
+            if it.get("variants"):
+                it["options"] = [{"id": f'{it["id"]}-{v["key"]}', "label": v["label"], "price": v["price"],
+                                  "name": f'{it["name"]} ({v["label"]})'} for v in it["variants"]]
+                d = next((o for o in it["options"] if o["id"] == f'{it["id"]}-{it.get("default")}'), it["options"][0])
+            else:
+                it["options"] = [{"id": it["id"], "label": "", "price": it["price"], "name": it["name"]}]
+                d = it["options"][0]
+            it["default_opt"] = d
+            it["min_price"] = min(o["price"] for o in it["options"])
+            it["max_price"] = max(o["price"] for o in it["options"])
+            for o in it["options"]:
+                if o["id"] in OPTION_BY_ID:
+                    raise SystemExit(f"services.json: duplicate option id {o['id']}")
+                OPTION_BY_ID[o["id"]] = dict(o, item=it)
+            ITEMS.append(it)
+            ITEM_BY_ID[it["id"]] = it
+for p in PACKAGES:
+    for i in p["includes"]:
+        if i not in OPTION_BY_ID:
+            raise SystemExit(f"services.json: package {p['id']} includes unknown option '{i}'")
+    p["mrp"] = sum(OPTION_BY_ID[i]["price"] for i in p["includes"])
+    if p["mrp"] <= p["price"]:
+        raise SystemExit(f"services.json: package {p['id']} must cost less than its services (₹{p['mrp']})")
+    p["off"] = round((p["mrp"] - p["price"]) * 100 / p["mrp"])
+    p["desc"] = " + ".join(OPTION_BY_ID[i]["name"] for i in p["includes"])
+
+def cats_for_page(p):
+    cs = [c for c in CATS if c.get("page") == p["slug"]]
+    return sorted(cs, key=lambda c: c["id"] != p["cat"])   # the page's main category first
+
+def price_label(it):
+    return ("from " if it.get("from") else "") + rupee(it["default_opt"]["price"])
+
+def search_text(it):
+    c = CAT_BY_ID[it["cat"]]
+    bits = [it["name"], it["desc"], c["name"], it["group"], it.get("keywords", "")] + [o["label"] for o in it["options"]]
+    return E(" ".join(b for b in bits if b).lower())
+
+def variant_select(it, cls):
+    if len(it["options"]) < 2:
+        return ""
+    label = "Wax type" if it["cat"] == "waxing" else "Type"
+    opts = "".join(
+        f'<option value="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}"'
+        f'{" selected" if o is it["default_opt"] else ""}>{E(o["label"])} · {rupee(o["price"])}</option>'
+        for o in it["options"])
+    return (f'<label class="{cls}"><span class="visually-hidden">{label} for {E(it["name"])}</span>'
+            f'<select class="js-variant">{opts}</select></label>')
+
+def svc_attrs(it):
+    d = it["default_opt"]
+    dur = f' data-duration="{E(it["duration"])}"' if it.get("duration") else ""
+    return f'data-id="{d["id"]}" data-name="{E(d["name"])}" data-price="{d["price"]}"{dur} data-cat="{it["cat"]}"'
+
+TONES = ("lilac", "pink")
+
+def render_card(it, n=0, extra=False):
+    """Photo card (home page grid, blog pages)."""
+    chip = f'<span class="svc-chip"><span aria-hidden="true">⏱</span> {E(it["duration"])}</span>' if it.get("duration") else ""
+    return f'''        <article class="svc{" is-extra" if extra else ""}" {svc_attrs(it)}>
+          <div class="svc-media tone-{TONES[n % 2]}">
+            <img src="images/{it["img"]}" alt="{E(it["name"])} at home in Indore" width="300" height="300" loading="lazy" decoding="async">
+            {chip}<span class="svc-added" aria-hidden="true">✓ Added</span>
+          </div>
+          <h3 class="svc-name">{E(it["name"])}</h3>
+          <p class="svc-desc">{E(it["desc"])}</p>
+          {variant_select(it, "svc-variant")}
+          <p class="svc-price">{price_label(it)}</p>
+          <div class="svc-actions">
+            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+            <button type="button" class="pill pill-solid js-book">Book</button>
+          </div>
+          <button type="button" class="svc-remove js-remove">Remove</button>
+        </article>'''
+
+def render_pkg_card(p):
+    return f'''        <article class="svc deal" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-duration="{E(p["duration"])}" data-cat="packages">
+          <div class="svc-media tone-warm">
+            <img src="images/{p["image"]}" alt="{E(p["name"].replace(" Package", ""))} beauty package at home in Indore" width="300" height="300" loading="lazy" decoding="async">
+            <span class="deal-tag">{p["off"]}% OFF</span><span class="svc-added" aria-hidden="true">✓ Added</span>
+          </div>
+          <h3 class="svc-name">{E(p["name"])}</h3>
+          <p class="svc-desc">{E(p["desc"])}</p>
+          <p class="svc-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s> <span class="svc-dur-inline">· {E(p["duration"])}</span></p>
+          <div class="svc-actions">
+            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+            <button type="button" class="pill pill-solid js-book">Book</button>
+          </div>
+          <button type="button" class="svc-remove js-remove">Remove</button>
+        </article>'''
+
+def render_row(it, up):
+    dur = f'<span class="mi-dur"><span aria-hidden="true">⏱</span> {E(it["duration"])}</span>' if it.get("duration") else ""
+    return f'''            <article class="svc menu-item" {svc_attrs(it)} data-search="{search_text(it)}">
+              <img class="mi-img" src="{up}images/{it["img"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">{E(it["name"])}</h4>
+                <p class="mi-desc">{E(it["desc"])}</p>
+                {dur}
+              </div>
+              <div class="mi-buy">
+                {variant_select(it, "mi-variant")}
+                <p class="svc-price mi-price">{price_label(it)}</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>'''
+
+def render_pkg_row(p, up):
+    s = E(" ".join([p["name"], p["desc"], "package combo offer deal"]).lower())
+    return f'''            <article class="svc menu-item" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-duration="{E(p["duration"])}" data-cat="packages" data-search="{s}">
+              <img class="mi-img" src="{up}images/{p["image"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">{E(p["name"])} <span class="mi-off">{p["off"]}% OFF</span></h4>
+                <p class="mi-desc">{E(p["desc"])}</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> {E(p["duration"])}</span>
+              </div>
+              <div class="mi-buy">
+                <p class="svc-price mi-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s></p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>'''
+
+SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg>'
+
+SEARCH_EXAMPLES = {"waxing": "rica, full legs", "threading": "eyebrow, upper lip", "facials": "gold facial, cleanup",
+                   "bleach-detan": "d-tan", "body-care": "body polishing", "mani-pedi": "spa pedicure", "nails": "gel polish",
+                   "hair": "hair spa, keratin", "makeup": "bridal makeup", "mehndi": "mehndi"}
+
+def render_menu(cats, up, packages=False, show_titles=True):
+    """Searchable, filterable service menu (full menu page and category pages)."""
+    total = sum(len(g["items"]) for c in cats for g in c["groups"]) + (len(PACKAGES) if packages else 0)
+    placeholder = ("Search waxing, facial, mehndi…" if len(cats) > 3
+                   else "Search e.g. " + ", ".join(SEARCH_EXAMPLES[c["id"]] for c in cats[:2]))
+    chip_list = [(c["id"], c["name"]) for c in cats] + ([("packages", "Packages")] if packages else [])
+    chips = ""
+    if len(chip_list) > 1:
+        chips = ('\n          <div class="chips menu-chips" role="group" aria-label="Filter by category">'
+                 '<button type="button" class="chip is-active" data-menu-filter="all" aria-pressed="true">All</button>'
+                 + "".join(f'<button type="button" class="chip" data-menu-filter="{cid}" aria-pressed="false">{E(nm)}</button>' for cid, nm in chip_list)
+                 + "</div>")
+    sections = []
+    for c in cats:
+        groups = []
+        for g in c["groups"]:
+            note = f'\n            <p class="menu-note">{E(g["note"])}</p>' if g.get("note") else ""
+            rows = "\n".join(render_row(it, up) for it in g["items"])
+            groups.append(f'''          <details class="menu-group" open>
+            <summary><h3 class="menu-group-title">{E(g["name"])}</h3><span class="menu-group-count js-group-count">{len(g["items"])}</span></summary>{note}
+            <div class="menu-list">
+{rows}
+            </div>
+          </details>''')
+        title = f'\n          <h2 class="menu-cat-title" id="cat-{c["id"]}-title">{E(c["name"])}</h2>' if show_titles else ""
+        sections.append(f'''        <section class="menu-cat" id="cat-{c["id"]}" data-cat="{c["id"]}" aria-label="{E(c["name"])}">{title}
+{chr(10).join(groups)}
+        </section>''')
+    if packages:
+        rows = "\n".join(render_pkg_row(p, up) for p in PACKAGES)
+        sections.append(f'''        <section class="menu-cat" id="cat-packages" data-cat="packages" aria-label="Packages">
+          <h2 class="menu-cat-title">Packages &amp; Offers</h2>
+          <details class="menu-group" open>
+            <summary><h3 class="menu-group-title">Value Packages</h3><span class="menu-group-count js-group-count">{len(PACKAGES)}</span></summary>
+            <p class="menu-note">Several services in one visit, for less than booking them separately.</p>
+            <div class="menu-list">
+{rows}
+            </div>
+          </details>
+        </section>''')
+    return f'''        <div class="menu js-menu">
+          <div class="menu-tools">
+            <div class="search-box">{SEARCH_SVG}<input type="search" class="js-menu-search" placeholder="{E(placeholder)}" aria-label="Search services" autocomplete="off" enterkeyhint="search"></div>{chips}
+          </div>
+          <p class="menu-status js-menu-status" aria-live="polite"></p>
+{chr(10).join(sections)}
+          <div class="menu-empty js-menu-empty" hidden>
+            <p>No services match “<span class="js-menu-q"></span>”.</p>
+            <p>Tell us what you need and we’ll arrange it. <a class="btn-wa btn-wa-sm" href="{WA_LINK}" target="_blank" rel="noopener">Ask on WhatsApp</a></p>
+          </div>
+        </div>'''
+
+def price_rows(it):
+    """(name, duration, price text) rows for price tables – one row per variant."""
+    if len(it["options"]) > 1:
+        return [(o["name"], it.get("duration") or "–", rupee(o["price"])) for o in it["options"]]
+    return [(it["name"], it.get("duration") or "–", price_label(it))]
+
+def offers_ld(items):
+    out = []
+    for it in items:
+        svc = {"@type": "Service", "name": it["name"], "description": it["desc"]}
+        if len(it["options"]) > 1:
+            out.append({"@type": "AggregateOffer", "lowPrice": str(it["min_price"]), "highPrice": str(it["max_price"]),
+                        "offerCount": str(len(it["options"])), "priceCurrency": "INR", "itemOffered": svc})
+        else:
+            out.append({"@type": "Offer", "price": str(it["min_price"]), "priceCurrency": "INR", "itemOffered": svc})
+    return out
+
+def page_items(p):
+    return [it for c in cats_for_page(p) for g in c["groups"] for it in g["items"]]
+
+def page_start_price(p):
+    """Lowest price in the page's main category (shown as "Starting at")."""
+    return min(it["min_price"] for g in cats_for_page(p)[0]["groups"] for it in g["items"])
+
+# --------------------------------------------------------------------------
+# Generated blocks inside index.html (between <!-- GEN:x --> markers)
+# --------------------------------------------------------------------------
+INDEX_PATH = os.path.join(ROOT, "index.html")
+index = open(INDEX_PATH, encoding="utf-8").read()
+
+def gen_block(text, name, content):
+    pat = re.compile(rf"(<!-- GEN:{name} -->\n).*?(\s*<!-- /GEN:{name} -->)", re.S)
+    if not pat.search(text):
+        raise SystemExit(f"index.html: missing <!-- GEN:{name} --> markers")
+    return pat.sub(lambda m: m.group(1) + content + m.group(2), text, count=1)
+
+def home_services_block():
+    photo = [it for it in ITEMS if it.get("image") and img_exists(it["image"])]
+    cats_with = [c for c in CATS if any(it["cat"] == c["id"] for it in photo)]
+    chips = "\n".join(f'          <button type="button" class="chip" data-filter="{c["id"]}" aria-pressed="false">{E(c["name"])}</button>' for c in cats_with)
+    cards_html = "\n".join(render_card(it, n, extra=n >= 12) for n, it in enumerate(photo))
+    total = len(ITEMS) + len(PACKAGES)
+    return f'''        <form class="search-box search-home" action="services/" method="get" role="search">
+          {SEARCH_SVG}<input type="search" name="q" placeholder="Search waxing, facial, mehndi…" aria-label="Search all services" autocomplete="off" enterkeyhint="search">
+          <button type="submit" class="search-go">Search</button>
+        </form>
+        <div class="chips" role="group" aria-label="Filter by category">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+{chips}
+        </div>
+        <div class="grid js-services-grid">
+{cards_html}
+        </div>
+        <div class="center center-gap"><button type="button" class="btn-ghost js-view-all" aria-expanded="false">View All</button> <a class="btn-pink" href="services/">Full Menu &amp; Prices ({total} services) →</a></div>'''
+
+def patch_index(text):
+    text = gen_block(text, "services", home_services_block())
+    text = gen_block(text, "deals", "\n".join(render_pkg_card(p) for p in PACKAGES))
+    text = gen_block(text, "popular", "\n".join(render_card(ITEM_BY_ID[i], n + 1) for n, i in enumerate(SERVICES["home_popular"])))
+    # "Starting at" prices on the category tiles
+    for p in PAGES:
+        lo = page_start_price(p)
+        text = re.sub(rf'(<a class="cat-tile" href="{p["slug"]}/">.*?Starting at <b>)₹[\d,]+(</b>)',
+                      lambda m: m.group(1) + rupee(lo) + m.group(2), text, count=1, flags=re.S)
+    pk = {p["id"]: p for p in PACKAGES}
+    text = re.sub(r'(<span class="hero-box">)₹[\d,]+', lambda m: m.group(1) + rupee(min(p["price"] for p in PACKAGES)), text, count=1)
+    if "pkg-party-ready" in pk:
+        p = pk["pkg-party-ready"]
+        text = re.sub(r'<p class="promo-price">.*?</p>', f'<p class="promo-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s></p>', text, count=1)
+        text = re.sub(r'(<p class="promo-inc">).*?(</p>)', lambda m: m.group(1) + E(p["desc"]) + m.group(2), text, count=1)
+    for pid, title in (("pkg-pre-bridal", "Pre-Bridal Glow"), ("pkg-monthly-pamper", "Monthly Pamper")):
+        if pid in pk:
+            text = re.sub(rf'({re.escape(title)}</h2>\s*<p class="promo-big">)\d+%', lambda m: m.group(1) + f'{pk[pid]["off"]}%', text, count=1)
+    # Business schema: full offer catalogue
+    def fix_ld(m):
+        data = json.loads(m.group(1))
+        if data.get("@type") != "BeautySalon" or "hasOfferCatalog" not in data:
+            return m.group(0)
+        data["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Home Beauty Services", "itemListElement":
+            [{"@type": "OfferCatalog", "name": c["name"], "itemListElement": offers_ld([it for g in c["groups"] for it in g["items"]])} for c in CATS]
+            + [{"@type": "OfferCatalog", "name": "Packages", "itemListElement": [
+                {"@type": "Offer", "price": str(p["price"]), "priceCurrency": "INR",
+                 "itemOffered": {"@type": "Service", "name": p["name"], "description": p["desc"]}} for p in PACKAGES]}]}
+        return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/") + "\n  </script>"
+    text = re.sub(r'<script type="application/ld\+json">\n(.*?)\n  </script>', fix_ld, text, count=1, flags=re.S)
+    return text
+
+new_index = patch_index(index)
+INDEX_CHANGED = new_index != index
+if INDEX_CHANGED:
+    open(INDEX_PATH, "w", encoding="utf-8").write(new_index)
+index = new_index
+
+# --------------------------------------------------------------------------
 # Extract shared parts from index.html
 # --------------------------------------------------------------------------
-index = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 
 def between(start, end, text=index, include_end=True):
     i = text.index(start)
@@ -322,22 +618,6 @@ def between(start, end, text=index, include_end=True):
 header = between('  <header class="site-header">', "  </header>")
 tail = between("  <!-- ============ FOOTER ============ -->", "</body>", include_end=False)
 head_assets = between('  <link rel="icon" href="favicon.ico"', '  <link rel="stylesheet" href="css/style.css">')
-
-# Service cards, by category, from the main services grid
-grid = between('<div class="grid js-services-grid">', '<div class="center"><button type="button" class="btn-ghost js-view-all"')
-cards = {}
-for m in re.finditer(r'        <article class="svc[^"]*"[^>]*data-cat="([^"]+)">.*?</article>', grid, re.S):
-    cards.setdefault(m.group(1), []).append(m.group(0).replace("svc is-extra", "svc"))
-deals = between('<div class="grid grid-deals">', "</section>")
-cards["packages"] = re.findall(r'        <article class="svc deal"[^>]*>.*?</article>', deals, re.S)
-card_data = {}
-for cat, items in cards.items():
-    card_data[cat] = [{
-        "name": html.unescape(re.search(r'data-name="([^"]+)"', c).group(1)),
-        "price": int(re.search(r'data-price="(\d+)"', c).group(1)),
-        "duration": (re.search(r'data-duration="([^"]+)"', c) or [None, ""])[1],
-        "desc": html.unescape(re.search(r'<p class="svc-desc">(.*?)</p>', c).group(1)),
-    } for c in items]
 
 HOME_ANCHORS = ("services", "deals", "popular", "faq", "contact", "book", "about")
 
@@ -379,8 +659,8 @@ def ld(obj):
 # --------------------------------------------------------------------------
 def render(p):
     cat, url = p["cat"], SITE + p["slug"] + "/"
-    items = card_data[cat]
-    start = min(i["price"] for i in items)
+    items = page_items(p)
+    start = page_start_price(p)
     others = [o for o in PAGES if o is not p]
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -391,12 +671,11 @@ def render(p):
                "provider": {"@type": "BeautySalon", "@id": SITE + "#business", "name": "Ready2Glow", "url": SITE, "telephone": "+91-8820369048"},
                "areaServed": {"@type": "City", "name": "Indore"},
                "hasOfferCatalog": {"@type": "OfferCatalog", "name": p["name"] + " services", "itemListElement": [
-                   {"@type": "Offer", "price": str(i["price"]), "priceCurrency": "INR",
-                    "itemOffered": {"@type": "Service", "name": i["name"], "description": i["desc"]}} for i in items]}}
+                   *offers_ld(items)]}}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
 
-    rows = "\n".join(f'              <tr><td>{E(i["name"])}</td><td>{E(i["duration"] or "–")}</td><td class="num">{rupee(i["price"])}</td></tr>' for i in items)
+    rows = "\n".join(f'              <tr><td>{E(n)}</td><td>{E(d)}</td><td class="num">{E(pr)}</td></tr>' for i in items for n, d, pr in price_rows(i))
     guide = "\n".join(f'            <li><strong>{E(t)}</strong> – {E(d)}</li>' for t, d in p["guide"])
     steps = "\n".join(f'            <li>{E(s)}</li>' for s in p["steps"])
     after = "\n".join(f'            <li>{E(s)}</li>' for s in p["aftercare"])
@@ -405,7 +684,7 @@ def render(p):
           <p>{E(a)}</p>
         </details>''' for q, a in p["faqs"])
     other_links = "\n".join(f'          <li><a href="../{o["slug"]}/">{E(o["h1"].replace(" in Indore", ""))}</a></li>' for o in others)
-    card_html = "\n".join(relink(c) for c in cards[cat])
+    menu_html = render_menu(cats_for_page(p), "../", show_titles=len(cats_for_page(p)) > 1)
     guides = [("Full home salon price list", "home-salon-price-list-indore")] + GUIDES.get(cat, [])
     guide_links = ('          <h2 class="h-sm">Helpful Guides</h2>\n          <ul class="other-links">\n'
                    + "\n".join(f'          <li><a href="../{s}/">{E(t)}</a></li>' for t, s in guides)
@@ -470,9 +749,8 @@ def render(p):
           <p class="sec-eyebrow">Book at Home</p>
           <h2 id="svc-title">{E(p["name"])} Services &amp; Prices</h2>
         </header>
-        <div class="grid grid-page">
-{card_html}
-        </div>
+{menu_html}
+        <p class="center"><a class="btn-ghost" href="../services/">See all services &amp; prices</a></p>
       </div>
     </section>
 
@@ -484,12 +762,12 @@ def render(p):
 {guide}
           </ul>
           <h2 class="h-sm">Price List</h2>
-          <table class="price-table">
+          <div class="table-wrap"><table class="price-table">
             <thead><tr><th scope="col">Service</th><th scope="col">Duration</th><th scope="col" class="num">Price</th></tr></thead>
             <tbody>
 {rows}
             </tbody>
-          </table>
+          </table></div>
           <p class="fine-print left">Prices are estimates. The final price is confirmed on WhatsApp.</p>
         </div>
         <div class="prose">
@@ -573,7 +851,7 @@ def render_info(p):
         page_ld["about"]["areaServed"] = [{"@type": "Place", "name": n + ", Indore"} for ns in AREAS.values() for n in ns]
     cards_block = ""
     if p.get("cards"):
-        card_html = "\n".join(relink(c) for c in cards[p["cards"]])
+        card_html = "\n".join(relink(render_pkg_card(pk)) for pk in PACKAGES)
         cards_block = f'''
     <section class="section" id="services" aria-label="{E(p["name"])}">
       <div class="container">
@@ -668,9 +946,31 @@ def build_404():
 # --------------------------------------------------------------------------
 CONTENT_DIR = os.path.join(ROOT, "tools", "content")
 WA_BASE = "https://wa.me/918820369048?text="
-cards_by_id = {}
-for m in re.finditer(r'        <article class="svc[^"]*" data-id="([^"]+)"[^>]*>.*?</article>', grid + deals, re.S):
-    cards_by_id.setdefault(m.group(1), m.group(0).replace("svc is-extra", "svc"))
+cards_by_id = {it["id"]: render_card(it, n) for n, it in enumerate(ITEMS)}
+cards_by_id.update({pk["id"]: render_pkg_card(pk) for pk in PACKAGES})
+
+def price_tables_md():
+    """Markdown price tables for every category (used by {{price_tables}} in tools/content)."""
+    out = []
+    for c in CATS:
+        page = c.get("page")
+        out.append(f"## {c['name']} at home\n")
+        for g in c["groups"]:
+            if len(c["groups"]) > 1:
+                out.append(f"### {g['name']}\n")
+            out.append("| Service | Time | Price |\n|---|---|---|")
+            for it in g["items"]:
+                for n, d, pr in price_rows(it):
+                    out.append(f"| {n} | {d} | {pr} |")
+            out.append("")
+        if page:
+            out.append(f"Book these on our [{c['name'].lower()} page](/{page}/) or the [full service menu](/services/).\n")
+    out.append("## Beauty packages\n")
+    out.append("| Package | Includes | Price |\n|---|---|---|")
+    for pk in PACKAGES:
+        out.append(f"| {pk['name']} | {pk['desc']} | {rupee(pk['price'])} (save {pk['off']}%) |")
+    out.append("")
+    return "\n".join(out)
 
 def load_content():
     pages = []
@@ -678,7 +978,7 @@ def load_content():
     for fn in names:
         if not fn.endswith(".md"):
             continue
-        raw = open(os.path.join(CONTENT_DIR, fn), encoding="utf-8").read()
+        raw = open(os.path.join(CONTENT_DIR, fn), encoding="utf-8").read().replace("{{price_tables}}", price_tables_md())
         m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
         if not m:
             raise SystemExit(f"{fn}: missing front matter")
@@ -980,6 +1280,71 @@ def render_blog_index(articles):
 </html>
 '''
 
+def render_services_page():
+    up, url = "../", SITE + "services/"
+    title = "All Home Salon Services & Prices in Indore | Ready2Glow"
+    desc = (f"Full menu of {len(ITEMS)}+ home salon services for women in Indore – Rica, honey and chocolate waxing, threading, "
+            "facials, bleach, D-Tan, body polishing, mani-pedi, gel nails, hair, makeup and mehndi.")
+    breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+        {"@type": "ListItem", "position": 2, "name": "All Services", "item": url}]}
+    catalog = {"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Ready2Glow home salon services", "url": url,
+               "itemListElement": [{"@type": "OfferCatalog", "name": c["name"],
+                                    "itemListElement": offers_ld([it for g in c["groups"] for it in g["items"]])} for c in CATS]}
+    tail_html = relink(tail, up).replace(f'href="{up}#services" class="link-add js-add-more"', 'href="#services" class="link-add js-add-more"')
+    return head_html(title, desc, url, "images/og-image.jpg", up) + f'''
+  <script type="application/ld+json">
+{ld(breadcrumb)}
+  </script>
+  <script type="application/ld+json">
+{ld(catalog)}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+{relink(header, up)}
+
+  <main id="main">
+    <section class="page-hero page-hero-slim" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">All Services</span></nav>
+        <h1 id="page-title">All Services &amp; Prices</h1>
+        <p class="page-hero-sub">Every Ready2Glow home salon service for women in Indore. Search or pick a category, choose the type (for example Honey, Rica or Chocolate wax), tap <strong>Add</strong>, then book on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-label="Service menu">
+      <div class="container">
+{render_menu(CATS, up, packages=True)}
+      </div>
+    </section>
+
+    <section class="section band-soft" id="book" aria-labelledby="book-title">
+      <div class="container book-wrap book-wrap-page">
+        <div class="book-main">
+          <h2 id="book-title">Your Booking</h2>
+          <p class="book-sub">Add services above, then send your booking request on WhatsApp. Our team confirms your beautician and time.</p>
+          <div class="book-summary">
+            <div class="js-summary-list" data-variant="panel"></div>
+            <div class="summary-total">Estimated Total: <strong class="js-total">₹0</strong></div>
+          </div>
+          <button type="button" class="btn-wa js-open-booking">{WA_SVG} Book Now on WhatsApp</button>
+          <p class="fine-print left">Prices are estimates. The final price is confirmed on WhatsApp.</p>
+        </div>
+        <ul class="trust">
+          <li><div><strong>Women Beauticians</strong><span>Trained, ID-verified female beauticians only.</span></div><span class="trust-ico" aria-hidden="true">🛡️</span></li>
+          <li><div><strong>Hygienic Kits</strong><span>Sanitised tools and single-use items at every appointment.</span></div><span class="trust-ico" aria-hidden="true">🧴</span></li>
+          <li><div><strong>All Over Indore</strong><span>Vijay Nagar, Palasia, Bhawarkuan, Nipania, Rau and more.</span></div><span class="trust-ico" aria-hidden="true">📍</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+{tail_html}</body>
+</html>
+'''
+
 # --------------------------------------------------------------------------
 # Sitemap: a page's lastmod only moves when its HTML actually changes
 # --------------------------------------------------------------------------
@@ -1009,14 +1374,14 @@ if __name__ == "__main__":
     lastmods, changed = read_lastmods(), set()
     sm_path = os.path.join(ROOT, "sitemap.xml")
     # index.html is edited by hand: count it as changed when it is newer than the last sitemap
-    if not os.path.exists(sm_path) or os.path.getmtime(os.path.join(ROOT, "index.html")) > os.path.getmtime(sm_path):
+    if INDEX_CHANGED or not os.path.exists(sm_path) or os.path.getmtime(os.path.join(ROOT, "index.html")) > os.path.getmtime(sm_path):
         changed.add("index.html")
     entries = [(SITE, "index.html")]
     for p in PAGES:
         rel = p["slug"] + "/index.html"
         write_page(rel, render(p), changed)
         entries.append((SITE + p["slug"] + "/", rel))
-        print("built", p["slug"] + "/", f'({len(card_data[p["cat"]])} services)')
+        print("built", p["slug"] + "/", f'({len(page_items(p))} services)')
     for p in INFO_PAGES:
         rel = p["slug"] + "/index.html"
         write_page(rel, render_info(p), changed)
@@ -1034,6 +1399,9 @@ if __name__ == "__main__":
         write_page("blog/index.html", render_blog_index(articles), changed)
         entries.append((SITE + "blog/", "blog/index.html"))
         print("built blog/")
+    write_page("services/index.html", render_services_page(), changed)
+    entries.insert(1, (SITE + "services/", "services/index.html"))
+    print("built services/", f"({len(ITEMS)} services, {len(PACKAGES)} packages)")
     write_page("404.html", build_404(), changed)
     open(sm_path, "w", encoding="utf-8").write(build_sitemap(entries, lastmods, changed))
     print(f"built 404.html, sitemap.xml ({len(entries)} URLs, {len(changed)} files changed)")

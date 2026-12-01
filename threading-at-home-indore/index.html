@@ -77,7 +77,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Eyebrow Threading",
-          "description": "Clean, defined brows shaped to suit you."
+          "description": "Clean, defined brows shaped for your face."
         }
       },
       {
@@ -87,7 +87,67 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Upper Lip Threading",
-          "description": "Quick, neat upper lip hair removal."
+          "description": "Quick, precise upper lip shaping."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "69",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Eyebrow + Upper Lip Threading",
+          "description": "The most-booked threading combo."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "29",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Lower Lip Threading",
+          "description": "Hair below the lower lip."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "39",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Chin Threading",
+          "description": "Chin and jawline."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "39",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Forehead Threading",
+          "description": "Clean forehead line."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "59",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Side Locks Threading",
+          "description": "Both sides of the face."
+        }
+      },
+      {
+        "@type": "Offer",
+        "price": "59",
+        "priceCurrency": "INR",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Neck Threading",
+          "description": "Front of the neck."
         }
       },
       {
@@ -97,7 +157,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Full Face Threading",
-          "description": "Complete face threading, smooth finish."
+          "description": "Brows, forehead, upper lip, chin and sides."
         }
       }
     ]
@@ -150,6 +210,7 @@
           <li class="has-sub">
             <a href="../#services">Services <span class="caret" aria-hidden="true">▾</span></a>
             <ul class="sub-menu">
+              <li><a href="../services/">All Services &amp; Prices</a></li>
               <li><a href="../facial-cleanup-at-home-indore/">Facial &amp; Cleanup</a></li>
               <li><a href="../waxing-at-home-indore/">Waxing</a></li>
               <li><a href="../threading-at-home-indore/">Threading</a></li>
@@ -194,50 +255,142 @@
           <p class="sec-eyebrow">Book at Home</p>
           <h2 id="svc-title">Threading Services &amp; Prices</h2>
         </header>
-        <div class="grid grid-page">
-        <article class="svc" data-id="eyebrow-threading" data-name="Eyebrow Threading" data-price="49" data-duration="10 min" data-cat="threading">
-          <div class="svc-media tone-pink">
-            <img src="../images/eyebrow-threading.jpg" alt="Eyebrow Threading at home in Indore" width="300" height="300" loading="lazy" decoding="async">
-            <span class="svc-chip"><span aria-hidden="true">⏱</span> 10 min</span><span class="svc-added" aria-hidden="true">✓ Added</span>
+        <div class="menu js-menu">
+          <div class="menu-tools">
+            <div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg><input type="search" class="js-menu-search" placeholder="Search e.g. eyebrow, upper lip" aria-label="Search services" autocomplete="off" enterkeyhint="search"></div>
           </div>
-          <h3 class="svc-name">Eyebrow Threading</h3>
-          <p class="svc-desc">Clean, defined brows shaped to suit you.</p>
-          <p class="svc-price">₹49</p>
-          <div class="svc-actions">
-            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
-            <button type="button" class="pill pill-solid js-book">Book</button>
+          <p class="menu-status js-menu-status" aria-live="polite"></p>
+        <section class="menu-cat" id="cat-threading" data-cat="threading" aria-label="Threading">
+          <details class="menu-group" open>
+            <summary><h3 class="menu-group-title">Face Threading</h3><span class="menu-group-count js-group-count">9</span></summary>
+            <p class="menu-note">A fresh cotton thread for every customer.</p>
+            <div class="menu-list">
+            <article class="svc menu-item" data-id="eyebrow-threading" data-name="Eyebrow Threading" data-price="49" data-duration="10 min" data-cat="threading" data-search="eyebrow threading clean, defined brows shaped for your face. threading face threading eye brow aibrow">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Eyebrow Threading</h4>
+                <p class="mi-desc">Clean, defined brows shaped for your face.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 10 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹49</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="upper-lip-threading" data-name="Upper Lip Threading" data-price="29" data-duration="5 min" data-cat="threading" data-search="upper lip threading quick, precise upper lip shaping. threading face threading">
+              <img class="mi-img" src="../images/upper-lip-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Upper Lip Threading</h4>
+                <p class="mi-desc">Quick, precise upper lip shaping.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 5 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹29</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="eyebrow-upper-lip-threading" data-name="Eyebrow + Upper Lip Threading" data-price="69" data-duration="15 min" data-cat="threading" data-search="eyebrow + upper lip threading the most-booked threading combo. threading face threading eye brow combo">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Eyebrow + Upper Lip Threading</h4>
+                <p class="mi-desc">The most-booked threading combo.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 15 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹69</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="lower-lip-threading" data-name="Lower Lip Threading" data-price="29" data-duration="5 min" data-cat="threading" data-search="lower lip threading hair below the lower lip. threading face threading">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Lower Lip Threading</h4>
+                <p class="mi-desc">Hair below the lower lip.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 5 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹29</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="chin-threading" data-name="Chin Threading" data-price="39" data-duration="5 min" data-cat="threading" data-search="chin threading chin and jawline. threading face threading">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Chin Threading</h4>
+                <p class="mi-desc">Chin and jawline.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 5 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹39</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="forehead-threading" data-name="Forehead Threading" data-price="39" data-duration="5 min" data-cat="threading" data-search="forehead threading clean forehead line. threading face threading">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Forehead Threading</h4>
+                <p class="mi-desc">Clean forehead line.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 5 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹39</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="side-locks-threading" data-name="Side Locks Threading" data-price="59" data-duration="10 min" data-cat="threading" data-search="side locks threading both sides of the face. threading face threading">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Side Locks Threading</h4>
+                <p class="mi-desc">Both sides of the face.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 10 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹59</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="neck-threading" data-name="Neck Threading" data-price="59" data-duration="10 min" data-cat="threading" data-search="neck threading front of the neck. threading face threading">
+              <img class="mi-img" src="../images/eyebrow-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Neck Threading</h4>
+                <p class="mi-desc">Front of the neck.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 10 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹59</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            <article class="svc menu-item" data-id="face-threading" data-name="Full Face Threading" data-price="149" data-duration="20 min" data-cat="threading" data-search="full face threading brows, forehead, upper lip, chin and sides. threading face threading">
+              <img class="mi-img" src="../images/face-threading.jpg" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">Full Face Threading</h4>
+                <p class="mi-desc">Brows, forehead, upper lip, chin and sides.</p>
+                <span class="mi-dur"><span aria-hidden="true">⏱</span> 20 min</span>
+              </div>
+              <div class="mi-buy">
+                
+                <p class="svc-price mi-price">₹149</p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>
+            </div>
+          </details>
+        </section>
+          <div class="menu-empty js-menu-empty" hidden>
+            <p>No services match “<span class="js-menu-q"></span>”.</p>
+            <p>Tell us what you need and we’ll arrange it. <a class="btn-wa btn-wa-sm" href="https://wa.me/918820369048" target="_blank" rel="noopener">Ask on WhatsApp</a></p>
           </div>
-          <button type="button" class="svc-remove js-remove">Remove</button>
-        </article>
-        <article class="svc" data-id="upper-lip-threading" data-name="Upper Lip Threading" data-price="29" data-duration="5 min" data-cat="threading">
-          <div class="svc-media tone-pink">
-            <img src="../images/upper-lip-threading.jpg" alt="Upper Lip Threading at home in Indore" width="300" height="300" loading="lazy" decoding="async">
-            <span class="svc-chip"><span aria-hidden="true">⏱</span> 5 min</span><span class="svc-added" aria-hidden="true">✓ Added</span>
-          </div>
-          <h3 class="svc-name">Upper Lip Threading</h3>
-          <p class="svc-desc">Quick, neat upper lip hair removal.</p>
-          <p class="svc-price">₹29</p>
-          <div class="svc-actions">
-            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
-            <button type="button" class="pill pill-solid js-book">Book</button>
-          </div>
-          <button type="button" class="svc-remove js-remove">Remove</button>
-        </article>
-        <article class="svc" data-id="face-threading" data-name="Full Face Threading" data-price="149" data-duration="20 min" data-cat="threading">
-          <div class="svc-media tone-pink">
-            <img src="../images/face-threading.jpg" alt="Full Face Threading at home in Indore" width="300" height="300" loading="lazy" decoding="async">
-            <span class="svc-chip"><span aria-hidden="true">⏱</span> 20 min</span><span class="svc-added" aria-hidden="true">✓ Added</span>
-          </div>
-          <h3 class="svc-name">Full Face Threading</h3>
-          <p class="svc-desc">Complete face threading, smooth finish.</p>
-          <p class="svc-price">₹149</p>
-          <div class="svc-actions">
-            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
-            <button type="button" class="pill pill-solid js-book">Book</button>
-          </div>
-          <button type="button" class="svc-remove js-remove">Remove</button>
-        </article>
         </div>
+        <p class="center"><a class="btn-ghost" href="../services/">See all services &amp; prices</a></p>
       </div>
     </section>
 
@@ -251,14 +404,20 @@
             <li><strong>Full Face Threading</strong> – Forehead, upper lip, chin and sides of the face for a smooth, even finish.</li>
           </ul>
           <h2 class="h-sm">Price List</h2>
-          <table class="price-table">
+          <div class="table-wrap"><table class="price-table">
             <thead><tr><th scope="col">Service</th><th scope="col">Duration</th><th scope="col" class="num">Price</th></tr></thead>
             <tbody>
               <tr><td>Eyebrow Threading</td><td>10 min</td><td class="num">₹49</td></tr>
               <tr><td>Upper Lip Threading</td><td>5 min</td><td class="num">₹29</td></tr>
+              <tr><td>Eyebrow + Upper Lip Threading</td><td>15 min</td><td class="num">₹69</td></tr>
+              <tr><td>Lower Lip Threading</td><td>5 min</td><td class="num">₹29</td></tr>
+              <tr><td>Chin Threading</td><td>5 min</td><td class="num">₹39</td></tr>
+              <tr><td>Forehead Threading</td><td>5 min</td><td class="num">₹39</td></tr>
+              <tr><td>Side Locks Threading</td><td>10 min</td><td class="num">₹59</td></tr>
+              <tr><td>Neck Threading</td><td>10 min</td><td class="num">₹59</td></tr>
               <tr><td>Full Face Threading</td><td>20 min</td><td class="num">₹149</td></tr>
             </tbody>
-          </table>
+          </table></div>
           <p class="fine-print left">Prices are estimates. The final price is confirmed on WhatsApp.</p>
         </div>
         <div class="prose">

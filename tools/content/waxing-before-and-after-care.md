@@ -121,7 +121,7 @@ Usually **3–4 weeks**, depending on how fast your hair grows. For a full routi
 
 ## Book waxing at home in Indore
 
-When your hair is at the right length, book [waxing at home in Indore](/waxing-at-home-indore/): full arms (₹299), full legs (₹449), underarms (₹99) or full body (₹1,499). Add a note about sensitive skin and we'll take extra care. You can add a [pedicure](/manicure-pedicure-at-home-indore/) or threading in the same visit.
+When your hair is at the right length, book [waxing at home in Indore](/waxing-at-home-indore/): full arms (Honey ₹249 / Rica ₹399), full legs (Honey ₹299 / Rica ₹449), underarms (from ₹69) or full body (Honey ₹999 / Rica ₹1,599). Rica and peel-off wax are gentler on sensitive skin. Add a note about sensitive skin and we'll take extra care. You can add a [pedicure](/manicure-pedicure-at-home-indore/) or threading in the same visit.
 
 ## Frequently asked questions
 

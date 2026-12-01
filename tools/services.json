@@ -1,0 +1,1394 @@
+{
+  "_readme": "Ready2Glow service menu – the single source of truth for every service, price and package. Edit here, then run: python3 tools/build_pages.py. Items with 'variants' get a type selector (e.g. Honey / Rica / Chocolate). Ids must stay unique and stable – old bookings and blog pages refer to them.",
+  "home_popular": [
+    "cleanup",
+    "full-arms-waxing",
+    "eyebrow-threading",
+    "pedicure",
+    "fruit-facial",
+    "hair-spa"
+  ],
+  "categories": [
+    {
+      "id": "waxing",
+      "name": "Waxing",
+      "page": "waxing-at-home-indore",
+      "groups": [
+        {
+          "name": "Body Waxing",
+          "note": "Honey – classic wax for normal skin. Rica – Italian liposoluble wax, less pain, good for sensitive skin. Chocolate – premium, gentle, helps with tan.",
+          "items": [
+            {
+              "id": "underarms-waxing",
+              "name": "Underarms Waxing",
+              "desc": "Quick, hygienic underarm waxing with fresh spatulas.",
+              "duration": "10 min",
+              "image": "underarms-waxing.jpg",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 69
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 129
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 149
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "half-arms-waxing",
+              "name": "Half Arms Waxing",
+              "desc": "Wrist to elbow.",
+              "duration": "15 min",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 149
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 249
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 279
+                }
+              ],
+              "default": "rica",
+              "thumb": "full-arms-waxing.jpg"
+            },
+            {
+              "id": "full-arms-waxing",
+              "name": "Full Arms Waxing",
+              "desc": "Wrist to shoulder, underarms included.",
+              "duration": "30 min",
+              "image": "full-arms-waxing.jpg",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 249
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 399
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 449
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "half-legs-waxing",
+              "name": "Half Legs Waxing",
+              "desc": "Ankle to knee.",
+              "duration": "25 min",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 199
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 299
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 349
+                }
+              ],
+              "default": "rica",
+              "thumb": "full-legs-waxing.jpg"
+            },
+            {
+              "id": "full-legs-waxing",
+              "name": "Full Legs Waxing",
+              "desc": "Ankle to thigh for smooth legs.",
+              "duration": "40 min",
+              "image": "full-legs-waxing.jpg",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 299
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 449
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 499
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "stomach-waxing",
+              "name": "Stomach Waxing",
+              "desc": "Full stomach area.",
+              "duration": "15 min",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 249
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 349
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 399
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "half-back-waxing",
+              "name": "Half Back Waxing",
+              "desc": "Upper or lower back.",
+              "duration": "15 min",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 179
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 249
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 279
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "full-back-waxing",
+              "name": "Full Back Waxing",
+              "desc": "Complete back, shoulders to waist.",
+              "duration": "25 min",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 299
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 449
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 499
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "butt-waxing",
+              "name": "Butt Waxing",
+              "desc": "Gentle wax for the buttocks.",
+              "duration": "20 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 399
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 449
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "full-body-waxing",
+              "name": "Full Body Waxing",
+              "desc": "Arms, underarms, legs, stomach and back (bikini not included).",
+              "duration": "90 min",
+              "image": "full-body-waxing.jpg",
+              "variants": [
+                {
+                  "key": "honey",
+                  "label": "Honey",
+                  "price": 999
+                },
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 1599
+                },
+                {
+                  "key": "chocolate",
+                  "label": "Chocolate",
+                  "price": 1799
+                }
+              ],
+              "default": "rica"
+            }
+          ]
+        },
+        {
+          "name": "Face Waxing",
+          "note": "Rica for normal skin, or peel-off (stripless) wax – the gentlest option for delicate facial skin.",
+          "items": [
+            {
+              "id": "upper-lip-waxing",
+              "name": "Upper Lip Waxing",
+              "desc": "Fast, clean upper lip.",
+              "duration": "5 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 49
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 89
+                }
+              ],
+              "default": "rica",
+              "thumb": "face-waxing.jpg"
+            },
+            {
+              "id": "chin-waxing",
+              "name": "Chin Waxing",
+              "desc": "Chin and jawline hair removal.",
+              "duration": "5 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 49
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 89
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "forehead-waxing",
+              "name": "Forehead Waxing",
+              "desc": "Smooth forehead.",
+              "duration": "5 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 49
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 89
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "side-locks-waxing",
+              "name": "Side Locks Waxing",
+              "desc": "Both sides of the face.",
+              "duration": "10 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 79
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 129
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "neck-waxing",
+              "name": "Neck Waxing",
+              "desc": "Front or back of the neck.",
+              "duration": "10 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 99
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 149
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "full-face-waxing",
+              "name": "Full Face Waxing",
+              "desc": "Forehead, upper lip, chin and side locks.",
+              "duration": "25 min",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 249
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 399
+                }
+              ],
+              "default": "rica",
+              "thumb": "face-waxing.jpg"
+            }
+          ],
+          "image": "wax-pot.jpg"
+        },
+        {
+          "name": "Intimate Waxing",
+          "note": "Done with full privacy by a female beautician, using fresh single-use spatulas.",
+          "items": [
+            {
+              "id": "bikini-line-waxing",
+              "name": "Bikini Line Waxing",
+              "desc": "Neat bikini line.",
+              "duration": "20 min",
+              "keywords": "intimate",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 299
+                },
+                {
+                  "key": "peel-off",
+                  "label": "Peel-off",
+                  "price": 399
+                }
+              ],
+              "default": "rica"
+            },
+            {
+              "id": "brazilian-waxing",
+              "name": "Full Bikini / Brazilian Waxing",
+              "desc": "Complete bikini area.",
+              "duration": "40 min",
+              "keywords": "intimate brazillian",
+              "variants": [
+                {
+                  "key": "rica",
+                  "label": "Rica",
+                  "price": 999
+                },
+                {
+                  "key": "stripless",
+                  "label": "Stripless peel-off",
+                  "price": 1299
+                }
+              ],
+              "default": "rica"
+            }
+          ],
+          "image": "wax-pot.jpg"
+        }
+      ],
+      "image": "full-legs-waxing.jpg"
+    },
+    {
+      "id": "threading",
+      "name": "Threading",
+      "page": "threading-at-home-indore",
+      "groups": [
+        {
+          "name": "Face Threading",
+          "note": "A fresh cotton thread for every customer.",
+          "items": [
+            {
+              "id": "eyebrow-threading",
+              "name": "Eyebrow Threading",
+              "desc": "Clean, defined brows shaped for your face.",
+              "duration": "10 min",
+              "price": 49,
+              "image": "eyebrow-threading.jpg",
+              "keywords": "eye brow aibrow"
+            },
+            {
+              "id": "upper-lip-threading",
+              "name": "Upper Lip Threading",
+              "desc": "Quick, precise upper lip shaping.",
+              "duration": "5 min",
+              "price": 29,
+              "image": "upper-lip-threading.jpg"
+            },
+            {
+              "id": "eyebrow-upper-lip-threading",
+              "name": "Eyebrow + Upper Lip Threading",
+              "desc": "The most-booked threading combo.",
+              "duration": "15 min",
+              "price": 69,
+              "keywords": "eye brow combo",
+              "thumb": "eyebrow-threading.jpg"
+            },
+            {
+              "id": "lower-lip-threading",
+              "name": "Lower Lip Threading",
+              "desc": "Hair below the lower lip.",
+              "duration": "5 min",
+              "price": 29
+            },
+            {
+              "id": "chin-threading",
+              "name": "Chin Threading",
+              "desc": "Chin and jawline.",
+              "duration": "5 min",
+              "price": 39
+            },
+            {
+              "id": "forehead-threading",
+              "name": "Forehead Threading",
+              "desc": "Clean forehead line.",
+              "duration": "5 min",
+              "price": 39
+            },
+            {
+              "id": "side-locks-threading",
+              "name": "Side Locks Threading",
+              "desc": "Both sides of the face.",
+              "duration": "10 min",
+              "price": 59
+            },
+            {
+              "id": "neck-threading",
+              "name": "Neck Threading",
+              "desc": "Front of the neck.",
+              "duration": "10 min",
+              "price": 59
+            },
+            {
+              "id": "face-threading",
+              "name": "Full Face Threading",
+              "desc": "Brows, forehead, upper lip, chin and sides.",
+              "duration": "20 min",
+              "price": 149,
+              "image": "face-threading.jpg"
+            }
+          ]
+        }
+      ],
+      "image": "eyebrow-threading.jpg"
+    },
+    {
+      "id": "bleach-detan",
+      "name": "Bleach & D-Tan",
+      "page": "facial-cleanup-at-home-indore",
+      "groups": [
+        {
+          "name": "Bleach",
+          "note": "Oxy / Olivia bleach to lighten facial and body hair. A patch test is done first.",
+          "items": [
+            {
+              "id": "bleach-face-neck",
+              "name": "Bleach – Face & Neck",
+              "desc": "Even-looking skin tone in 20 minutes.",
+              "duration": "20 min",
+              "price": 299,
+              "image": "bleach.jpg"
+            },
+            {
+              "id": "bleach-face-neck-back",
+              "name": "Bleach – Face, Neck & Half Back",
+              "desc": "Great before backless blouses.",
+              "duration": "30 min",
+              "price": 449
+            },
+            {
+              "id": "bleach-full-arms",
+              "name": "Bleach – Full Arms",
+              "desc": "Both arms.",
+              "duration": "20 min",
+              "price": 299
+            },
+            {
+              "id": "bleach-full-legs",
+              "name": "Bleach – Full Legs",
+              "desc": "Both legs.",
+              "duration": "30 min",
+              "price": 449
+            },
+            {
+              "id": "bleach-full-back",
+              "name": "Bleach – Full Back",
+              "desc": "Complete back.",
+              "duration": "20 min",
+              "price": 449
+            },
+            {
+              "id": "bleach-full-body",
+              "name": "Bleach – Full Body",
+              "desc": "Face, arms, legs, stomach and back.",
+              "duration": "90 min",
+              "price": 1799
+            }
+          ],
+          "image": "bleach.jpg"
+        },
+        {
+          "name": "D-Tan",
+          "note": "Raaga / O3+ de-tan pack to reduce sun tan.",
+          "items": [
+            {
+              "id": "d-tan",
+              "name": "D-Tan – Face & Neck",
+              "desc": "Reduces sun tan on face and neck.",
+              "duration": "30 min",
+              "price": 399,
+              "image": "d-tan.jpg",
+              "keywords": "detan de-tan tan removal"
+            },
+            {
+              "id": "detan-face-neck-back",
+              "name": "D-Tan – Face, Neck & Half Back",
+              "desc": "Face, neck and upper back.",
+              "duration": "40 min",
+              "price": 549,
+              "keywords": "detan de-tan"
+            },
+            {
+              "id": "detan-full-arms",
+              "name": "D-Tan – Full Arms",
+              "desc": "Both arms.",
+              "duration": "25 min",
+              "price": 349,
+              "keywords": "detan de-tan"
+            },
+            {
+              "id": "detan-full-legs",
+              "name": "D-Tan – Full Legs",
+              "desc": "Both legs.",
+              "duration": "30 min",
+              "price": 499,
+              "keywords": "detan de-tan"
+            },
+            {
+              "id": "detan-full-back",
+              "name": "D-Tan – Full Back",
+              "desc": "Complete back.",
+              "duration": "25 min",
+              "price": 499,
+              "keywords": "detan de-tan"
+            },
+            {
+              "id": "detan-full-body",
+              "name": "D-Tan – Full Body",
+              "desc": "Face, arms, legs, stomach and back.",
+              "duration": "90 min",
+              "price": 1999,
+              "keywords": "detan de-tan"
+            }
+          ],
+          "image": "d-tan.jpg"
+        }
+      ],
+      "image": "bleach.jpg"
+    },
+    {
+      "id": "facials",
+      "name": "Facials & Cleanup",
+      "page": "facial-cleanup-at-home-indore",
+      "groups": [
+        {
+          "name": "Cleanup",
+          "note": "A quick monthly routine – cleansing, scrub, steam and mask.",
+          "items": [
+            {
+              "id": "cleanup",
+              "name": "Classic Fruit Cleanup",
+              "desc": "Deep cleansing, scrub, steam and mask for fresh, clear skin.",
+              "duration": "45 min",
+              "price": 499,
+              "image": "cleanup.jpg",
+              "keywords": "clean up"
+            },
+            {
+              "id": "anti-tan-cleanup",
+              "name": "Anti-Tan Cleanup (O3+ / Raaga)",
+              "desc": "Cleanup with a de-tan mask for dull, tanned skin.",
+              "duration": "45 min",
+              "price": 699,
+              "keywords": "clean up detan"
+            },
+            {
+              "id": "hydrating-cleanup",
+              "name": "Hydrating Glow Cleanup",
+              "desc": "Moisture boost for dry or tired skin.",
+              "duration": "50 min",
+              "price": 749,
+              "keywords": "clean up"
+            }
+          ],
+          "image": "cleanup.jpg"
+        },
+        {
+          "name": "Facials",
+          "note": "Facials add a longer massage and a treatment pack. Book 2–3 days before an event.",
+          "items": [
+            {
+              "id": "fruit-facial",
+              "name": "Fruit Facial",
+              "desc": "Vitamin-rich fruit facial for natural radiance.",
+              "duration": "60 min",
+              "price": 699,
+              "image": "fruit-facial.jpg"
+            },
+            {
+              "id": "aroma-glow-facial",
+              "name": "Aroma Instant Glow Facial",
+              "desc": "Aromatherapy facial for a quick glow.",
+              "duration": "65 min",
+              "price": 799
+            },
+            {
+              "id": "gold-facial",
+              "name": "Gold Facial",
+              "desc": "Luxurious gold facial for an instant festive glow.",
+              "duration": "75 min",
+              "price": 999,
+              "image": "gold-facial.jpg"
+            },
+            {
+              "id": "wine-facial",
+              "name": "Wine Anti-Ageing Facial",
+              "desc": "Antioxidant facial for firmer-looking skin.",
+              "duration": "75 min",
+              "price": 1099
+            },
+            {
+              "id": "diamond-facial",
+              "name": "Diamond Facial",
+              "desc": "Brightening facial for a polished finish.",
+              "duration": "75 min",
+              "price": 1199
+            },
+            {
+              "id": "kumkumadi-facial",
+              "name": "Kumkumadi Ayurvedic Facial",
+              "desc": "Ayurvedic saffron facial for even tone.",
+              "duration": "75 min",
+              "price": 1199,
+              "keywords": "ayurveda saffron ubtan",
+              "thumb": "ayurvedic-facial.jpg"
+            },
+            {
+              "id": "korean-glass-facial",
+              "name": "Korean Glass-Skin Facial",
+              "desc": "Hydration facial for dewy, glass-like skin.",
+              "duration": "80 min",
+              "price": 1499,
+              "keywords": "korean k-beauty hydra",
+              "thumb": "korean-facial.jpg"
+            },
+            {
+              "id": "o3-shine-glow-facial",
+              "name": "O3+ Shine & Glow Facial",
+              "desc": "Professional O3+ facial for radiant skin.",
+              "duration": "80 min",
+              "price": 1699,
+              "keywords": "o3 o3+"
+            },
+            {
+              "id": "o3-brightening-facial",
+              "name": "O3+ Power Brightening Facial",
+              "desc": "Targets dullness and uneven tone.",
+              "duration": "85 min",
+              "price": 1899,
+              "keywords": "o3 o3+"
+            },
+            {
+              "id": "o3-bridal-facial",
+              "name": "O3+ Bridal Facial",
+              "desc": "Our most complete facial before the wedding.",
+              "duration": "90 min",
+              "price": 1999,
+              "keywords": "o3 o3+ bride wedding"
+            }
+          ],
+          "image": "facial-massage.jpg"
+        }
+      ],
+      "image": "facial-massage.jpg"
+    },
+    {
+      "id": "body-care",
+      "name": "Body Care & Massage",
+      "page": "facial-cleanup-at-home-indore",
+      "groups": [
+        {
+          "name": "Body Polishing & Scrub",
+          "note": "Full-body exfoliation and polish for soft, even, glowing skin.",
+          "items": [
+            {
+              "id": "back-polishing",
+              "name": "Back Polishing",
+              "desc": "Scrub, mask and polish for the back – great before a backless blouse.",
+              "duration": "40 min",
+              "price": 699,
+              "thumb": "back-massage.jpg"
+            },
+            {
+              "id": "body-scrub",
+              "name": "Full Body Scrub",
+              "desc": "Exfoliating scrub to remove dead skin.",
+              "duration": "60 min",
+              "price": 1199
+            },
+            {
+              "id": "body-polishing",
+              "name": "Body Polishing – Classic",
+              "desc": "Scrub, massage, pack and polish for full-body glow.",
+              "duration": "90 min",
+              "price": 1999,
+              "keywords": "body polish",
+              "image": "body-polishing.jpg"
+            },
+            {
+              "id": "body-polishing-premium",
+              "name": "Body Polishing – Premium Coffee",
+              "desc": "Coffee scrub and hydrating polish, our most indulgent body ritual.",
+              "duration": "100 min",
+              "price": 2999,
+              "keywords": "body polish coffee caffeine"
+            }
+          ],
+          "image": "body-scrub.jpg"
+        },
+        {
+          "name": "Relaxing Massage",
+          "note": "",
+          "items": [
+            {
+              "id": "head-massage-short",
+              "name": "Head Massage (15 min)",
+              "desc": "Quick stress-relief scalp massage.",
+              "duration": "15 min",
+              "price": 199,
+              "keywords": "champi oil"
+            },
+            {
+              "id": "head-massage",
+              "name": "Head Massage (30 min)",
+              "desc": "Relaxing oil massage that eases stress.",
+              "duration": "30 min",
+              "price": 299,
+              "image": "head-massage.jpg",
+              "keywords": "champi oil"
+            },
+            {
+              "id": "foot-massage",
+              "name": "Foot Massage",
+              "desc": "Soothing massage for tired feet.",
+              "duration": "15 min",
+              "price": 249,
+              "thumb": "foot-massage.jpg"
+            },
+            {
+              "id": "back-shoulder-massage",
+              "name": "Back & Shoulder Massage",
+              "desc": "Releases tension in the neck, shoulders and back.",
+              "duration": "20 min",
+              "price": 449,
+              "thumb": "back-massage.jpg"
+            }
+          ],
+          "image": "back-massage.jpg"
+        }
+      ],
+      "image": "body-scrub.jpg"
+    },
+    {
+      "id": "mani-pedi",
+      "name": "Manicure & Pedicure",
+      "page": "manicure-pedicure-at-home-indore",
+      "groups": [
+        {
+          "name": "Manicure",
+          "note": "",
+          "items": [
+            {
+              "id": "cut-file-polish-hands",
+              "name": "Cut, File & Polish – Hands",
+              "desc": "Nail shaping and polish.",
+              "duration": "15 min",
+              "price": 149,
+              "thumb": "nail-file.jpg"
+            },
+            {
+              "id": "manicure",
+              "name": "Classic Manicure",
+              "desc": "Nail shaping, cuticle care, scrub, massage and polish.",
+              "duration": "40 min",
+              "price": 449,
+              "image": "manicure.jpg"
+            },
+            {
+              "id": "candle-spa-manicure",
+              "name": "Candle Spa Manicure",
+              "desc": "Warm candle-oil massage and mask for soft hands.",
+              "duration": "55 min",
+              "price": 699,
+              "thumb": "candle-spa.jpg"
+            }
+          ],
+          "image": "manicure.jpg"
+        },
+        {
+          "name": "Pedicure",
+          "note": "",
+          "items": [
+            {
+              "id": "cut-file-polish-feet",
+              "name": "Cut, File & Polish – Feet",
+              "desc": "Nail shaping and polish.",
+              "duration": "15 min",
+              "price": 199,
+              "thumb": "nail-file.jpg"
+            },
+            {
+              "id": "pedicure",
+              "name": "Classic Pedicure",
+              "desc": "Soak, scrub, callus care, massage and polish.",
+              "duration": "50 min",
+              "price": 549,
+              "image": "pedicure.jpg"
+            },
+            {
+              "id": "spa-pedicure",
+              "name": "Crystal Spa Pedicure",
+              "desc": "Pedicure with mask and longer massage.",
+              "duration": "60 min",
+              "price": 799,
+              "image": "spa-pedicure.jpg"
+            },
+            {
+              "id": "candle-spa-pedicure",
+              "name": "Candle Spa Pedicure",
+              "desc": "Our most relaxing pedicure with warm candle oil.",
+              "duration": "70 min",
+              "price": 999,
+              "thumb": "candle-spa.jpg"
+            },
+            {
+              "id": "heel-peel",
+              "name": "Heel Peel Add-on",
+              "desc": "Extra treatment for cracked, rough heels.",
+              "duration": "20 min",
+              "price": 299,
+              "keywords": "cracked heels",
+              "thumb": "heel-care.jpg"
+            }
+          ],
+          "image": "pedicure.jpg"
+        },
+        {
+          "name": "Mani-Pedi Combos",
+          "note": "",
+          "items": [
+            {
+              "id": "mani-pedi-classic",
+              "name": "Classic Mani-Pedi Combo",
+              "desc": "Classic manicure + classic pedicure.",
+              "duration": "90 min",
+              "price": 899
+            },
+            {
+              "id": "mani-pedi-spa",
+              "name": "Spa Mani-Pedi Combo",
+              "desc": "Candle spa manicure + crystal spa pedicure.",
+              "duration": "2 hr",
+              "price": 1399
+            }
+          ],
+          "image": "spa-pedicure.jpg"
+        }
+      ],
+      "image": "manicure.jpg"
+    },
+    {
+      "id": "nails",
+      "name": "Nails",
+      "page": "manicure-pedicure-at-home-indore",
+      "groups": [
+        {
+          "name": "Gel Polish & Nail Art",
+          "note": "Gel polish lasts 2–3 weeks without chipping.",
+          "items": [
+            {
+              "id": "gel-polish-hands",
+              "name": "Gel Polish – Hands",
+              "desc": "Long-lasting glossy gel colour, cured with a UV lamp.",
+              "duration": "45 min",
+              "price": 599,
+              "keywords": "gel nails",
+              "image": "gel-polish.jpg"
+            },
+            {
+              "id": "gel-polish-feet",
+              "name": "Gel Polish – Feet",
+              "desc": "Gel colour for toenails.",
+              "duration": "40 min",
+              "price": 499,
+              "keywords": "gel nails",
+              "thumb": "gel-polish.jpg"
+            },
+            {
+              "id": "french-tips",
+              "name": "French Tips",
+              "desc": "Classic white-tip French finish.",
+              "duration": "30 min",
+              "price": 299,
+              "thumb": "gel-polish.jpg"
+            },
+            {
+              "id": "nail-art",
+              "name": "Nail Art (per nail)",
+              "desc": "Designs, glitter or stones on any nail.",
+              "duration": "5 min",
+              "price": 49,
+              "keywords": "nail design",
+              "image": "nail-art.jpg"
+            },
+            {
+              "id": "gel-removal",
+              "name": "Gel Polish Removal",
+              "desc": "Safe removal without damaging nails.",
+              "duration": "20 min",
+              "price": 199,
+              "thumb": "nail-file.jpg"
+            }
+          ],
+          "image": "nail-art.jpg"
+        }
+      ],
+      "image": "gel-polish.jpg"
+    },
+    {
+      "id": "hair",
+      "name": "Hair",
+      "page": "hair-spa-at-home-indore",
+      "groups": [
+        {
+          "name": "Hair Cut & Styling",
+          "note": "",
+          "items": [
+            {
+              "id": "hair-cut",
+              "name": "Hair Cut – Straight / U / V",
+              "desc": "Simple cut or trim styled your way.",
+              "duration": "30 min",
+              "price": 349,
+              "image": "hair-cut.jpg",
+              "keywords": "haircut trim"
+            },
+            {
+              "id": "hair-cut-layers",
+              "name": "Hair Cut – Layers / Step / Feather",
+              "desc": "Layered cut for volume and movement.",
+              "duration": "45 min",
+              "price": 499,
+              "keywords": "haircut"
+            },
+            {
+              "id": "fringe-cut",
+              "name": "Fringe / Bangs",
+              "desc": "Fringe cut or touch-up.",
+              "duration": "15 min",
+              "price": 149,
+              "keywords": "haircut"
+            },
+            {
+              "id": "kids-hair-cut",
+              "name": "Kids Hair Cut (under 10)",
+              "desc": "Quick, gentle cut for girls.",
+              "duration": "20 min",
+              "price": 199,
+              "keywords": "haircut children",
+              "thumb": "kids-hair-cut.jpg"
+            },
+            {
+              "id": "blow-dry",
+              "name": "Blow Dry",
+              "desc": "Smooth, bouncy blow-dry finish.",
+              "duration": "30 min",
+              "price": 299,
+              "thumb": "blow-dry.jpg"
+            },
+            {
+              "id": "hair-styling",
+              "name": "Straightening / Curls",
+              "desc": "Temporary ironing or tong curls.",
+              "duration": "40 min",
+              "price": 499,
+              "keywords": "styling iron",
+              "thumb": "hair-styling.jpg"
+            },
+            {
+              "id": "party-hairstyle",
+              "name": "Party Hairstyle / Bun",
+              "desc": "Bun, braid or open style for functions.",
+              "duration": "45 min",
+              "price": 799,
+              "keywords": "hairdo juda",
+              "thumb": "party-hairstyle.jpg"
+            }
+          ],
+          "image": "hair-cut.jpg"
+        },
+        {
+          "name": "Hair Spa & Treatments",
+          "note": "",
+          "items": [
+            {
+              "id": "hair-spa",
+              "name": "Hair Spa (L'Oréal)",
+              "desc": "Deep conditioning with massage and steam.",
+              "duration": "60 min",
+              "price": 799,
+              "image": "hair-spa.jpg"
+            },
+            {
+              "id": "keratin-hair-spa",
+              "name": "Keratin Hair Spa",
+              "desc": "Protein spa for frizzy, damaged hair.",
+              "duration": "75 min",
+              "price": 1199
+            },
+            {
+              "id": "keratin-treatment",
+              "name": "Keratin / Smoothening (shoulder length)",
+              "desc": "Frizz-free, smoother hair for months. Longer hair costs more.",
+              "duration": "3 hr",
+              "price": 3999,
+              "from": true,
+              "keywords": "smoothening straightening botox",
+              "thumb": "keratin.jpg"
+            }
+          ],
+          "image": "hair-spa.jpg"
+        },
+        {
+          "name": "Hair Colour & Henna",
+          "note": "",
+          "items": [
+            {
+              "id": "henna-application",
+              "name": "Henna / Mehndi Application",
+              "desc": "Application of your own henna on hair.",
+              "duration": "30 min",
+              "price": 199,
+              "keywords": "mehendi heena"
+            },
+            {
+              "id": "root-touch-up-application",
+              "name": "Root Touch-up – Application Only",
+              "desc": "We apply your hair colour.",
+              "duration": "30 min",
+              "price": 249,
+              "keywords": "colour color"
+            },
+            {
+              "id": "root-touch-up",
+              "name": "Root Touch-up with L'Oréal Colour",
+              "desc": "Colour included, ammonia-free option.",
+              "duration": "45 min",
+              "price": 799,
+              "keywords": "colour color",
+              "thumb": "hair-colour.jpg"
+            },
+            {
+              "id": "global-hair-colour",
+              "name": "Global Hair Colour (shoulder length)",
+              "desc": "Root-to-tip colour. Longer hair costs more.",
+              "duration": "90 min",
+              "price": 1999,
+              "from": true,
+              "keywords": "colour color",
+              "thumb": "hair-colour.jpg"
+            }
+          ],
+          "image": "hair-colour.jpg"
+        }
+      ],
+      "image": "hair-spa.jpg"
+    },
+    {
+      "id": "makeup",
+      "name": "Makeup & Draping",
+      "page": "makeup-artist-at-home-indore",
+      "groups": [
+        {
+          "name": "Makeup",
+          "note": "For weddings and festival dates, book 3–7 days ahead.",
+          "items": [
+            {
+              "id": "guest-makeup",
+              "name": "Family / Guest Makeup",
+              "desc": "Soft, elegant look for family members and guests.",
+              "duration": "60 min",
+              "price": 1499,
+              "thumb": "makeup-brushes.jpg"
+            },
+            {
+              "id": "party-makeup",
+              "name": "Party Makeup",
+              "desc": "Complete, long-lasting party look.",
+              "duration": "90 min",
+              "price": 1999,
+              "image": "party-makeup.jpg"
+            },
+            {
+              "id": "hd-party-makeup",
+              "name": "HD Party Makeup",
+              "desc": "Camera-ready HD products for photos and video.",
+              "duration": "90 min",
+              "price": 2999,
+              "keywords": "hd",
+              "thumb": "makeup-brushes.jpg"
+            },
+            {
+              "id": "engagement-makeup",
+              "name": "Engagement / Reception Makeup",
+              "desc": "Full look with hairstyle for the bride-to-be.",
+              "duration": "2 hr",
+              "price": 4999,
+              "keywords": "sangeet roka",
+              "thumb": "bridal-makeup.jpg"
+            },
+            {
+              "id": "bridal-makeup",
+              "name": "Bridal Makeup",
+              "desc": "Complete bridal look with hairstyle and draping.",
+              "duration": "3 hr",
+              "price": 7999,
+              "keywords": "bride wedding dulhan",
+              "image": "bridal-makeup.jpg"
+            },
+            {
+              "id": "hd-bridal-makeup",
+              "name": "HD Bridal Makeup",
+              "desc": "Bridal look with premium HD products.",
+              "duration": "3 hr",
+              "price": 11999,
+              "keywords": "bride wedding hd dulhan",
+              "thumb": "bridal-makeup.jpg"
+            },
+            {
+              "id": "airbrush-bridal-makeup",
+              "name": "Airbrush Bridal Makeup",
+              "desc": "Flawless, lightweight airbrush finish for the bride.",
+              "duration": "3 hr",
+              "price": 14999,
+              "keywords": "bride wedding airbrush dulhan",
+              "thumb": "bridal-makeup.jpg"
+            },
+            {
+              "id": "eyelash-application",
+              "name": "Eyelash Application",
+              "desc": "Strip lashes for a fuller look.",
+              "duration": "15 min",
+              "price": 299,
+              "keywords": "lashes extensions",
+              "thumb": "eyelashes.jpg"
+            }
+          ],
+          "image": "makeup-brushes.jpg"
+        },
+        {
+          "name": "Draping",
+          "note": "",
+          "items": [
+            {
+              "id": "saree-draping",
+              "name": "Saree Draping",
+              "desc": "Neat, secure draping in your style.",
+              "duration": "20 min",
+              "price": 499,
+              "image": "saree-draping.jpg",
+              "keywords": "sari"
+            },
+            {
+              "id": "lehenga-draping",
+              "name": "Lehenga / Dupatta Draping",
+              "desc": "Dupatta setting and pinning for lehengas.",
+              "duration": "20 min",
+              "price": 699,
+              "keywords": "chunni",
+              "thumb": "lehenga.jpg"
+            }
+          ],
+          "image": "saree-draping.jpg"
+        }
+      ],
+      "image": "makeup-brushes.jpg"
+    },
+    {
+      "id": "mehndi",
+      "name": "Mehndi",
+      "page": "makeup-artist-at-home-indore",
+      "groups": [
+        {
+          "name": "Mehndi",
+          "note": "Natural henna cones. Bridal mehndi is booked at least a week ahead.",
+          "items": [
+            {
+              "id": "mehndi-one-hand",
+              "name": "Arabic Mehndi – One Hand (front)",
+              "desc": "Simple Arabic design.",
+              "duration": "20 min",
+              "price": 249,
+              "keywords": "mehendi mehandi henna"
+            },
+            {
+              "id": "mehndi-both-hands",
+              "name": "Arabic Mehndi – Both Hands (front)",
+              "desc": "Arabic design on both palms.",
+              "duration": "40 min",
+              "price": 449,
+              "keywords": "mehendi mehandi henna",
+              "image": "mehndi.jpg"
+            },
+            {
+              "id": "mehndi-both-hands-full",
+              "name": "Mehndi – Both Hands (front & back)",
+              "desc": "Fuller design on both sides of both hands.",
+              "duration": "75 min",
+              "price": 799,
+              "keywords": "mehendi mehandi henna"
+            },
+            {
+              "id": "mehndi-feet",
+              "name": "Mehndi – Feet (pair)",
+              "desc": "Design on both feet.",
+              "duration": "40 min",
+              "price": 499,
+              "keywords": "mehendi mehandi henna"
+            },
+            {
+              "id": "guest-mehndi",
+              "name": "Guest Mehndi (per hand)",
+              "desc": "Quick designs for family and guests.",
+              "duration": "15 min",
+              "price": 199,
+              "keywords": "mehendi mehandi henna"
+            },
+            {
+              "id": "bridal-mehndi",
+              "name": "Bridal Mehndi (hands to elbow + feet)",
+              "desc": "Detailed bridal design. Final price depends on design.",
+              "duration": "4–5 hr",
+              "price": 3999,
+              "from": true,
+              "keywords": "mehendi mehandi henna bride wedding dulhan",
+              "thumb": "bridal-mehndi.jpg"
+            }
+          ],
+          "image": "mehndi.jpg"
+        }
+      ],
+      "image": "mehndi.jpg"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-glow-essentials",
+      "name": "Glow Essentials Package",
+      "image": "pkg-glow-essentials.jpg",
+      "price": 649,
+      "duration": "75 min",
+      "includes": [
+        "cleanup",
+        "eyebrow-threading",
+        "upper-lip-threading",
+        "full-arms-waxing-honey"
+      ]
+    },
+    {
+      "id": "pkg-party-ready",
+      "name": "Party Ready Package",
+      "image": "pkg-party-ready.jpg",
+      "price": 2699,
+      "duration": "2 hr 45 min",
+      "includes": [
+        "gold-facial",
+        "party-makeup",
+        "saree-draping"
+      ]
+    },
+    {
+      "id": "pkg-monthly-pamper",
+      "name": "Monthly Pamper Package",
+      "image": "pkg-monthly-pamper.jpg",
+      "price": 1699,
+      "duration": "3 hr",
+      "includes": [
+        "fruit-facial",
+        "full-legs-waxing-rica",
+        "manicure",
+        "pedicure"
+      ]
+    },
+    {
+      "id": "pkg-pre-bridal",
+      "name": "Pre-Bridal Glow Package",
+      "image": "pkg-pre-bridal.jpg",
+      "price": 3799,
+      "duration": "5 hr",
+      "includes": [
+        "gold-facial",
+        "full-body-waxing-rica",
+        "spa-pedicure",
+        "manicure",
+        "hair-spa",
+        "face-threading"
+      ]
+    }
+  ]
+}

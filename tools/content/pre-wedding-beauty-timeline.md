@@ -38,7 +38,7 @@ Now the detail.
 ## 4 weeks before: first full grooming round
 
 - **Facial or cleanup.** A Fruit Facial (₹699, about 60 minutes) is gentle and suits most skin types.
-- **Full body waxing** (₹1,499, about 90 minutes), or full arms (₹299) and full legs (₹449). This "practice round" shows you how your skin reacts, so there are no surprises later. Follow our [waxing before-and-after care guide](/blog/waxing-before-and-after-care/).
+- **Full body waxing** (Rica ₹1,599, about 90 minutes), or full arms (₹399) and full legs (₹449) with Rica wax – gentler on sensitive skin. Honey wax costs less. This "practice round" shows you how your skin reacts, so there are no surprises later. Follow our [waxing before-and-after care guide](/blog/waxing-before-and-after-care/).
 - **Hair spa** (₹799, about 60 minutes). A deep-conditioning treatment for dry or frizzy hair. A hair spa every 3–4 weeks works well for most hair types.
 
 ## 2 weeks before: fine-tune

@@ -628,3 +628,98 @@ body.has-selection .toast { bottom: 96px; }
 .post-card a { color: var(--pink); text-decoration: none; }
 .post-card a:hover { text-decoration: underline; }
 .post-card p { color: var(--ink-2); font-size: 13.5px; margin: 0; }
+
+/* =========================================================
+   Service menu: search, category filter, type selector
+   ========================================================= */
+.btn-pink {
+  display: inline-block; background: var(--pink); color: #fff; border: 1.5px solid var(--pink); border-radius: 4px;
+  padding: 9px 22px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
+}
+.btn-pink:hover { background: var(--pink-600); border-color: var(--pink-600); }
+.center-gap { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+
+.search-box {
+  position: relative; display: flex; align-items: center; gap: 8px; max-width: 620px; margin: 0 auto 14px;
+  background: #fff; border: 1.5px solid var(--line); border-radius: 999px; padding: 0 6px 0 16px;
+  box-shadow: var(--shadow); transition: border-color .15s;
+}
+.search-box:focus-within { border-color: var(--pink); }
+.search-box svg { width: 18px; height: 18px; color: var(--muted); flex: none; }
+.search-box input {
+  flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 14px;
+  padding: 12px 4px; color: var(--ink);
+}
+.search-box input::-webkit-search-cancel-button { cursor: pointer; }
+.search-go {
+  border: 0; background: var(--pink); color: #fff; border-radius: 999px; padding: 8px 18px; font-size: 13px; font-weight: 600; flex: none;
+}
+.search-go:hover { background: var(--pink-600); }
+
+/* Type selector on photo cards and menu rows */
+.svc-variant, .mi-variant { display: block; margin-top: 8px; }
+.svc-variant select, .mi-variant select {
+  width: 100%; font: inherit; font-size: 12px; color: var(--ink); background: var(--pink-50);
+  border: 1px solid var(--pink-100); border-radius: 6px; padding: 6px 26px 6px 8px; cursor: pointer;
+  appearance: none; -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--pink) 50%), linear-gradient(135deg, var(--pink) 50%, transparent 50%);
+  background-position: calc(100% - 13px) 52%, calc(100% - 8px) 52%; background-size: 5px 5px; background-repeat: no-repeat;
+}
+.svc-variant select:focus, .mi-variant select:focus { outline: 2px solid rgba(230,0,126,.35); border-color: var(--pink); }
+
+/* Menu layout */
+.menu { max-width: 980px; margin: 0 auto; }
+.menu-tools {
+  position: sticky; top: var(--header-h); z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(6px);
+  padding: 10px 0 2px; margin-bottom: 6px;
+}
+.menu-tools .search-box { margin-bottom: 10px; }
+.menu-chips { margin: 0; padding-bottom: 10px; flex-wrap: nowrap; justify-content: flex-start; }
+.menu-status { text-align: center; font-size: 12px; color: var(--muted); min-height: 18px; }
+.menu-cat { margin-top: 18px; }
+.menu-cat-title { font-size: 20px; color: var(--pink); font-weight: 700; margin: 6px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--pink-100); }
+.menu-group { border: 1px solid var(--line); border-radius: 12px; background: #fff; margin-bottom: 12px; overflow: hidden; }
+.menu-group > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px; background: #fafafc;
+}
+.menu-group > summary::-webkit-details-marker { display: none; }
+.menu-group > summary::after { content: "▾"; color: var(--pink); font-size: 14px; transition: transform .15s; }
+.menu-group:not([open]) > summary::after { transform: rotate(-90deg); }
+.menu-group-title { font-size: 15px; font-weight: 600; margin: 0; flex: 1; }
+.menu-group-count { background: var(--pink-100); color: var(--pink-600); font-size: 11px; font-weight: 600; border-radius: 999px; padding: 1px 9px; }
+.menu-note { font-size: 12.5px; color: var(--ink-2); padding: 10px 16px 0; margin: 0; }
+.menu-list { padding: 4px 8px 8px; }
+
+.svc.menu-item {
+  display: grid; grid-template-columns: 56px minmax(0, 1fr) 190px; gap: 12px; align-items: center;
+  padding: 10px 8px; border-radius: 10px; border: 1.5px solid transparent; transition: background .15s, border-color .15s;
+}
+.svc.menu-item + .svc.menu-item { border-top-color: var(--line); border-top-left-radius: 0; border-top-right-radius: 0; }
+.svc.menu-item.is-selected { background: var(--pink-50); border-color: var(--pink-100); }
+.mi-img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; background: var(--lilac); }
+.mi-name { font-size: 14px; font-weight: 600; line-height: 1.35; }
+.mi-off { display: inline-block; background: #e8112d; color: #fff; font-size: 10px; font-weight: 700; border-radius: 4px; padding: 1px 6px; vertical-align: middle; margin-left: 4px; }
+.mi-desc { font-size: 12px; color: var(--muted); margin-top: 2px; line-height: 1.45; }
+.mi-dur { display: inline-block; font-size: 11px; color: var(--ink-2); margin-top: 4px; }
+.mi-buy { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; }
+.mi-buy .mi-variant { grid-column: 1 / -1; margin: 0; }
+.svc-price.mi-price { margin: 0; padding: 0; font-size: 15px; white-space: nowrap; }
+.mi-buy .pill { flex: none; min-width: 84px; padding: 7px 10px; font-size: 11px; }
+.menu-item.is-selected .pill-outline { background: var(--pink); color: #fff; }
+
+.menu-empty { text-align: center; padding: 30px 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--ink-2); }
+.menu-empty p { margin-bottom: 12px; }
+
+@media (max-width: 640px) {
+  .svc.menu-item { grid-template-columns: 48px minmax(0, 1fr); gap: 4px 10px; align-items: start; padding: 12px 6px; }
+  .mi-img { width: 48px; height: 48px; grid-row: span 2; }
+  .mi-buy { grid-column: 2; margin-top: 6px; grid-template-columns: minmax(0, 1fr) auto auto; }
+  .mi-buy .mi-variant { grid-column: 1; }
+  .mi-buy .mi-price { grid-column: 2; }
+  .mi-buy .pill { grid-column: 3; min-width: 64px; }
+  .menu-tools { top: var(--header-h); }
+  .search-box input { font-size: 16px; } /* stops iOS zooming into the field */
+  .menu { padding-bottom: 72px; } /* room for the WhatsApp button */
+  .menu-chips { margin: 0 -16px; padding: 2px 16px 10px; }
+}

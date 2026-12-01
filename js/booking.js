@@ -28,6 +28,17 @@
       duration: el.dataset.duration || ''
     };
   });
+  // Every type of a service (e.g. Full Legs Waxing – Honey / Rica / Chocolate) is bookable
+  $$('.svc .js-variant option').forEach(function (opt) {
+    if (catalog[opt.value]) return;
+    var card = opt.closest('.svc');
+    catalog[opt.value] = {
+      id: opt.value,
+      name: opt.dataset.name,
+      price: parseInt(opt.dataset.price, 10) || 0,
+      duration: (card && card.dataset.duration) || ''
+    };
+  });
 
   /* ---------- State ---------- */
   var selected = loadSelection();
@@ -432,6 +443,137 @@
     viewAllBtn.setAttribute('aria-expanded', showingAll ? 'true' : 'false');
     if (!showingAll) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
+
+  /* ---------- Service types (Honey / Rica / Chocolate …) ---------- */
+  function setVariant(card, id) {
+    var opt = catalog[id];
+    if (!opt) return;
+    card.dataset.id = id;
+    card.dataset.name = opt.name;
+    card.dataset.price = opt.price;
+    var sel = $('.js-variant', card);
+    if (sel && sel.value !== id) sel.value = id;
+    var price = $('.svc-price', card);
+    if (price) price.textContent = rupee(opt.price);
+  }
+  document.addEventListener('change', function (e) {
+    var sel = e.target.closest && e.target.closest('.js-variant');
+    if (!sel) return;
+    var card = sel.closest('.svc');
+    if (!card) return;
+    var oldId = card.dataset.id, newId = sel.value;
+    setVariant(card, newId);
+    // Already in the booking? Swap the type instead of keeping the old one
+    if (oldId !== newId && isSelected(oldId)) {
+      var i = selected.indexOf(oldId);
+      if (isSelected(newId)) selected.splice(i, 1); else selected[i] = newId;
+      commit();
+      toast('Changed to ' + catalog[newId].name);
+    } else render();
+  });
+  // Show the type the customer already picked (e.g. after moving to another page)
+  $$('.svc .js-variant').forEach(function (sel) {
+    var card = sel.closest('.svc');
+    var chosen = $$('option', sel).map(function (o) { return o.value; }).filter(isSelected)[0];
+    if (chosen && card) setVariant(card, chosen);
+  });
+
+  /* ---------- Service menu: search + category filter ---------- */
+  (function initMenus() {
+    function norm(s) {
+      return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    }
+    var SYN = { mehendi: 'mehndi', mehandi: 'mehndi', menhdi: 'mehndi', heena: 'henna', aibrow: 'eyebrow', eyebrows: 'eyebrow',
+      colour: 'colo', color: 'colo', haircut: 'hair cut', brazillian: 'brazilian', choco: 'chocolate', sari: 'saree',
+      pedicur: 'pedicure', manicur: 'manicure', facials: 'facial', makup: 'makeup' };
+    function tokens(q) {
+      return norm(q).split(' ').filter(Boolean).map(function (t) { return SYN[t] || t; });
+    }
+    $$('.js-menu').forEach(function (menu) {
+      var input = $('.js-menu-search', menu);
+      var status = $('.js-menu-status', menu);
+      var empty = $('.js-menu-empty', menu);
+      var items = $$('.menu-item', menu).map(function (el) {
+        var h = norm(el.dataset.search || el.dataset.name);
+        return { el: el, hay: h, compact: h.replace(/ /g, '') };
+      });
+      var filter = 'all';
+
+      function matches(it, toks) {
+        return toks.every(function (t) {
+          var tc = t.replace(/ /g, '');
+          if (it.compact.indexOf(tc) !== -1) return true;
+          return tc.length > 4 && /s$/.test(tc) && it.compact.indexOf(tc.slice(0, -1)) !== -1;
+        });
+      }
+      function apply() {
+        var q = input ? input.value : '';
+        var toks = tokens(q);
+        var shown = 0;
+        items.forEach(function (it) {
+          var ok = (filter === 'all' || it.el.dataset.cat === filter) && (!toks.length || matches(it, toks));
+          it.el.hidden = !ok;
+          if (ok) shown++;
+        });
+        $$('.menu-group', menu).forEach(function (g) {
+          var n = $$('.menu-item', g).filter(function (el) { return !el.hidden; }).length;
+          g.hidden = n === 0;
+          var c = $('.js-group-count', g); if (c) c.textContent = n;
+          if (toks.length && n) g.open = true;
+        });
+        $$('.menu-cat', menu).forEach(function (c) {
+          c.hidden = !$$('.menu-group', c).some(function (g) { return !g.hidden; });
+        });
+        // Searching for a type (e.g. "chocolate") shows that type on matching rows
+        if (toks.length) items.forEach(function (it) {
+          var sel = !it.el.hidden && $('.js-variant', it.el);
+          if (!sel || isSelected(it.el.dataset.id)) return;
+          var hit = $$('option', sel).filter(function (o) {
+            var lab = norm(o.textContent.split('·')[0]).replace(/ /g, '');
+            return toks.some(function (t) { t = t.replace(/ /g, ''); return t.length > 2 && (lab.indexOf(t) === 0 || t.indexOf(lab) === 0); });
+          })[0];
+          if (hit && hit.value !== it.el.dataset.id) setVariant(it.el, hit.value);
+        });
+        if (toks.length) render();
+        if (empty) { empty.hidden = shown > 0; var qs = $('.js-menu-q', empty); if (qs) qs.textContent = q.trim(); }
+        if (status) status.textContent = toks.length ? shown + (shown === 1 ? ' service' : ' services') + ' found' : '';
+      }
+      function setFilter(cat) {
+        filter = cat;
+        $$('[data-menu-filter]', menu).forEach(function (c) {
+          var on = c.dataset.menuFilter === cat;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      menu.addEventListener('click', function (e) {
+        var chip = e.target.closest('[data-menu-filter]');
+        if (!chip) return;
+        setFilter(chip.dataset.menuFilter);
+        if (input && input.value) input.value = '';
+        apply();
+        scrollToMenu(false);
+      });
+      function scrollToMenu(always) {
+        var top = menu.getBoundingClientRect().top + window.pageYOffset - (document.querySelector('.site-header') || { offsetHeight: 0 }).offsetHeight - 8;
+        if (always || window.pageYOffset > top) window.scrollTo({ top: top, behavior: always ? 'auto' : 'smooth' });
+      }
+      if (input) {
+        input.addEventListener('input', function () { if (input.value && filter !== 'all') setFilter('all'); apply(); });
+        input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); input.blur(); } });
+        var q = new URLSearchParams(window.location.search).get('q');
+        if (q) { input.value = q; }
+      }
+      // A link like services/#cat-waxing opens that category
+      var m = /^#cat-([\w-]+)$/.exec(window.location.hash);
+      if (m && $('[data-menu-filter="' + m[1] + '"]', menu)) {
+        setFilter(m[1]);
+        // land at the top of the menu, not under the sticky search bar
+        window.addEventListener('load', function () { setTimeout(function () { scrollToMenu(true); }, 0); });
+      }
+      apply();
+    });
+  })();
 
   /* ---------- Mobile nav ---------- */
   function toggleNav(force) {

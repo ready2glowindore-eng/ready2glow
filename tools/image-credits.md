@@ -1,0 +1,28 @@
+# Image credits
+
+Service photos added on 1 December 2026. All are CC0 (public domain dedication) from StockSnap or rawpixel, found via Openverse. CC0 needs no attribution; sources are kept here for reference.
+
+| File | Source | Original |
+|---|---|---|
+| images/facial-massage.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-massage-I6JSEMNOBS |
+| images/back-massage.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-massage-XVEZDYZASS |
+| images/body-polishing.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-massage-VH22RVC5UT |
+| images/bleach.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-skin-0CAUJR8SRJ |
+| images/ayurvedic-facial.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/5970980/free-public-domain-cc0-photo |
+| images/body-scrub.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/5941887/free-public-domain-cc0-photo |
+| images/candle-spa.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/5918468/image-public-domain-table-white |
+| images/wax-pot.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/11524218/open-tin-mustache-wax |
+| images/gel-polish.jpg | stocksnap (cc0) | https://stocksnap.io/photo/hands-chest-6NKXF0MA7N |
+| images/nail-art.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5922590/free-manicure-image-public-domain-cc0-photo |
+| images/nail-file.jpg | stocksnap (cc0) | https://stocksnap.io/photo/beauty-woman-OCZSBORYR9 |
+| images/blow-dry.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/6029481/photo-image-public-domain-abstract-person |
+| images/hair-styling.jpg | stocksnap (cc0) | https://stocksnap.io/photo/girl-autumn-KVJUCEE9JY |
+| images/party-hairstyle.jpg | stocksnap (cc0) | https://stocksnap.io/photo/girl-woman-DCE7K2NU7J |
+| images/hair-colour.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5944492/free-public-domain-cc0-photo |
+| images/keratin.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/3301536/free-photo-image-apparel-cardigan-cc0 |
+| images/bridal-makeup.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5919721/free-indian-wedding-photo-public-domain-cc0 |
+| images/makeup-brushes.jpg | stocksnap (cc0) | https://stocksnap.io/photo/makeup-brush-EE2H5SKEPA |
+| images/eyelashes.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5969582/eyeliner-mascara |
+| images/lehenga.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/3301554/free-photo-image-skirt-dancer-indian-dance-images-pictures |
+| images/mehndi.jpg | stocksnap (cc0) | https://stocksnap.io/photo/henna-tattoos-617D5C3D03 |
+| images/bridal-mehndi.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5922055/free-indian-wedding-photo-public-domain-cc0 |
