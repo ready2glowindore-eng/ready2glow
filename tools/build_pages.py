@@ -615,6 +615,9 @@ def between(start, end, text=index, include_end=True):
     j = text.index(end, i) + (len(end) if include_end else 0)
     return text[i:j]
 
+# Google Tag Manager: edit it in index.html; every generated page copies it from there
+gtm_head = between("  <!-- Google Tag Manager -->", "<!-- End Google Tag Manager -->")
+gtm_body = between("  <!-- Google Tag Manager (noscript) -->", "<!-- End Google Tag Manager (noscript) -->")
 header = between('  <header class="site-header">', "  </header>")
 tail = between("  <!-- ============ FOOTER ============ -->", "</body>", include_end=False)
 head_assets = between('  <link rel="icon" href="favicon.ico"', '  <link rel="stylesheet" href="css/style.css">')
@@ -694,6 +697,7 @@ def render(p):
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
+{gtm_head}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{E(p["title"])}</title>
   <meta name="description" content="{E(p["description"])}">
@@ -723,6 +727,7 @@ def render(p):
   </script>
 </head>
 <body>
+{gtm_body}
   <a class="skip-link" href="#main">Skip to content</a>
 
 {page_header}
@@ -866,6 +871,7 @@ def render_info(p):
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
+{gtm_head}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{E(p["title"])}</title>
   <meta name="description" content="{E(p["description"])}">
@@ -890,6 +896,7 @@ def render_info(p):
   </script>
 </head>
 <body>
+{gtm_body}
   <a class="skip-link" href="#main">Skip to content</a>
 
 {page_header}
@@ -919,6 +926,7 @@ def build_404():
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
+{gtm_head}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page Not Found | Ready2Glow</title>
   <meta name="robots" content="noindex">
@@ -926,6 +934,7 @@ def build_404():
 {head_assets}
 </head>
 <body>
+{gtm_body}
 {header}
   <main id="main" class="section">
     <div class="container prose center-text">
@@ -1085,6 +1094,7 @@ def head_html(title, desc, url, image, up, og_type="website"):
 <html lang="en-IN">
 <head>
   <meta charset="utf-8">
+{gtm_head}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{E(title)}</title>
   <meta name="description" content="{E(desc)}">
@@ -1181,6 +1191,7 @@ def render_content(p, all_content):
 {ld_html}
 </head>
 <body>
+{gtm_body}
   <a class="skip-link" href="#main">Skip to content</a>
 
 {relink(header, up)}
@@ -1257,6 +1268,7 @@ def render_blog_index(articles):
   </script>
 </head>
 <body>
+{gtm_body}
   <a class="skip-link" href="#main">Skip to content</a>
 
 {relink(header, up)}
@@ -1301,6 +1313,7 @@ def render_services_page():
   </script>
 </head>
 <body>
+{gtm_body}
   <a class="skip-link" href="#main">Skip to content</a>
 
 {relink(header, up)}
