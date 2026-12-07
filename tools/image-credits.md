@@ -26,3 +26,14 @@ Service photos added on 1 December 2026. All are CC0 (public domain dedication) 
 | images/lehenga.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/3301554/free-photo-image-skirt-dancer-indian-dance-images-pictures |
 | images/mehndi.jpg | stocksnap (cc0) | https://stocksnap.io/photo/henna-tattoos-617D5C3D03 |
 | images/bridal-mehndi.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5922055/free-indian-wedding-photo-public-domain-cc0 |
+
+Blog photos added on 7 December 2026, all CC0.
+
+| File | Source | Original |
+|---|---|---|
+| images/blog-home-parlour.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/6033264/photo-image-flower-public-domain-plant |
+| images/blog-home-parlour-kit.jpg | stocksnap (CC0) | https://stocksnap.io/photo/makeup-kit-49SXMSQI48 |
+| images/blog-winter-skin.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-skin-J8ZJI2D5UQ |
+| images/blog-winter-moisturise.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-skin-FA7UVQPL7W |
+| images/blog-mehndi.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/6039732/photo-image-public-domain-hand-celebration |
+| images/blog-mehndi-hands.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/6036592/photo-image-background-public-domain-hand |

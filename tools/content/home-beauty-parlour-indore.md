@@ -1,0 +1,78 @@
+---
+slug: blog/home-beauty-parlour-indore
+type: article
+title: Home Beauty Parlour in Indore: A Guide | Ready2Glow
+description: What is a home beauty parlour? Services, prices, what to keep ready and how to book a beautician at home in Indore, explained simply for women.
+h1: Home Beauty Parlour in Indore: Your Parlour, in Your Own Room
+crumb: Home Beauty Parlour Guide
+intro: No traffic on AB Road, no waiting for a free chair. A home beauty parlour brings the beautician, the products and the kit to your door. Here is what you can book, what it costs and how to enjoy your first visit.
+image: images/blog-home-parlour.jpg
+image_alt: Towel and flowers set up for a home beauty parlour session
+cards: pkg-glow-essentials, pkg-monthly-pamper, pkg-party-ready
+related: blog/home-salon-vs-beauty-parlour, blog/is-home-salon-service-safe, blog/how-to-book-salon-at-home-indore
+wa_text: Hi Ready2Glow, I want to book a home beauty parlour service.
+published: 2026-12-07
+---
+## What is a home beauty parlour?
+
+A home beauty parlour is a parlour service that travels to you. A trained beautician arrives with the products, towels and disposable items, sets up in your room and does the service there. Ready2Glow serves women across Indore, 8 AM to 8 PM, all seven days.
+
+## What can you book?
+
+| You want | Popular choices | Starting price |
+|---|---|---|
+| Glowing skin | Cleanup, fruit or gold facial | ₹499 |
+| Smooth skin | Waxing and threading | ₹29 |
+| Soft hands and feet | Manicure and pedicure | ₹449 |
+| Healthier-feeling hair | Hair spa and head massage | ₹199 |
+| A function-ready look | Makeup, hairstyle and draping | ₹499 |
+
+See every option in the [full service menu](/services/).
+
+![Makeup palettes laid out for a beauty appointment](/images/blog-home-parlour-kit.jpg)
+
+## Which one are you? Pick your plan
+
+### The busy professional
+
+Book **Glow Essentials** (₹649, about 75 minutes): cleanup, eyebrow and upper lip threading, and full arms waxing.
+
+### The "I need a Sunday off" woman
+
+Choose **Monthly Pamper** (₹1,699, about 3 hours): fruit facial, full legs waxing, manicure and pedicure.
+
+### The wedding guest
+
+Go for **Party Ready** (₹2,699, about 2 hours 45 minutes): gold facial, party makeup and saree draping. Facials look best done 2–3 days ahead, so tell us your function date and ask to split the visit.
+
+## What to keep ready
+
+- A bed or reclining chair, with a pillow
+- Access to water, warm if you are booking a pedicure
+- A well-lit corner with a little space
+- A note of any allergies or sensitive skin
+
+## Your appointment in four steps
+
+1. Add services to your booking on the website.
+2. Fill in your name, number, area and preferred slot.
+3. Press Send on the WhatsApp message that opens.
+4. Wait for our team to confirm your beautician and time.
+
+## A quick hygiene check
+
+Before the service starts, look for a fresh thread, fresh wax strips and spatulas, and sanitised metal tools. It is completely fine to ask. Our [safety checklist](/blog/is-home-salon-service-safe/) covers what else to watch.
+
+## Frequently asked questions
+
+### Is a home beauty parlour only for women?
+
+Ready2Glow is a home salon for women, with trained female beauticians.
+
+### Do I need to buy any products?
+
+No. The beautician brings the products, towels and disposable items.
+
+### Which areas of Indore do you visit?
+
+Vijay Nagar, Palasia, Bhawarkuan, Nipania, Rau and many more. See the [areas we serve](/areas-we-serve-indore/).

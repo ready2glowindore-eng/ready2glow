@@ -612,6 +612,7 @@ body.has-selection .toast { bottom: 96px; }
 /* ---------- Articles, price list & blog (tools/content) ---------- */
 .h-xs { font-size: 16px; font-weight: 600; color: var(--ink); margin: 18px 0 8px; }
 .article .h-sm { scroll-margin-top: 90px; }
+.article-img { display: block; width: 100%; height: auto; border-radius: 14px; margin: 6px 0 18px; }
 .article strong { color: var(--ink); }
 .dot-list { display: grid; gap: 8px; margin: 0 0 16px; font-size: 14px; color: var(--ink-2); }
 .dot-list li { position: relative; padding-left: 20px; }

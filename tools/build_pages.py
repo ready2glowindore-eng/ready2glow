@@ -1044,6 +1044,11 @@ def md_to_html(md, indent="        "):
         ln = lines[i].rstrip()
         if not ln.strip():
             flush(); i += 1; continue
+        img = re.fullmatch(r"!\[([^\]]*)\]\(/(images/[^)\s]+)\)", ln)
+        if img:   # ![alt](/images/file.jpg) on its own line, 960x540
+            flush()
+            out.append(f'{indent}<img class="article-img" src="/{img.group(2)}" alt="{E(img.group(1))}" width="960" height="540" loading="lazy" decoding="async">')
+            i += 1; continue
         if ln.startswith("## "):
             flush(); t = ln[3:].strip()
             out.append(f'{indent}<h2 class="h-sm" id="{anchor_id(t)}">{md_inline(t)}</h2>'); i += 1; continue
