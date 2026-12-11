@@ -15,11 +15,12 @@ import json
 import os
 import re
 import urllib.parse
-from datetime import date
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ready2glow.in/"
-TODAY = date.today().isoformat()
+# Today in India. R2G_DATE=2027-12-31 builds the site as it will look on that day (used by tools/preview.sh).
+TODAY = os.environ.get("R2G_DATE") or datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
 PRIVACY_UPDATED = "11 December 2026"  # change only when the policy text changes
 E = html.escape
 
@@ -412,6 +413,7 @@ EXTRA_SERVICES = [
     ("mehndi-artist-at-home-indore", "mehndi", "Mehndi Artist at Home"),
 ]
 
+CONTENT = []   # released pages from tools/content, filled in at build time
 ALL_SLUGS = [p["slug"] for p in PAGES] + [p["slug"] for p in INFO_PAGES]
 
 # Related guides shown on each service page (slug → must exist in tools/content/)
@@ -957,7 +959,7 @@ def render(p):
       </div>
     </section>
 
-{more_html}
+{more_html}{children_html(p["slug"])}
 {reviews_block(cat)}
     <section class="section" id="book" aria-labelledby="book-title">
       <div class="container book-wrap book-wrap-page">
@@ -1155,7 +1157,11 @@ def price_tables_md():
     out.append("")
     return "\n".join(out)
 
+HIDDEN = set()   # slugs whose release date has not come yet: not built, and links to them show as plain text
+
 def load_content():
+    """All pages in tools/content/. A page with "release: YYYY-MM-DD" stays hidden until that date.
+    "parent: <slug>" lists the page on its parent page, and the parent and sister pages on it."""
     pages = []
     names = sorted(os.listdir(CONTENT_DIR)) if os.path.isdir(CONTENT_DIR) else []
     for fn in names:
@@ -1170,11 +1176,17 @@ def load_content():
             if ": " in line:
                 k, v = line.split(": ", 1)
                 meta[k.strip()] = v.strip()
-        for k in ("slug", "type", "title", "description", "h1", "crumb", "intro", "image", "image_alt", "wa_text", "published"):
+        for k in ("slug", "type", "title", "description", "h1", "crumb", "intro", "image", "image_alt", "wa_text"):
             if not meta.get(k):
                 raise SystemExit(f"{fn}: missing '{k}'")
+        if not (meta.get("published") or meta.get("release")):
+            raise SystemExit(f"{fn}: missing 'published' or 'release'")
         if "[CONFIRM" in raw:
             raise SystemExit(f"{fn}: still contains a [CONFIRM] placeholder – resolve it before publishing")
+        if meta.get("release"):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta["release"]):
+                raise SystemExit(f"{fn}: release must look like 2026-12-15")
+            meta["published"] = meta["release"]
         meta["body"] = m.group(2).strip()
         meta["cards"] = [c.strip() for c in meta.get("cards", "").split(",") if c.strip()]
         meta["related"] = [c.strip() for c in meta.get("related", "").split(",") if c.strip()]
@@ -1187,12 +1199,49 @@ def load_content():
         for r in p["related"]:
             if r not in slugs or r == p["slug"]:
                 raise SystemExit(f"{p['slug']}: bad related slug '{r}'")
+        if p.get("parent") and p["parent"] not in slugs | set(ALL_SLUGS):
+            raise SystemExit(f"{p['slug']}: unknown parent '{p['parent']}'")
+    if len(slugs) != len(pages):
+        raise SystemExit("two pages in tools/content share a slug")
+    HIDDEN.update(p["slug"] for p in pages if p.get("release", "") > TODAY)
+    pages = [p for p in pages if p["slug"] not in HIDDEN]
+    for p in pages:
+        p["related"] = [r for r in p["related"] if r not in HIDDEN]
     # articles in a stable, sensible order: oldest first, then by name
     return sorted(pages, key=lambda p: (p["type"] != "landing", p["published"], p["slug"]))
 
+def parent_crumb(p):
+    """Breadcrumb step for the parent service page, if any."""
+    slug = p.get("parent")
+    names = {x["slug"]: x["name"] for x in PAGES + INFO_PAGES} | {x["slug"]: x["crumb"] for x in CONTENT}
+    return [(names[slug], SITE + slug + "/", "/" + slug + "/")] if slug in names else []
+
+def children_of(slug):
+    return [p for p in CONTENT if p.get("parent") == slug]
+
+def children_html(slug, prefix="/"):
+    """Links to the released pages that sit under this page."""
+    kids = children_of(slug)
+    if not kids:
+        return ""
+    items = "\n".join(f'          <li><a href="{prefix}{k["slug"]}/">{E(k.get("link") or k["crumb"])}</a></li>' for k in kids)
+    return f'''
+    <section class="section section-tight">
+      <div class="container prose">
+        <h2 class="h-sm">Explore More</h2>
+        <ul class="other-links">
+{items}
+        </ul>
+      </div>
+    </section>
+'''
+
 def md_inline(t):
     t = E(t, quote=False)
-    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
+    def link(m):
+        target = m.group(2).split("#")[0].strip("/")
+        return m.group(1) if target in HIDDEN else f'<a href="{m.group(2)}">{m.group(1)}</a>'
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     return t
@@ -1297,7 +1346,7 @@ def render_content(p, all_content):
     depth = p["slug"].count("/") + 1
     up, url, is_article = "../" * depth, SITE + p["slug"] + "/", p["type"] == "article"
     body_md, faqs = split_faq(p["body"])
-    crumbs = [("Home", SITE, up)] + ([("Blog", SITE + "blog/", up + "blog/")] if is_article else []) + [(p["crumb"], url, "")]
+    crumbs = [("Home", SITE, up)] + ([("Blog", SITE + "blog/", up + "blog/")] if is_article else parent_crumb(p)) + [(p["crumb"], url, "")]
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": n + 1, "name": nm, "item": it} for n, (nm, it, _) in enumerate(crumbs)]}
@@ -1362,7 +1411,10 @@ def render_content(p, all_content):
 '''
     by_slug = {o["slug"]: o for o in all_content}
     rel = [by_slug[s] for s in p["related"]]
-    guides = (rel + [o for o in all_content if o["type"] == "article" and o is not p and o not in rel])[:5]
+    family = [o for o in children_of(p.get("parent")) if o is not p and o not in rel] if p.get("parent") else []
+    # parent page first, then the nearest sister pages
+    rel = ([by_slug[p["parent"]]] if p.get("parent") in by_slug and by_slug[p["parent"]] not in rel else []) + rel + family[:4]
+    guides = (rel + [o for o in all_content if o["type"] == "article" and o is not p and o not in rel])[:max(5, min(8, len(rel)))]
     guide_items = "\n".join(f'          <li><a href="/{o["slug"]}/">{E(o["h1"])}</a></li>' for o in guides)
     svc_items = "\n".join(f'          <li><a href="/{s["slug"]}/">{E(s.get("short") or s["h1"].replace(" in Indore", ""))}</a></li>' for s in PAGES)
     svc_items += "\n" + "\n".join(f'          <li><a href="/{s}/">{E(t)}</a></li>' for s, _, t in EXTRA_SERVICES if s != p["slug"])
@@ -1404,7 +1456,7 @@ def render_content(p, all_content):
         <p class="fine-print left">Open 8:00 AM – 8:00 PM, all seven days · Instagram <a href="https://www.instagram.com/ready2gloww/" target="_blank" rel="noopener">@ready2gloww</a></p>
       </div>
     </section>
-{reviews_block(p.get("reviews", ""))}
+{children_html(p["slug"])}{reviews_block(p.get("reviews", ""))}
 {faq_html}
     <section class="section">
       <div class="container two-col">
@@ -1570,8 +1622,9 @@ if __name__ == "__main__":
     lastmods, changed = read_lastmods(), set()
     sm_path = os.path.join(ROOT, "sitemap.xml")
     # index.html is edited by hand: count it as changed when it is newer than the last sitemap
-    if INDEX_CHANGED or not os.path.exists(sm_path) or os.path.getmtime(os.path.join(ROOT, "index.html")) > os.path.getmtime(sm_path):
+    if INDEX_CHANGED or not os.path.exists(sm_path) or (not os.environ.get("CI") and os.path.getmtime(os.path.join(ROOT, "index.html")) > os.path.getmtime(sm_path)):
         changed.add("index.html")
+    CONTENT = load_content()
     entries = [(SITE, "index.html")]
     for p in PAGES:
         rel = p["slug"] + "/index.html"
@@ -1584,7 +1637,7 @@ if __name__ == "__main__":
         if p["slug"] != "privacy-policy":
             entries.append((SITE + p["slug"] + "/", rel))
         print("built", p["slug"] + "/")
-    content = load_content()
+    content = CONTENT
     for p in content:
         rel = p["slug"] + "/index.html"
         write_page(rel, render_content(p, content), changed)
@@ -1601,3 +1654,5 @@ if __name__ == "__main__":
     write_page("404.html", build_404(), changed)
     open(sm_path, "w", encoding="utf-8").write(build_sitemap(entries, lastmods, changed))
     print(f"built 404.html, sitemap.xml ({len(entries)} URLs, {len(changed)} files changed)")
+    if HIDDEN:
+        print(f"{len(HIDDEN)} pages waiting for their release date")

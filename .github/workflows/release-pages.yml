@@ -1,0 +1,32 @@
+# Publishes pages from tools/content/ when their "release:" date arrives (10:07 AM India time).
+# To pause: GitHub > Actions > Release scheduled pages > ... > Disable workflow.
+name: Release scheduled pages
+on:
+  schedule:
+    - cron: "37 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: release-pages
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build the pages that are due
+        run: python3 tools/build_pages.py
+      - name: Publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing due today"; exit 0; fi
+          git config user.name "ready2glowindore-eng"
+          git config user.email "355354678+ready2glowindore-eng@users.noreply.github.com"
+          git add -A
+          git commit -m "Release scheduled pages ($(TZ=Asia/Kolkata date +%F))"
+          git push origin main
+          # Pushes made by a workflow do not start a Pages build by themselves
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
