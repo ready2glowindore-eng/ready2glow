@@ -117,7 +117,7 @@ If the dots don't improve, a dermatologist can tell you whether something else i
 
 ## How long do results last?
 
-Usually **3–4 weeks**, depending on how fast your hair grows. For a full routine across waxing, facials and threading, see [how often to get waxing, facials and threading](/blog/how-often-facial-waxing-threading/). Waxing before a wedding? Our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/) suggests when to schedule it.
+Not sure which wax to book? Compare [Rica, honey and chocolate wax](/blog/rica-vs-honey-vs-chocolate-wax/) first. Results usually last **3–4 weeks**, depending on how fast your hair grows. For a full routine across waxing, facials and threading, see [how often to get waxing, facials and threading](/blog/how-often-facial-waxing-threading/). Waxing before a wedding? Our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/) suggests when to schedule it.
 
 ## Book waxing at home in Indore
 

@@ -12,6 +12,7 @@ cards: gel-polish-hands, gel-polish-feet, nail-art, french-tips, gel-removal
 related: blog/manicure-vs-pedicure-vs-spa-pedicure, blog/wedding-guest-beauty-prep, blog/pre-wedding-beauty-timeline, blog/is-home-salon-service-safe
 wa_text: Hi Ready2Glow, I want to book gel polish / nail art at home.
 published: 2026-12-01
+updated: 2026-12-11
 ---
 ## Nail options at a glance
 
@@ -69,6 +70,8 @@ Nail art is priced **per nail at ₹49 (about 5 minutes each)**, so you control 
 - **All ten nails** (₹490) for a bride or a big celebration
 
 Nail art lasts best on top of gel polish, because the base won't chip under the design.
+
+See all prices and book on our [nail art and gel polish at home](/nail-art-gel-polish-at-home-indore/) page.
 
 ## Safe gel removal: please don't peel it
 

@@ -1,9 +1,9 @@
 ---
 slug: blog/body-polishing-at-home-indore
 type: article
-title: Body Polishing at Home in Indore: A Guide | Ready2Glow
+title: What Is Body Polishing? Steps, Types & Timing | Ready2Glow
 description: What body polishing is, classic vs coffee polishing vs body scrub vs back polishing, prices, steps, aftercare and when to book before a wedding in Indore.
-h1: Body Polishing at Home in Indore: What It Is, Prices and When to Book
+h1: What Is Body Polishing? Steps, Types, Prices and When to Book
 crumb: Body Polishing at Home
 intro: Body polishing is a full-body scrub, massage and pack that leaves skin soft, smooth and glowing for a function. It's a lovely treat, but it isn't a permanent skin-lightening treatment. Here is what each option includes, what it costs and how to plan it.
 image: images/body-polishing.jpg
@@ -12,6 +12,7 @@ cards: body-polishing, body-polishing-premium, body-scrub, back-polishing
 related: blog/pre-wedding-beauty-timeline, blog/wedding-guest-beauty-prep, blog/waxing-before-and-after-care, blog/is-home-salon-service-safe
 wa_text: Hi Ready2Glow, I want to book body polishing at home.
 published: 2026-12-01
+updated: 2026-12-11
 ---
 ## What is body polishing?
 
@@ -73,7 +74,7 @@ Body polishing suits most women with normal, dry or combination skin, especially
 - **Polish before mehndi.** A body scrub over fresh mehndi can fade the colour, so finish polishing first.
 - **Don't make it your first-ever treatment the day before the wedding.** If you've never had body polishing, try it once a few weeks earlier to see how your skin reacts.
 
-For a full day-by-day plan, read our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/).
+You can book it from our [body polishing and massage page](/body-polishing-massage-at-home-indore/). For a full day-by-day plan, read our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/).
 
 ## Aftercare: how to keep the glow
 
@@ -92,7 +93,7 @@ For a full day-by-day plan, read our [pre-wedding beauty timeline](/blog/pre-wed
 
 ## Combining body polishing with other services
 
-Many women book body polishing as part of a pre-function day at home, for example with a facial, manicure and pedicure. Check our [beauty packages](/beauty-packages-indore/), the [full services menu](/services/) or the [price list](/home-salon-price-list-indore/) to plan your visit. You can also book [body polishing at home in Indore](/facial-cleanup-at-home-indore/) directly.
+Many women book body polishing as part of a pre-function day at home, for example with a facial, manicure and pedicure. Check our [beauty packages](/beauty-packages-indore/), the [full services menu](/services/) or the [price list](/home-salon-price-list-indore/) to plan your visit. You can also book [body polishing at home in Indore](/body-polishing-massage-at-home-indore/) directly.
 
 ## Frequently asked questions
 

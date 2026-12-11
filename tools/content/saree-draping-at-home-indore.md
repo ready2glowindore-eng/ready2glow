@@ -2,31 +2,54 @@
 slug: saree-draping-at-home-indore
 type: landing
 title: Saree Draping at Home in Indore – ₹499 | Ready2Glow
-description: Saree draping at home in Indore for weddings, receptions and festivals. Neat, secure draping for women by Ready2Glow at ₹499. Book on WhatsApp.
+description: Saree draper at home in Indore for weddings, farewells and festivals. Neat, secure draping for ₹499. Book for one person or the family on WhatsApp.
 h1: Saree Draping at Home in Indore
 crumb: Saree Draping
 intro: Neat, secure saree draping at your home in Indore for weddings, receptions and festivals – so you can sit, walk and dance without worrying about your pleats. Saree draping costs ₹499.
 image: images/saree-draping.jpg
 image_alt: Saree draping service at home in Indore
-cards: saree-draping, party-makeup
+cards: saree-draping, lehenga-draping, party-makeup, party-hairstyle
 wa_text: Hi Ready2Glow, I want to book saree draping at home.
 published: 2026-11-14
+updated: 2026-12-11
 ---
 A saree that keeps slipping, or pleats that open up halfway through the function – it spoils the whole day. Ready2Glow is a home beauty service for women in Indore. We'll drape your saree at home, so you leave ready and don't have to travel in a half-done saree.
+
+## Saree and lehenga draping prices
+
+| Service | Time | Price |
+|---|---|---|
+| Saree Draping | 20 min | ₹499 |
+| Lehenga / Dupatta Draping | 20 min | ₹699 |
+| Party Hairstyle / Bun | 45 min | ₹799 |
+| Party Makeup | 90 min | ₹1,999 |
+
+Prices are per person. The final price is confirmed on WhatsApp.
 
 ## When women book saree draping at home
 
 - **Weddings and receptions** – for yourself, the bride's sisters or the mother of the bride
 - **Festivals** like Diwali, Karva Chauth, Teej and Navratri
 - **Haldi, mehendi and sangeet** functions where you change outfits
-- **Office events and farewells** where a saree is the dress code
+- **School and college farewells**, often a first saree, where it has to stay in place all day
+- **Office events** where a saree is the dress code
 - **Wearing a heavy silk or designer saree for the first time**, when you don't want to risk it
 
 Getting ready at home also means you don't have to carry heavy jewellery to a parlour.
 
-## Draping style
+## Which draping style should you choose?
 
-Want a particular style for a function? Tell us the style you want in the booking form's **Additional Instructions** and we'll confirm it on WhatsApp.
+- **Nivi drape:** the everyday classic, with front pleats and the pallu over the left shoulder. It suits most sarees.
+- **Open pallu:** soft and flowing, good for light georgette or chiffon.
+- **Pleated pallu:** neat and easy to manage, good for silk and for dancing.
+- **Seedha pallu:** the pallu comes over the right shoulder to the front, so a heavy border shows well.
+- **Belted or lehenga-style drape:** a modern look for sangeet and cocktail functions.
+
+Send a photo of your saree and the style you like. We will confirm on WhatsApp whether your beautician can do it and how long it will take.
+
+## Lehenga and dupatta draping
+
+A heavy dupatta needs more than a couple of pins. We set the pleats, fix the dupatta at the shoulder and waist, and pin it so the weight does not pull your hair or blouse. Keep the blouse, skirt and dupatta ready together.
 
 ## What to keep ready before your appointment
 
@@ -48,7 +71,9 @@ Getting ready for a big event? See our [beauty packages](/beauty-packages-indore
 
 ## Draping for the whole family
 
-Weddings often mean several sarees to drape on the same day. Add Saree Draping to your booking and mention the number of people in **Additional Instructions**. Our team will confirm the details on WhatsApp.
+Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and mention the number of people and the time everyone must be ready in **Additional Instructions**. Our team will confirm the plan on WhatsApp.
+
+Is the bride getting ready at the same address? See [bridal makeup at home](/bridal-makeup-at-home-indore/), which includes draping.
 
 ## Booking tips for weddings and festivals
 

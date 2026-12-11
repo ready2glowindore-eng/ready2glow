@@ -83,7 +83,7 @@ The **Monthly Pamper** package covers Fruit Facial, Full Legs Waxing, Manicure a
 
 - **Before a function:** facial 2–3 days before; waxing about a week before; threading 1–2 days before. Planning a wedding? Use our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/).
 - **After summer or travel:** add a D-Tan Pack (about 30 minutes) to your cleanup visit.
-- **Winter:** dry skin and cracked heels mean pedicures and moisturising matter more.
+- **Winter:** dry skin and cracked heels mean pedicures and moisturising matter more. Follow our [winter skin care routine](/blog/winter-skin-care-indore/) between appointments.
 - **Festival season:** book early. [Makeup](/makeup-artist-at-home-indore/) slots for festival dates should be booked 3–7 days ahead.
 
 ## Book your monthly routine at home

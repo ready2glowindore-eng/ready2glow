@@ -760,7 +760,7 @@
     {
       "id": "body-care",
       "name": "Body Care & Massage",
-      "page": "facial-cleanup-at-home-indore",
+      "page": "facial-cleanup-at-home-indore", "own_page": "body-polishing-massage-at-home-indore",
       "groups": [
         {
           "name": "Body Polishing & Scrub",
@@ -955,7 +955,7 @@
     {
       "id": "nails",
       "name": "Nails",
-      "page": "manicure-pedicure-at-home-indore",
+      "page": "manicure-pedicure-at-home-indore", "own_page": "nail-art-gel-polish-at-home-indore",
       "groups": [
         {
           "name": "Gel Polish & Nail Art",
@@ -1272,7 +1272,7 @@
     {
       "id": "mehndi",
       "name": "Mehndi",
-      "page": "makeup-artist-at-home-indore",
+      "page": "mehndi-artist-at-home-indore",
       "groups": [
         {
           "name": "Mehndi",

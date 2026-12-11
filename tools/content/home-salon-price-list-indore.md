@@ -1,9 +1,9 @@
 ---
 slug: home-salon-price-list-indore
 type: landing
-title: Home Salon Price List in Indore (2026) | Ready2Glow
-description: Home salon price list for women in Indore: Rica, honey and chocolate waxing, threading, facials, mani-pedi, nails, hair, makeup and mehndi prices.
-h1: Home Salon Price List in Indore
+title: Beauty Parlour Home Service Price List, Indore | Ready2Glow
+description: Ladies beauty parlour home service price list for Indore: waxing, threading, facials, mani-pedi, nails, hair, makeup and mehndi prices.
+h1: Beauty Parlour Home Service Price List in Indore
 crumb: Price List
 intro: Every Ready2Glow home beauty service for women in Indore, with its price and the usual time it takes – all in one place. The beautician brings the products, towels and disposable items to your home.
 image: images/cat-facials.jpg

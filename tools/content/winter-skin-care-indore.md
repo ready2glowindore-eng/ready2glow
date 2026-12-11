@@ -52,7 +52,7 @@ If you nod at two or more of these, it probably does:
 - **Hydrating Cleanup (₹749, 50 min):** a good pick when skin feels dry and looks dull.
 - **Fruit Facial (₹699, 60 min):** a gentle refresh before a get-together.
 - **Pedicure (₹549, 50 min):** soaking, scrubbing and care for rough feet.
-- **Hair Spa (₹799, 60 min):** conditioning for dry, frizzy hair.
+- **Hair Spa (₹799, 60 min):** conditioning for dry, frizzy hair. Read [what a hair spa can and can't do](/blog/hair-spa-benefits/).
 
 All of these can be done by a home beauty parlour, so you don't have to head out into the evening chill afterwards.
 

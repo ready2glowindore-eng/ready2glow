@@ -724,3 +724,12 @@ body.has-selection .toast { bottom: 96px; }
   .menu { padding-bottom: 72px; } /* room for the WhatsApp button */
   .menu-chips { margin: 0 -16px; padding: 2px 16px 10px; }
 }
+
+/* Google reviews */
+.reviews { list-style: none; margin: 14px 0 16px; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.review { background: var(--pink-50); border: 1px solid #f6d2e3; border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; max-width: 560px; }
+.review blockquote { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+.review-by { margin: 0; font-size: 13px; font-weight: 600; }
+.review-by span { font-weight: 400; color: var(--ink-2); }
+@media (min-width: 900px) { .reviews:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 961px) { .grid-page:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(180px, 240px)); } }

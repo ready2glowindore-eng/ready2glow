@@ -1,0 +1,14 @@
+{
+  "_readme": "Real Google reviews, copied word for word. Never edit the wording, add a review that is not on Google, or add star ratings here. 'tags' decides which service pages show it. Then run: python3 tools/build_pages.py",
+  "copied": "December 2026",
+  "reviews": [
+    {"name": "Meetali K.", "lang": "hi-Latn", "text": "Home service book karne se pehle thoda bahut dar lag raha tha lekin ready2glow ne mera sara dar dur kar diya thanku you for your service bahut acha experience raha", "tags": ["home", "about"]},
+    {"name": "Pikachu D.", "lang": "en", "text": "Loved the overall experience! Everyone was so welcoming and professional. Really happy with the service 💓😍", "tags": ["home", "about"]},
+    {"name": "Bhumika", "lang": "en", "text": "great work, flow less makeup, good service, good nature 💕💕💕", "tags": ["home", "makeup", "bridal"]},
+    {"name": "Garima S.", "lang": "en", "text": "An excellent platform for home services related to beauty, hair, and skin", "tags": ["home", "about"]},
+    {"name": "Ajay P.", "lang": "hi-Latn", "text": "Facial kar bha ke bhut acha result Mila Thank you so much", "tags": ["home", "facials"]},
+    {"name": "Avantika P.", "lang": "en", "text": "Thankyou ready2glow good experience,,😊", "tags": ["home"]},
+    {"name": "Ajay S.", "lang": "en", "text": "Facial Is Good to service and comfortable Wife", "tags": ["facials"]},
+    {"name": "Shubham K.", "lang": "hi-Latn", "text": "Service time per Mili Meri syster ko jo bahut achcha Laga", "tags": ["about"]}
+  ]
+}

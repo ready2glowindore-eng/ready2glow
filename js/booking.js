@@ -16,6 +16,13 @@
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
+  /* ---------- Analytics (Google Tag Manager) ----------
+     Never pass the customer's name, phone, area or notes here. */
+  function track(event, data) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: event, page_path: location.pathname }, data || {}));
+  }
+
   /* ---------- Catalogue from DOM ---------- */
   var catalog = {};
   $$('.svc[data-id]').forEach(function (el) {
@@ -306,6 +313,10 @@
     return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
   }
 
+  // The full booking link holds the customer's name and phone, so it is kept out of the
+  // page's links (analytics records the address of clicked links).
+  var lastBookingUrl = '';
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var formError = $('.js-form-error', form);
@@ -315,7 +326,13 @@
     if (!data) return;
 
     var url = whatsappUrl(buildMessage(data));
-    $('.js-wa-fallback').href = url;
+    lastBookingUrl = url;
+    track('booking_request', {
+      currency: 'INR',
+      value: total(),
+      services_count: selected.length,
+      services: selectedItems().map(function (s) { return s.name; }).join(', ')
+    });
     var win = window.open(url, '_blank');   // opened synchronously on submit, so not popup-blocked
     if (win) { try { win.opener = null; } catch (err) { /* ignore */ } }
     showView('done');                       // never claims confirmation – the customer still has to press Send
@@ -326,6 +343,15 @@
   document.addEventListener('click', function (e) {
     var t = e.target;
     var card = t.closest('.svc[data-id]');
+
+    if (t.closest('.js-wa-fallback') && lastBookingUrl) {
+      e.preventDefault();
+      window.open(lastBookingUrl, '_blank', 'noopener');
+      return;
+    }
+    var waLink = t.closest('a[href^="https://wa.me/"]');
+    if (waLink) track('whatsapp_click');
+    if (t.closest('a[href^="tel:"]')) track('call_click');
 
     if (t.closest('.js-toggle') && card) { toggleService(card.dataset.id); return; }
     if (t.closest('.js-remove') && card) { removeService(card.dataset.id); toast(catalog[card.dataset.id].name + ' removed'); return; }

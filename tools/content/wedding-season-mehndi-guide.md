@@ -1,8 +1,8 @@
 ---
 slug: blog/wedding-season-mehndi-guide
 type: article
-title: Mehndi at Home in Indore: Wedding Guide | Ready2Glow
-description: Mehndi at home for wedding season: when to apply it, how to get a deeper colour, aftercare and prices for guest and bridal mehndi in Indore.
+title: Wedding Mehndi: Darker Colour & Aftercare | Ready2Glow
+description: How to get a darker mehndi colour for a wedding: when to apply it, how to prepare your hands, aftercare tips and how to avoid unsafe black cones.
 h1: Wedding Season Mehndi: How to Get a Deep, Beautiful Colour
 crumb: Wedding Season Mehndi
 intro: The outfit is ready and the playlist is set. Now for the part everyone photographs: your hands. Here is how to time your mehndi, care for it and choose the right design.
@@ -12,6 +12,7 @@ cards: mehndi-both-hands, guest-mehndi, bridal-mehndi
 related: blog/pre-wedding-beauty-timeline, blog/wedding-guest-beauty-prep, blog/gel-polish-nail-art-guide
 wa_text: Hi Ready2Glow, I want to book mehndi at home.
 published: 2026-12-07
+updated: 2026-12-11
 ---
 ## When should you apply it?
 
@@ -26,9 +27,9 @@ Mehndi colour usually deepens over the first day or two. Apply it **1–2 days b
 | Both hands | 40 min | ₹449 |
 | Both hands, full | 75 min | ₹799 |
 | Feet | 40 min | ₹499 |
-| Bridal mehndi | 4–5 hr | ₹3,999 |
+| Bridal mehndi | 4–5 hr | from ₹3,999 |
 
-*The final price is confirmed on WhatsApp.*
+*The final price is confirmed on WhatsApp.* Ready to book? See our [mehndi artist at home](/mehndi-artist-at-home-indore/) page.
 
 ## Before the artist arrives
 

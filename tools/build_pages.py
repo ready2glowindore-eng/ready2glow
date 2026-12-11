@@ -20,7 +20,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ready2glow.in/"
 TODAY = date.today().isoformat()
-PRIVACY_UPDATED = "11 November 2026"  # change only when the policy text changes
+PRIVACY_UPDATED = "11 December 2026"  # change only when the policy text changes
 E = html.escape
 
 # --------------------------------------------------------------------------
@@ -31,8 +31,8 @@ PAGES = [
         "cat": "facials",
         "slug": "facial-cleanup-at-home-indore",
         "name": "Facial & Cleanup",
-        "title": "Facial & Cleanup at Home in Indore | Ready2Glow",
-        "description": "Facials, cleanup, bleach, D-Tan and body polishing at home for women in Indore – fruit, gold, O3+ and Korean facials. Book on WhatsApp.",
+        "title": "Facial at Home in Indore – Cleanup & D-Tan | Ready2Glow",
+        "description": "Facial at home for women in Indore: fruit, gold, O3+ and Korean facials, plus cleanup, bleach, D-Tan and body polishing. See prices and book on WhatsApp.",
         "h1": "Facial & Cleanup at Home in Indore",
         "intro": "Get fresh, glowing skin without leaving your home. Our beauticians bring a complete facial kit to your doorstep anywhere in Indore – from a quick deep-cleansing cleanup to a luxurious gold facial before a function.",
         "guide_title": "Which facial is right for you?",
@@ -41,7 +41,16 @@ PAGES = [
             ("Fruit Facial", "Gentle and refreshing, suitable for most skin types. Great when your skin looks dull or tired."),
             ("Gold Facial", "A popular choice 2–3 days before weddings, parties and festivals for a radiant, glowing finish."),
             ("D-Tan Pack", "Helps reduce sun tan on the face and neck – a good add-on after summer or travel."),
+            ("Korean Glass-Skin Facial", "A hydration-focused facial for a dewy finish. A good pick when skin feels dry or looks tired."),
+            ("O3+ Facials", "Professional-range facials for a brighter, more even look before a big function."),
         ],
+        "more": """
+## Body polishing at home
+
+Body polishing is a full-body scrub, massage and pack that leaves skin soft and smooth. Women often book it before a wedding or in winter, when skin turns dry. Choose a quick back polish before a backless blouse, or a full-body polish for a bigger occasion. See [body polishing and massage at home](/body-polishing-massage-at-home-indore/) for every option and price.
+
+It is a glow treatment, not a permanent skin-lightening one. Our [body polishing guide](/blog/body-polishing-at-home-indore/) compares each option, and our [winter skin care guide](/blog/winter-skin-care-indore/) covers what to do between appointments.
+""",
         "steps": ["Skin check and cleansing", "Scrub and steam to open pores", "Massage with facial cream", "Face pack or mask", "Toner and moisturiser to finish"],
         "aftercare": ["Avoid direct sun and heavy makeup for 24 hours.", "Don't use scrubs or face wash with strong actives for 2 days.", "Drink plenty of water and keep your skin moisturised.", "Book your facial 2–3 days before an event, not on the same day."],
         "faqs": [
@@ -55,8 +64,8 @@ PAGES = [
         "cat": "waxing",
         "slug": "waxing-at-home-indore",
         "name": "Waxing",
-        "title": "Waxing at Home in Indore – Arms, Legs & Body | Ready2Glow",
-        "description": "Waxing at home for women in Indore – Honey, Rica, Chocolate and peel-off wax for arms, legs, full body, face and bikini. Book on WhatsApp.",
+        "title": "Waxing at Home in Indore – Rica & Honey | Ready2Glow",
+        "description": "Waxing at home for women in Indore with honey, Rica or chocolate wax. Full arms, legs, full body, face and bikini. Fresh strips every visit. Book on WhatsApp.",
         "h1": "Waxing at Home in Indore",
         "intro": "Smooth, long-lasting results in the privacy of your home. Ready2Glow beauticians carry everything needed for clean, comfortable waxing – so you can skip the parlour queue and book a slot that suits you.",
         "guide_title": "Which wax should you choose?",
@@ -66,6 +75,21 @@ PAGES = [
             ("Chocolate / roll-on wax", "A premium, gentle wax with a smooth finish – nice before functions and for tanned skin."),
             ("Peel-off (stripless) wax", "Hardens and peels away without strips – the gentlest option for the face and bikini area."),
         ],
+        "more": """
+## Full body waxing at home
+
+Full body waxing covers arms, underarms, legs, stomach and back, and takes about 90 minutes. Bikini waxing is separate, so add it if you need it. 
+
+| Full body wax price for women | Time | Price |
+|---|---|---|
+| Honey wax | 90 min | ₹999 |
+| Rica wax | 90 min | ₹1,599 |
+| Chocolate wax | 90 min | ₹1,799 |
+
+The final price is confirmed on WhatsApp.
+
+Not sure which wax to pick? Read [Rica vs honey vs chocolate wax](/blog/rica-vs-honey-vs-chocolate-wax/) for a side-by-side comparison with prices.
+""",
         "steps": ["Skin cleansed and prepped with powder", "Wax applied in the direction of hair growth", "Strip removed quickly against hair growth", "Soothing post-wax lotion applied"],
         "aftercare": ["Avoid hot showers, saunas and swimming for 24 hours.", "Skip deodorant and perfume on freshly waxed skin for a few hours.", "Wear loose clothing to reduce friction.", "Exfoliate gently after 2–3 days to prevent ingrown hair."],
         "faqs": [
@@ -101,6 +125,7 @@ PAGES = [
         "cat": "mani-pedi",
         "slug": "manicure-pedicure-at-home-indore",
         "name": "Manicure & Pedicure",
+        "from": ("Manicure from", "manicure"),
         "title": "Manicure & Pedicure at Home in Indore | Ready2Glow",
         "description": "Manicure, pedicure and spa pedicure at home for women in Indore – nail shaping, cuticle care, scrub, massage and polish. Book on WhatsApp.",
         "h1": "Manicure & Pedicure at Home in Indore",
@@ -111,6 +136,15 @@ PAGES = [
             ("Pedicure", "Foot soak, scrub, callus care, massage and polish – great for tired feet."),
             ("Spa Pedicure", "An indulgent pedicure with a mask and longer massage for extra relaxation."),
         ],
+        "more": """
+## Want gel polish or nail art too?
+
+Gel polish, French tips and nail art are in the **Nails** part of the menu above, so you can add them to the same visit. For prices by nail, designs and how to plan them, see [nail art and gel polish at home](/nail-art-gel-polish-at-home-indore/).
+
+## Single service or mani-pedi combo?
+
+A classic manicure and a classic pedicure cost ₹998 when booked separately. The Classic Mani-Pedi Combo covers hands and feet for ₹899 and takes about 90 minutes. Choose the Spa Mani-Pedi Combo (₹1,399, about two hours) if you want more time on massage and care.
+""",
         "steps": ["Old polish removed and nails shaped", "Soak in warm water", "Cuticle care and scrub", "Relaxing massage", "Nail polish of your choice"],
         "aftercare": ["Let polish dry fully – avoid water for 30 minutes.", "Moisturise hands and feet daily.", "Wear gloves while washing dishes to protect your nails."],
         "faqs": [
@@ -123,8 +157,9 @@ PAGES = [
         "cat": "hair",
         "slug": "hair-spa-at-home-indore",
         "name": "Hair Care",
-        "title": "Hair Spa & Hair Care at Home in Indore | Ready2Glow",
-        "description": "Hair spa, relaxing head massage and hair cut at home for women in Indore – nourishing hair care at your doorstep. Book on WhatsApp.",
+        "from": ("Hair spa from", "hair-spa"),
+        "title": "Hair Spa at Home in Indore – Keratin, Colour | Ready2Glow",
+        "description": "Hair spa, keratin and hair colour at home for women in Indore, plus cuts and styling. See prices and times, choose your slot and book on WhatsApp.",
         "h1": "Hair Spa & Hair Care at Home in Indore",
         "intro": "Soft, shiny, healthy hair without stepping out. Ready2Glow brings deep-conditioning hair spas, stress-relieving head massages and stylish hair cuts to your home anywhere in Indore.",
         "guide_title": "Hair services",
@@ -132,7 +167,26 @@ PAGES = [
             ("Hair Spa", "Deep-conditioning treatment with massage and steam for dry, frizzy or damaged hair."),
             ("Head Massage", "Relaxing oil massage that relieves stress and nourishes the scalp."),
             ("Hair Cut", "A trendy cut or simple trim, styled the way you like."),
+            ("Hair Colour", "A root touch-up to cover regrowth, or one colour from root to tip."),
+            ("Keratin Hair Spa", "A protein spa for frizzy or damaged hair."),
         ],
+        "more": """
+## Hair colour at home
+
+Choose **Root Touch-up** to cover regrowth, or **Global Hair Colour** for one shade from root to tip. If you already have a colour you like, book the application-only option and we will apply yours. Longer or thicker hair needs more product, so send a photo of your hair on WhatsApp and the team will confirm the price first.
+
+If you have sensitive skin or have ever reacted to hair colour, do a patch test at least 48 hours before the appointment.
+
+## Keratin hair spa or keratin treatment?
+
+| | Keratin hair spa | Keratin / smoothening |
+|---|---|---|
+| Time | About 75 minutes | About 3 hours |
+| Good for | Softer, smoother feel | Reducing frizz for longer |
+| Price | Fixed | Depends on hair length |
+
+Both are in the menu above. Only need a trim or a party style? See [haircut at home](/haircut-at-home-indore/). Not sure whether you need either? Read [is hair spa good for your hair](/blog/hair-spa-benefits/).
+""",
         "steps": ["Hair and scalp check", "Shampoo and conditioning", "Hair spa cream and massage", "Steam to help absorption", "Rinse and finish"],
         "aftercare": ["Avoid heat styling for 24 hours after a hair spa.", "Use a mild, sulphate-free shampoo.", "Book a hair spa every 3–4 weeks for best results."],
         "faqs": [
@@ -145,15 +199,47 @@ PAGES = [
         "cat": "makeup",
         "slug": "makeup-artist-at-home-indore",
         "name": "Makeup & Styling",
-        "title": "Makeup Artist at Home in Indore | Ready2Glow",
-        "description": "Book a makeup artist at home in Indore for party makeup and saree draping – for weddings, functions and festivals. Book on WhatsApp.",
-        "h1": "Makeup Artist at Home in Indore",
+        "from": ("Guest makeup from", "guest-makeup"),
+        "title": "Party Makeup Artist at Home in Indore | Ready2Glow",
+        "description": "Book a makeup artist at home in Indore for parties, receptions and family functions. Guest, party and HD makeup with saree draping. Book on WhatsApp.",
+        "h1": "Makeup Artist at Home in Indore for Parties & Functions",
+        "short": "Makeup Artist at Home",
         "intro": "Look your best for weddings, parties, festivals and functions – without rushing to a salon. Our makeup artists come to your home with professional products and finish with neat saree draping if you need it.",
         "guide_title": "Makeup & styling services",
         "guide": [
             ("Party Makeup", "A complete, long-lasting look for parties, receptions and festivals, matched to your outfit."),
             ("Saree Draping", "Neat, secure draping in your preferred style so you can move comfortably all day."),
+            ("HD Party Makeup", "A smoother, camera-ready finish for functions with a lot of photos and video."),
+            ("Guest Makeup", "A softer look for family members and guests."),
         ],
+        "more": """
+## Party makeup or HD makeup?
+
+Regular party makeup suits most receptions, birthdays and festivals. HD makeup uses finer, camera-ready products, so it is worth considering when there will be close-up photos or video. For an evening function, tell us your outfit colour and share a reference photo on WhatsApp.
+
+## Getting ready for a wedding?
+
+- **You are the bride:** see [bridal makeup at home](/bridal-makeup-at-home-indore/) for regular, HD and airbrush looks.
+- **You are wearing a saree or lehenga:** add [draping at home](/saree-draping-at-home-indore/) to the same visit.
+- **You want mehndi too:** book a [mehndi artist at home](/mehndi-artist-at-home-indore/) a day or two before the function.
+- **You need a hairstyle:** party hairstyles, blow dry and curls are on our [haircut and hairstyle page](/haircut-at-home-indore/).
+
+## Engagement and reception makeup
+
+Engagement / Reception Makeup is ₹4,999 and takes about two hours. It is a full look with the hairstyle for the bride-to-be, so it sits between party makeup and bridal makeup. Draping is separate: saree draping is ₹499 and lehenga or dupatta draping is ₹699. Share your outfit, jewellery and function time on WhatsApp, and book as soon as the date is fixed.
+
+## Makeup artist price list
+
+| Look | Time | Price |
+|---|---|---|
+| Family / Guest Makeup | 60 min | ₹1,499 |
+| Party Makeup | 90 min | ₹1,999 |
+| HD Party Makeup | 90 min | ₹2,999 |
+| Engagement / Reception Makeup | 2 hr | ₹4,999 |
+| Eyelash application | 15 min | ₹299 |
+
+The final price is confirmed on WhatsApp.
+""",
         "steps": ["Discuss your outfit and the look you want", "Skin prep and base", "Eyes, contour and lips", "Setting for long wear", "Saree draping (if booked)"],
         "aftercare": ["Remove makeup gently with a cleanser or micellar water before sleeping.", "Moisturise well after removing makeup.", "For an event, book 2–3 days ahead so we can confirm your preferred time."],
         "faqs": [
@@ -194,22 +280,30 @@ INFO_PAGES = [
           <li><strong>Glow Essentials</strong> – a quick monthly refresh: cleanup, threading and arms waxing.</li>
           <li><strong>Party Ready</strong> – gold facial, party makeup and saree draping for functions and festivals.</li>
           <li><strong>Monthly Pamper</strong> – facial, legs waxing, manicure and pedicure for complete self-care.</li>
-          <li><strong>Pre-Bridal Glow</strong> – a complete pre-wedding routine; book it 2–3 days before the big day.</li>
+          <li><strong>Pre-Bridal Glow</strong> – a complete pre-wedding routine; book it 2–3 days before the big day. <a href="../pre-bridal-package-indore/">See what the pre-bridal package includes</a>.</li>
         </ul>
-        <p>You can also add individual services to any package – see all {services_links}.</p>
+        <p>You can also add individual services to any package – see all {services_links}. Planning a wedding? Start with <a href="../bridal-makeup-at-home-indore/">bridal makeup at home</a> and our <a href="../blog/pre-wedding-beauty-timeline/">pre-wedding beauty timeline</a>.</p>
 """,
     },
     {
         "slug": "areas-we-serve-indore",
         "name": "Areas We Serve",
-        "title": "Areas We Serve in Indore | Ready2Glow Home Beauty",
-        "description": "Ready2Glow provides beauty parlour services at home across Indore – Vijay Nagar, Palasia, Bhawarkuan, Nipania, Rau, Annapurna, Sudama Nagar and more.",
-        "h1": "Home Beauty Services Across Indore",
+        "title": "Home Beautician in Vijay Nagar, Rau & Indore | Ready2Glow",
+        "description": "Find a home beautician near you in Indore. We visit Vijay Nagar, Palasia, Nipania, Bhawarkuan, Rau, Annapurna and more, 8 AM to 8 PM, all seven days.",
+        "h1": "Home Beautician Service Areas in Indore",
         "intro": "Looking for a beautician at home near you? Ready2Glow beauticians visit homes across Indore. Here are the localities we regularly serve.",
         "schema_type": "WebPage",
         "body": "{areas_html}" + """
         <h2 class="h-sm">Don’t see your area?</h2>
         <p>We are growing across Indore. Add your locality in the booking form and our team will tell you on WhatsApp if a beautician is available for your area and time slot.</p>
+        <h2 class="h-sm">How we plan a visit to your area</h2>
+        <ul class="tick-list">
+          <li><strong>Timings</strong> – appointments run from 8 AM to 8 PM, all seven days.</li>
+          <li><strong>Your locality</strong> – add a nearby landmark in the booking form so the beautician can find you easily.</li>
+          <li><strong>Your slot</strong> – the team checks who is available near you and confirms on WhatsApp. If your time is taken, they suggest another.</li>
+          <li><strong>Final price</strong> – it is confirmed on WhatsApp before the visit, so there are no surprises at the door.</li>
+          <li><strong>Busy dates</strong> – for weddings and festivals, book 3–7 days ahead.</li>
+        </ul>
         <h2 class="h-sm">Services available at home</h2>
         <p>All of our {services_links} are available across these areas.</p>
 """,
@@ -225,6 +319,9 @@ INFO_PAGES = [
         "body": """
         <h2 class="h-sm">What we do</h2>
         <p>We offer {services_links} at home. You choose the services you want, pick a date and time, and a trained beautician arrives at your door with everything needed for the appointment.</p>
+        <h2 class="h-sm">Who comes to your home?</h2>
+        <p>A female beautician. Our team matches your booking to a beautician who does the services you chose, then confirms her visit and time on WhatsApp. If you liked someone who visited before, mention her name in the booking form and we will check if she is free.</p>
+        <p>First time booking a beautician at home? Read our <a href="../blog/is-home-salon-service-safe/">home salon safety checklist</a> and <a href="../blog/home-beauty-parlour-indore/">first-visit guide</a>.</p>
         <h2 class="h-sm">Our promise</h2>
         <ul class="tick-list">
           <li><strong>Hygiene first</strong> – sanitised tools and single-use items such as wax strips, spatulas and threads for every customer.</li>
@@ -239,6 +336,8 @@ INFO_PAGES = [
           <li>WhatsApp opens with your booking request – just press Send.</li>
           <li>Our team replies to confirm your beautician and time.</li>
         </ol>
+        <h2 class="h-sm">Find us on Google</h2>
+        <p>You can see Ready2Glow on <a href="https://maps.app.goo.gl/eJLZRbQXYgYMX61b9" target="_blank" rel="noopener">Google Maps</a>. If we have visited you, an honest review there helps other women in Indore decide.</p>
 """,
     },
     {
@@ -259,6 +358,16 @@ INFO_PAGES = [
         <p>8:00 AM – 8:00 PM, Monday to Sunday.</p>
         <h2 class="h-sm">Service area</h2>
         <p>We provide home beauty services across Indore, Madhya Pradesh. <a href="../areas-we-serve-indore/">See the areas we serve</a>.</p>
+        <h2 class="h-sm">What to send us on WhatsApp</h2>
+        <ul class="tick-list">
+          <li>The services you want, and how many people they are for</li>
+          <li>Your locality in Indore and a nearby landmark</li>
+          <li>Your preferred date and time, plus a second choice</li>
+          <li>Any allergy, sensitive skin or recent skin treatment</li>
+          <li>For bridal makeup or mehndi, the function time and a reference photo</li>
+        </ul>
+        <h2 class="h-sm">Need to change a booking?</h2>
+        <p>Message us on the same WhatsApp chat as early as you can with the new date or time. The team will tell you which slots are open.</p>
         <h2 class="h-sm">Book an appointment</h2>
         <p>Choose from our {services_links}, then tap <strong>Book Now</strong> to send your booking request on WhatsApp.</p>
         <p><button type="button" class="btn-wa js-open-booking">{wa_svg} Book Now on WhatsApp</button></p>
@@ -282,6 +391,8 @@ INFO_PAGES = [
         <p>Messages you send us are delivered through WhatsApp, which is operated by WhatsApp LLC under its own privacy policy and terms.</p>
         <h2 class="h-sm">Information stored in your browser</h2>
         <p>To keep your selected services while you browse, the website stores the list of selected services in your browser’s local storage. It does not include your name or phone number, and you can clear it at any time by removing the services or clearing your browser data.</p>
+        <h2 class="h-sm">Website analytics</h2>
+        <p>We use Google Tag Manager and Google Analytics to understand how the website is used, such as which pages are visited, which services are added to a booking request, and whether the WhatsApp or call buttons are tapped. Google Analytics uses cookies and receives technical details such as your device type and approximate location. We do not send it your name, phone number, locality or instructions from the booking form. You can block analytics cookies in your browser settings.</p>
         <h2 class="h-sm">Third-party services</h2>
         <p>The website loads fonts from Google Fonts, which may receive your IP address as part of delivering the font files. The site is hosted on GitHub Pages.</p>
         <h2 class="h-sm">Contact</h2>
@@ -290,21 +401,37 @@ INFO_PAGES = [
     },
 ]
 
+# Bookable landing pages written in tools/content/*.md: (slug, short name, link text)
+EXTRA_SERVICES = [
+    ("haircut-at-home-indore", "haircuts", "Haircut at Home"),
+    ("nail-art-gel-polish-at-home-indore", "nail art and gel polish", "Nail Art & Gel Polish at Home"),
+    ("body-polishing-massage-at-home-indore", "body polishing and massage", "Body Polishing & Massage at Home"),
+    ("pre-bridal-package-indore", "pre-bridal package", "Pre-Bridal Package at Home"),
+    ("bridal-makeup-at-home-indore", "bridal makeup", "Bridal Makeup at Home"),
+    ("saree-draping-at-home-indore", "saree draping", "Saree Draping at Home"),
+    ("mehndi-artist-at-home-indore", "mehndi", "Mehndi Artist at Home"),
+]
+
 ALL_SLUGS = [p["slug"] for p in PAGES] + [p["slug"] for p in INFO_PAGES]
 
 # Related guides shown on each service page (slug → must exist in tools/content/)
 _HOW_OFTEN = ("How often to get a facial, waxing and threading", "blog/how-often-facial-waxing-threading")
 _VS = ("Home salon vs beauty parlour", "blog/home-salon-vs-beauty-parlour")
 GUIDES = {
-    "facials": [("Cleanup vs facial – which one do you need?", "blog/cleanup-vs-facial"),
+    "facials": [("Winter skin care routine", "blog/winter-skin-care-indore"),
+                ("Body polishing: steps, prices and timing", "blog/body-polishing-at-home-indore"),
+                ("Cleanup vs facial – which one do you need?", "blog/cleanup-vs-facial"),
                 ("Gold facial vs fruit facial", "blog/gold-facial-vs-fruit-facial"), _HOW_OFTEN],
-    "waxing": [("Waxing: how to prepare and aftercare", "blog/waxing-before-and-after-care"),
+    "waxing": [("Rica vs honey vs chocolate wax", "blog/rica-vs-honey-vs-chocolate-wax"),
+               ("Waxing: how to prepare and aftercare", "blog/waxing-before-and-after-care"),
                ("Threading vs waxing for the face", "blog/threading-vs-waxing-face"), _HOW_OFTEN],
     "threading": [("Threading vs waxing for upper lip, eyebrows and face", "blog/threading-vs-waxing-face"), _HOW_OFTEN,
                   ("Is home salon service safe?", "blog/is-home-salon-service-safe")],
-    "mani-pedi": [("Manicure vs pedicure vs spa pedicure", "blog/manicure-vs-pedicure-vs-spa-pedicure"), _HOW_OFTEN, _VS],
-    "hair": [("Is hair spa good for your hair?", "blog/hair-spa-benefits"), _HOW_OFTEN, _VS],
-    "makeup": [("Saree draping at home", "saree-draping-at-home-indore"),
+    "mani-pedi": [("Gel polish vs nail art vs French tips", "blog/gel-polish-nail-art-guide"),
+                  ("Manicure vs pedicure vs spa pedicure", "blog/manicure-vs-pedicure-vs-spa-pedicure"), _HOW_OFTEN, _VS],
+    "hair": [("Winter skin care routine", "blog/winter-skin-care-indore"), ("Is hair spa good for your hair?", "blog/hair-spa-benefits"), _HOW_OFTEN, _VS],
+    "makeup": [("Bridal makeup cost in Indore", "blog/bridal-makeup-cost-indore"),
+               ("Wedding mehndi: darker colour and aftercare", "blog/wedding-season-mehndi-guide"),
                ("Wedding guest beauty prep", "blog/wedding-guest-beauty-prep"),
                ("Pre-wedding beauty timeline", "blog/pre-wedding-beauty-timeline")],
 }
@@ -317,6 +444,25 @@ CATS = SERVICES["categories"]
 CAT_BY_ID = {c["id"]: c for c in CATS}
 PACKAGES = SERVICES["packages"]
 WA_LINK = "https://wa.me/918820369048"
+
+REVIEWS = json.load(open(os.path.join(ROOT, "tools", "reviews.json"), encoding="utf-8"))
+MAPS_LINK = "https://maps.app.goo.gl/eJLZRbQXYgYMX61b9"
+
+def reviews_block(tag, title="What Customers Say on Google"):
+    """Word-for-word Google reviews. No review schema on purpose: Google ignores self-published ratings."""
+    rs = [r for r in REVIEWS["reviews"] if tag in r["tags"]]
+    if not rs:
+        return ""
+    cards = "\n".join(f'''          <li class="review"><blockquote lang="{r["lang"]}">{E(r["text"])}</blockquote><p class="review-by">{E(r["name"])} <span>· Google review</span></p></li>''' for r in rs)
+    return f'''    <section class="section section-tight" aria-label="Customer reviews">
+      <div class="container">
+        <h2 class="h-sm">{E(title)}</h2>
+        <ul class="reviews">
+{cards}
+        </ul>
+        <p class="areas">Copied word for word in {E(REVIEWS["copied"])}. <a href="{MAPS_LINK}" target="_blank" rel="noopener">See all our reviews on Google</a>.</p>
+      </div>
+    </section>'''
 
 def rupee(n):
     return "₹" + f"{n:,}"
@@ -534,8 +680,12 @@ def page_items(p):
     return [it for c in cats_for_page(p) for g in c["groups"] for it in g["items"]]
 
 def page_start_price(p):
-    """Lowest price in the page's main category (shown as "Starting at")."""
-    return min(it["min_price"] for g in cats_for_page(p)[0]["groups"] for it in g["items"])
+    """(label, price) shown in the page hero and on the home tile.
+    "from" in PAGES picks a representative service, so a small add-on never sets the headline price."""
+    if p.get("from"):
+        label, item_id = p["from"]
+        return label, ITEM_BY_ID[item_id]["min_price"]
+    return "Starting at", min(it["min_price"] for g in cats_for_page(p)[0]["groups"] for it in g["items"])
 
 # --------------------------------------------------------------------------
 # Generated blocks inside index.html (between <!-- GEN:x --> markers)
@@ -568,16 +718,25 @@ def home_services_block():
         </div>
         <div class="center center-gap"><button type="button" class="btn-ghost js-view-all" aria-expanded="false">View All</button> <a class="btn-pink" href="services/">Full Menu &amp; Prices ({total} services) →</a></div>'''
 
+def tile_price(text, slug, label, price):
+    return re.sub(rf'(<a class="cat-tile" href="{slug}/">.*?<span class="cat-from">)[^<]*<b>₹[\d,]+(</b>)',
+                  lambda m: f"{m.group(1)}{E(label)} <b>{rupee(price)}{m.group(2)}", text, count=1, flags=re.S)
+
 def patch_index(text):
+    text = gen_block(text, "reviews", reviews_block("home"))
     text = gen_block(text, "services", home_services_block())
     text = gen_block(text, "deals", "\n".join(render_pkg_card(p) for p in PACKAGES))
     text = gen_block(text, "popular", "\n".join(render_card(ITEM_BY_ID[i], n + 1) for n, i in enumerate(SERVICES["home_popular"])))
     # "Starting at" prices on the category tiles
     for p in PAGES:
-        lo = page_start_price(p)
-        text = re.sub(rf'(<a class="cat-tile" href="{p["slug"]}/">.*?Starting at <b>)₹[\d,]+(</b>)',
-                      lambda m: m.group(1) + rupee(lo) + m.group(2), text, count=1, flags=re.S)
+        text = tile_price(text, p["slug"], *page_start_price(p))
+    for slug, item_id in (("bridal-makeup-at-home-indore", "bridal-makeup"), ("saree-draping-at-home-indore", "saree-draping"),
+                          ("mehndi-artist-at-home-indore", "guest-mehndi"), ("haircut-at-home-indore", "hair-cut"),
+                          ("nail-art-gel-polish-at-home-indore", "gel-polish-feet"), ("body-polishing-massage-at-home-indore", "back-polishing")):
+        text = tile_price(text, slug, "Starting at", ITEM_BY_ID[item_id]["min_price"])
     pk = {p["id"]: p for p in PACKAGES}
+    if "pkg-pre-bridal" in pk:
+        text = tile_price(text, "pre-bridal-package-indore", "Package at", pk["pkg-pre-bridal"]["price"])
     text = re.sub(r'(<span class="hero-box">)₹[\d,]+', lambda m: m.group(1) + rupee(min(p["price"] for p in PACKAGES)), text, count=1)
     if "pkg-party-ready" in pk:
         p = pk["pkg-party-ready"]
@@ -663,7 +822,7 @@ def ld(obj):
 def render(p):
     cat, url = p["cat"], SITE + p["slug"] + "/"
     items = page_items(p)
-    start = page_start_price(p)
+    start_label, start = page_start_price(p)
     others = [o for o in PAGES if o is not p]
 
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -686,7 +845,17 @@ def render(p):
           <summary>{E(q)}</summary>
           <p>{E(a)}</p>
         </details>''' for q, a in p["faqs"])
-    other_links = "\n".join(f'          <li><a href="../{o["slug"]}/">{E(o["h1"].replace(" in Indore", ""))}</a></li>' for o in others)
+    other_links = "\n".join(f'          <li><a href="../{o["slug"]}/">{E(o.get("short") or o["h1"].replace(" in Indore", ""))}</a></li>' for o in others)
+    other_links += "\n" + "\n".join(f'          <li><a href="../{s}/">{E(t)}</a></li>' for s, _, t in EXTRA_SERVICES)
+    more_html = ""
+    if p.get("more"):
+        more_html = f'''
+    <section class="section">
+      <div class="container prose">
+{md_to_html(p["more"].strip())}
+      </div>
+    </section>
+'''
     menu_html = render_menu(cats_for_page(p), "../", show_titles=len(cats_for_page(p)) > 1)
     guides = [("Full home salon price list", "home-salon-price-list-indore")] + GUIDES.get(cat, [])
     guide_links = ('          <h2 class="h-sm">Helpful Guides</h2>\n          <ul class="other-links">\n'
@@ -739,7 +908,7 @@ def render(p):
           <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">{E(p["name"])}</span></nav>
           <h1 id="page-title">{E(p["h1"])}</h1>
           <p class="page-hero-sub">{E(p["intro"])}</p>
-          <p class="page-hero-from">Starting at <b>{rupee(start)}</b></p>
+          <p class="page-hero-from">{E(start_label)} <b>{rupee(start)}</b></p>
           <div class="page-hero-cta">
             <a class="btn-yellow" href="#services">Choose Services</a>
           </div>
@@ -755,7 +924,7 @@ def render(p):
           <h2 id="svc-title">{E(p["name"])} Services &amp; Prices</h2>
         </header>
 {menu_html}
-        <p class="center"><a class="btn-ghost" href="../services/">See all services &amp; prices</a></p>
+        <p class="center"><a class="btn-ghost" href="../services/">See the full services menu</a></p>
       </div>
     </section>
 
@@ -788,6 +957,8 @@ def render(p):
       </div>
     </section>
 
+{more_html}
+{reviews_block(cat)}
     <section class="section" id="book" aria-labelledby="book-title">
       <div class="container book-wrap book-wrap-page">
         <div class="book-main">
@@ -830,6 +1001,7 @@ def render(p):
 
 def services_links_html():
     links = [f'<a href="../{p["slug"]}/">{E(p["name"].lower())}</a>' for p in PAGES]
+    links += [f'<a href="../{s}/">{E(n)}</a>' for s, n, _ in EXTRA_SERVICES]
     return "services – " + ", ".join(links[:-1]) + " and " + links[-1]
 
 def areas_html():
@@ -915,6 +1087,7 @@ def render_info(p):
 {body}
       </div>
     </section>
+{reviews_block("about") if p["slug"] == "about-us" else ""}
   </main>
 
 {page_tail}</body>
@@ -941,7 +1114,8 @@ def build_404():
       <h1 class="h-sm">Sorry, this page doesn’t exist</h1>
       <p>The page you’re looking for may have moved. Explore our home beauty services in Indore instead:</p>
       <ul class="other-links">
-{chr(10).join(f'        <li><a href="{p["slug"]}/">{E(p["h1"])}</a></li>' for p in PAGES)}
+{chr(10).join(f'        <li><a href="{p["slug"]}/">{E(p.get("short") or p["h1"])}</a></li>' for p in PAGES)}
+{chr(10).join(f'        <li><a href="{s}/">{E(t)}</a></li>' for s, _, t in EXTRA_SERVICES)}
       </ul>
       <p><a class="btn-ghost" href="./">Go to Home</a></p>
     </div>
@@ -962,7 +1136,7 @@ def price_tables_md():
     """Markdown price tables for every category (used by {{price_tables}} in tools/content)."""
     out = []
     for c in CATS:
-        page = c.get("page")
+        page = c.get("own_page") or c.get("page")   # own_page: a dedicated landing page in tools/content
         out.append(f"## {c['name']} at home\n")
         for g in c["groups"]:
             if len(c["groups"]) > 1:
@@ -1067,7 +1241,7 @@ def md_to_html(md, indent="        "):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
             head = rows[0]
             body = [r for r in rows[1:] if not all(re.fullmatch(r":?-+:?", c) for c in r)]
-            num_cols = {j for j in range(len(head)) if body and all(j < len(r) and re.match(r"(₹|–$)", r[j]) for r in body) and any(r[j].startswith("₹") for r in body if j < len(r))}
+            num_cols = {j for j in range(len(head)) if body and all(j < len(r) and re.match(r"((from )?₹|–$)", r[j]) for r in body) and any("₹" in r[j] for r in body if j < len(r))}
             out.append(f'{indent}<div class="table-wrap"><table class="price-table"><thead><tr>'
                        + "".join(cell("th", c, j in num_cols) for j, c in enumerate(head)) + "</tr></thead><tbody>"
                        + "".join("<tr>" + "".join(cell("td", c, j in num_cols) for j, c in enumerate(r)) + "</tr>" for r in body)
@@ -1092,6 +1266,8 @@ def plain(md):
     return re.sub(r"\s+", " ", md).strip()
 
 def card_price(c):
+    if c in ITEM_BY_ID:
+        return ITEM_BY_ID[c]["min_price"]   # cheapest type, e.g. honey wax
     return int(re.search(r'data-price="(\d+)"', cards_by_id[c]).group(1))
 
 def head_html(title, desc, url, image, up, og_type="website"):
@@ -1154,7 +1330,7 @@ def render_content(p, all_content):
     crumb_html += f' <span aria-current="page">{E(p["crumb"])}</span>'
     from_html = hero_cta = cards_block = faq_html = ""
     if p["cards"]:
-        from_html = f'\n          <p class="page-hero-from">Starting at <b>{rupee(min(card_price(c) for c in p["cards"]))}</b></p>'
+        from_html = f'\n          <p class="page-hero-from">Starting at <b>{rupee(card_price(p["from_card"]) if p.get("from_card") else min(card_price(c) for c in p["cards"]))}</b></p>'
         hero_cta = '\n          <div class="page-hero-cta"><a class="btn-yellow" href="#services">Choose Services</a></div>'
         card_html = "\n".join(relink(cards_by_id[c], up) for c in p["cards"])
         cards_block = f'''
@@ -1188,7 +1364,8 @@ def render_content(p, all_content):
     rel = [by_slug[s] for s in p["related"]]
     guides = (rel + [o for o in all_content if o["type"] == "article" and o is not p and o not in rel])[:5]
     guide_items = "\n".join(f'          <li><a href="/{o["slug"]}/">{E(o["h1"])}</a></li>' for o in guides)
-    svc_items = "\n".join(f'          <li><a href="/{s["slug"]}/">{E(s["h1"].replace(" in Indore", ""))}</a></li>' for s in PAGES)
+    svc_items = "\n".join(f'          <li><a href="/{s["slug"]}/">{E(s.get("short") or s["h1"].replace(" in Indore", ""))}</a></li>' for s in PAGES)
+    svc_items += "\n" + "\n".join(f'          <li><a href="/{s}/">{E(t)}</a></li>' for s, _, t in EXTRA_SERVICES if s != p["slug"])
     wa = WA_BASE + urllib.parse.quote(p["wa_text"])
     page_tail = relink(tail, up).replace(f'href="{up}#services" class="link-add js-add-more"', 'href="#services" class="link-add js-add-more"')
 
@@ -1227,6 +1404,7 @@ def render_content(p, all_content):
         <p class="fine-print left">Open 8:00 AM – 8:00 PM, all seven days · Instagram <a href="https://www.instagram.com/ready2gloww/" target="_blank" rel="noopener">@ready2gloww</a></p>
       </div>
     </section>
+{reviews_block(p.get("reviews", ""))}
 {faq_html}
     <section class="section">
       <div class="container two-col">
@@ -1299,9 +1477,9 @@ def render_blog_index(articles):
 
 def render_services_page():
     up, url = "../", SITE + "services/"
-    title = "All Home Salon Services & Prices in Indore | Ready2Glow"
-    desc = (f"Full menu of {len(ITEMS)}+ home salon services for women in Indore – Rica, honey and chocolate waxing, threading, "
-            "facials, bleach, D-Tan, body polishing, mani-pedi, gel nails, hair, makeup and mehndi.")
+    title = "Home Beauty Services Menu in Indore | Ready2Glow"
+    desc = (f"See {len(ITEMS)} home beauty services for women in Indore: waxing, facials, threading, mani-pedi, hair, "
+            "makeup and mehndi. Pick what you need and book on WhatsApp.")
     breadcrumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": "All Services", "item": url}]}
@@ -1327,8 +1505,8 @@ def render_services_page():
     <section class="page-hero page-hero-slim" aria-labelledby="page-title">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">All Services</span></nav>
-        <h1 id="page-title">All Services &amp; Prices</h1>
-        <p class="page-hero-sub">Every Ready2Glow home salon service for women in Indore. Search or pick a category, choose the type (for example Honey, Rica or Chocolate wax), tap <strong>Add</strong>, then book on WhatsApp.</p>
+        <h1 id="page-title">Our Home Beauty Services Menu</h1>
+        <p class="page-hero-sub">Every Ready2Glow home salon service for women in Indore. Search or pick a category, choose the type (for example Honey, Rica or Chocolate wax), tap <strong>Add</strong>, then book on WhatsApp. Only want the rates? See the <a href="../home-salon-price-list-indore/">price list</a>.</p>
       </div>
     </section>
 

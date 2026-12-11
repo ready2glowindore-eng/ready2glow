@@ -10,6 +10,7 @@ image: images/gold-facial.jpg
 image_alt: Gold facial at home in Indore before a wedding
 wa_text: Hi Ready2Glow, I want to plan pre-bridal services at home. My wedding date is
 published: 2026-11-14
+updated: 2026-12-11
 ---
 ## Why timing matters
 
@@ -66,13 +67,15 @@ After the facial, avoid direct sun and heavy makeup for 24 hours, and skip scrub
 
 ## Function days
 
-- **Makeup at home.** Ready2Glow's makeup service is Party Makeup (₹1,999, about 90 minutes) – a complete, long-lasting look for sangeet, mehendi, reception and other functions, matched to your outfit. See [makeup and saree draping at home](/makeup-artist-at-home-indore/).
+- **Makeup at home.** For the wedding day, see [bridal makeup at home](/bridal-makeup-at-home-indore/) (₹7,999, about 3 hours, with hairstyle and draping). For sangeet, mehendi and other functions, Party Makeup (₹1,999, about 90 minutes) is a lighter choice. See [party makeup at home](/makeup-artist-at-home-indore/).
+- **Mehndi.** Book a [mehndi artist at home](/mehndi-artist-at-home-indore/) 1–2 days before the wedding. Our [wedding mehndi guide](/blog/wedding-season-mehndi-guide/) has tips for a darker colour.
+- **Nails.** [Gel polish](/blog/gel-polish-nail-art-guide/) lasts through several functions, so do it 1–3 days before.
 - **Saree draping** (₹499). Neat, secure draping so you can move comfortably all day. Read more about [saree draping at home](/saree-draping-at-home-indore/).
 - **For the family:** mothers, sisters and cousins can book makeup and draping too. Add the services for each person and mention the number of people when you book.
 
 ## Prefer everything in one visit?
 
-If you'd rather not spread services out, the **Pre-Bridal Glow** package bundles Gold Facial, Full Body Waxing, Spa Pedicure, Manicure, Hair Spa and Full Face Threading into one long appointment (about 5 hours), booked 2–3 days before the big day. If you plan to do this, skip the separate waxing round a week before. See [beauty packages](/beauty-packages-indore/).
+If you'd rather not spread services out, the **Pre-Bridal Glow** package bundles Gold Facial, Full Body Waxing, Spa Pedicure, Manicure, Hair Spa and Full Face Threading into one long appointment (about 5 hours), booked 2–3 days before the big day. If you plan to do this, skip the separate waxing round a week before. See what the [pre-bridal package](/pre-bridal-package-indore/) includes.
 
 ## Pre-wedding beauty checklist
 
