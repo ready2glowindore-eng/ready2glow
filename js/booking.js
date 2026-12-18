@@ -624,3 +624,22 @@
   render();
   if (grid) applyFilter('all');
 })();
+
+/* Offer filter chips on the offers page */
+(function () {
+  var chips = document.querySelectorAll('[data-offer-filter]');
+  if (!chips.length) return;
+  Array.prototype.forEach.call(chips, function (chip) {
+    chip.addEventListener('click', function () {
+      var g = chip.getAttribute('data-offer-filter');
+      Array.prototype.forEach.call(chips, function (c) {
+        var on = c === chip;
+        c.classList.toggle('is-active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.offer-group'), function (el) {
+        el.hidden = g !== 'all' && el.getAttribute('data-group') !== g;
+      });
+    });
+  });
+})();

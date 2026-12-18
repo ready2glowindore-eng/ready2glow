@@ -258,6 +258,38 @@ AREAS = {
 # Info pages: body is trusted HTML written here. {services_links} is filled in automatically.
 INFO_PAGES = [
     {
+        "slug": "beauty-offers-indore",
+        "name": "Offers",
+        "title": "Beauty Combo Offers at Home in Indore | Ready2Glow",
+        "description": "Save up to 25% with Ready2Glow combo offers at home in Indore – grooming, glow, party, bridal, mother–daughter and pamper combos. Book on WhatsApp.",
+        "h1": "Combo Offers at Home in Indore",
+        "intro": "Book two or more services together and pay less than booking them one by one. Pick a combo made for your need – monthly grooming, winter skin, a wedding, or a day with mom – and a trained Ready2Glow beautician comes to your home.",
+        "schema_type": "CollectionPage",
+        "cards": "offers",
+        "body": """
+        <h2 class="h-sm">How to book a combo offer</h2>
+        <ol class="step-list">
+          <li>Tap <strong>Book</strong> on the combo you like, or <strong>Add</strong> it along with other services.</li>
+          <li>Fill in your name and address, then press Send in WhatsApp.</li>
+          <li>Our team confirms the beautician, time and final price on WhatsApp.</li>
+        </ol>
+        <h2 class="h-sm">Which combo is right for me?</h2>
+        <ul class="tick-list">
+          <li><strong>Every month</strong> – Quick Grooming, Student Saver or Sunday Reset cover threading, waxing and cleanup.</li>
+          <li><strong>Short on time</strong> – Office Fresh Express fits into a weekday evening.</li>
+          <li><strong>Winter and tan</strong> – Winter Skin Rescue for dry skin and cracked heels; Tan-Free for sun tan.</li>
+          <li><strong>Weddings</strong> – Backless Blouse Ready, Wedding Guest, Sisters Squad and Complete Bride. For wedding dates, book 3–7 days ahead.</li>
+          <li><strong>Family</strong> – Mummy Pamper for your mother, or the Mother–Daughter Combo to glow together.</li>
+        </ul>
+        <h2 class="h-sm">Good to know</h2>
+        <ul class="tick-list">
+          <li>A combo is booked for one visit at one address. Group combos say how many people they cover.</li>
+          <li>Hair colour and keratin prices are for shoulder-length hair; longer hair costs more. Bridal mehndi price can change with the design.</li>
+          <li>You can add more services to any combo – see all {services_links}, or our <a href="../beauty-packages-indore/">beauty packages</a>.</li>
+        </ul>
+""",
+    },
+    {
         "slug": "beauty-packages-indore",
         "name": "Packages & Offers",
         "title": "Beauty Packages at Home in Indore | Ready2Glow",
@@ -273,6 +305,7 @@ INFO_PAGES = [
           <li><strong>One visit</strong> – everything is done in a single home appointment.</li>
           <li><strong>Made for occasions</strong> – party, pre-bridal and monthly grooming packages cover what you need.</li>
         </ul>
+        <p>Looking for more ways to save? See our <a href="../beauty-offers-indore/">combo offers</a> – student, winter, wedding, mother–daughter and pamper combos.</p>
         <h2 class="h-sm">Which package should I choose?</h2>
         <ul class="tick-list">
           <li><strong>Glow Essentials</strong> – a quick monthly refresh: cleanup, threading and arms waxing.</li>
@@ -506,6 +539,29 @@ for p in PACKAGES:
     p["off"] = round((p["mrp"] - p["price"]) * 100 / p["mrp"])
     p["desc"] = " + ".join(OPTION_BY_ID[i]["name"] for i in p["includes"])
 
+# Combo offers (services.json "offers"): shown on the offers page, the home page and the service menu.
+# includes: option ids; "party-makeup*3" = three of it; {"id": ..., "label": ...} renames a line.
+OFFER_GROUPS = SERVICES.get("offer_groups", [])
+OFFERS = SERVICES.get("offers", [])
+OFFERS_SLUG = "beauty-offers-indore"
+for o in OFFERS:
+    o["key"], o["lines"], o["mrp"] = o["id"].removeprefix("offer-"), [], 0
+    if o["group"] not in {g["id"] for g in OFFER_GROUPS}:
+        raise SystemExit(f"services.json: offer {o['id']} has unknown group '{o['group']}'")
+    for inc in o["includes"]:
+        oid, label = (inc["id"], inc.get("label")) if isinstance(inc, dict) else (inc, None)
+        oid, _, qty = oid.partition("*")
+        qty = int(qty or 1)
+        if oid not in OPTION_BY_ID:
+            raise SystemExit(f"services.json: offer {o['id']} includes unknown option '{oid}'")
+        o["mrp"] += OPTION_BY_ID[oid]["price"] * qty
+        o["lines"].append(label or OPTION_BY_ID[oid]["name"] + (f" × {qty}" if qty > 1 else ""))
+    if o["mrp"] <= o["price"]:
+        raise SystemExit(f"services.json: offer {o['id']} must cost less than its services (₹{o['mrp']})")
+    o["off"] = round((o["mrp"] - o["price"]) * 100 / o["mrp"])
+    o["desc"] = " + ".join(o["lines"])
+    o["poster"] = img_exists(f"offers/{o['key']}.jpg") and img_exists(f"offers/{o['key']}-540.jpg")
+
 # --------------------------------------------------------------------------
 # Prices in page text. Never type a service price by hand; write a token:
 #   {{price:gold-facial}}                        one service (types: full-arms-waxing-rica)
@@ -516,6 +572,8 @@ for p in PACKAGES:
 PRICE_OF = {k: o["price"] for k, o in OPTION_BY_ID.items()}
 for p in PACKAGES:
     PRICE_OF[p["id"]], PRICE_OF[p["id"] + ".mrp"] = p["price"], p["mrp"]
+for o in OFFERS:
+    PRICE_OF[o["id"]], PRICE_OF[o["id"] + ".mrp"] = o["price"], o["mrp"]
 
 def fill_prices(text, where):
     def value(m):
@@ -607,6 +665,75 @@ def render_pkg_card(p):
           <button type="button" class="svc-remove js-remove">Remove</button>
         </article>'''
 
+def render_offer_card(o, up=""):
+    """Offer card: the Instagram poster as the picture (opens full size), bookable like any service."""
+    k = o["key"]
+    img_name = f"offers/{k}-540.jpg" if o["poster"] else o["image"]
+    srcset = f' srcset="{up}images/offers/{k}-540.jpg 540w, {up}images/offers/{k}.jpg 1080w" sizes="(max-width: 520px) 50vw, 270px"' if o["poster"] else ""
+    media_open = (f'<a class="svc-media offer-media" href="{up}images/offers/{k}.jpg" target="_blank" rel="noopener" aria-label="See the {E(o["name"])} poster">'
+                  if o["poster"] else '<div class="svc-media offer-media">')
+    media_close = "</a>" if o["poster"] else "</div>"
+    note = f'\n          <p class="offer-note">{E(o["note"])}</p>' if o.get("note") else ""
+    return f'''        <article class="svc deal offer-card" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="offers" data-group="{o["group"]}">
+          {media_open}
+            <img src="{up}images/{img_name}"{srcset} alt="{E(o["name"])} offer at home in Indore: {E(o["desc"])} for {rupee(o["price"])}" width="540" height="675" loading="lazy" decoding="async">
+            <span class="deal-tag">{o["off"]}% OFF</span><span class="svc-added" aria-hidden="true">✓ Added</span>
+          {media_close}
+          <p class="offer-tag">{E(o["tag"])}</p>
+          <h3 class="svc-name">{E(o["name"])}</h3>
+          <p class="offer-for">{E(o["tagline"])}</p>
+          <ul class="offer-lines">{"".join(f"<li>{E(l)}</li>" for l in o["lines"])}</ul>
+          <p class="svc-price">{rupee(o["price"])} <s>{rupee(o["mrp"])}</s> <span class="offer-save">Save {rupee(o["mrp"] - o["price"])}</span></p>{note}
+          <div class="svc-actions">
+            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+            <button type="button" class="pill pill-solid js-book">Book</button>
+          </div>
+          <button type="button" class="svc-remove js-remove">Remove</button>
+        </article>'''
+
+def render_offers_sections(up="../"):
+    out = []
+    chips = ('<div class="chips offer-chips" role="group" aria-label="Filter offers">'
+             '<button type="button" class="chip is-active" data-offer-filter="all" aria-pressed="true">All Offers</button>'
+             + "".join(f'<button type="button" class="chip" data-offer-filter="{g["id"]}" aria-pressed="false">{E(g["name"])}</button>' for g in OFFER_GROUPS)
+             + "</div>")
+    for g in OFFER_GROUPS:
+        cards = "\n".join(render_offer_card(o, up) for o in OFFERS if o["group"] == g["id"])
+        out.append(f'''      <div class="offer-group" id="offers-{g["id"]}" data-group="{g["id"]}">
+        <h2 class="h-sm offer-group-title">{E(g["name"])}</h2>
+        <p class="offer-group-note">{E(g["note"])}</p>
+        <div class="grid grid-deals grid-offers">
+{cards}
+        </div>
+      </div>''')
+    return f'''
+    <section class="section" id="services" aria-label="Combo offers">
+      <div class="container">
+        {chips}
+{chr(10).join(out)}
+        <p class="offer-small">Tap a poster to see it full size. Savings are against booking the same services one by one at our <a href="{up}home-salon-price-list-indore/">listed prices</a>. The final price is confirmed on WhatsApp.</p>
+      </div>
+    </section>
+'''
+
+def home_offers_block():
+    feat = [o for o in OFFERS if o.get("featured")][:4] or OFFERS[:4]
+    return "\n".join(render_offer_card(o) for o in feat)
+
+def render_offer_row(o, up):
+    s = E(" ".join([o["name"], o["tagline"], o["desc"], "combo offer deal package"]).lower())
+    return f'''            <article class="svc menu-item" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="packages" data-search="{s}">
+              <img class="mi-img" src="{up}images/{"offers/" + o["key"] + "-540.jpg" if o["poster"] else o["image"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <div class="mi-info">
+                <h4 class="mi-name">{E(o["name"])} <span class="mi-off">{o["off"]}% OFF</span></h4>
+                <p class="mi-desc">{E(o["desc"])}</p>
+              </div>
+              <div class="mi-buy">
+                <p class="svc-price mi-price">{rupee(o["price"])} <s>{rupee(o["mrp"])}</s></p>
+                <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              </div>
+            </article>'''
+
 def render_row(it, up):
     return f'''            <article class="svc menu-item" {svc_attrs(it)} data-search="{search_text(it)}">
               <img class="mi-img" src="{up}images/{it["img"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
@@ -643,7 +770,7 @@ SEARCH_EXAMPLES = {"waxing": "rica, full legs", "threading": "eyebrow, upper lip
 
 def render_menu(cats, up, packages=False, show_titles=True):
     """Searchable, filterable service menu (full menu page and category pages)."""
-    total = sum(len(g["items"]) for c in cats for g in c["groups"]) + (len(PACKAGES) if packages else 0)
+    total = sum(len(g["items"]) for c in cats for g in c["groups"]) + (len(PACKAGES) + len(OFFERS) if packages else 0)
     placeholder = ("Search waxing, facial, mehndi…" if len(cats) > 3
                    else "Search e.g. " + ", ".join(SEARCH_EXAMPLES[c["id"]] for c in cats[:2]))
     chip_list = [(c["id"], c["name"]) for c in cats] + ([("packages", "Packages")] if packages else [])
@@ -671,6 +798,7 @@ def render_menu(cats, up, packages=False, show_titles=True):
         </section>''')
     if packages:
         rows = "\n".join(render_pkg_row(p, up) for p in PACKAGES)
+        offer_rows = "\n".join(render_offer_row(o, up) for o in OFFERS)
         sections.append(f'''        <section class="menu-cat" id="cat-packages" data-cat="packages" aria-label="Packages">
           <h2 class="menu-cat-title">Packages &amp; Offers</h2>
           <details class="menu-group" open>
@@ -678,6 +806,13 @@ def render_menu(cats, up, packages=False, show_titles=True):
             <p class="menu-note">Several services in one visit, for less than booking them separately.</p>
             <div class="menu-list">
 {rows}
+            </div>
+          </details>
+          <details class="menu-group" open>
+            <summary><h3 class="menu-group-title">Combo Offers</h3><span class="menu-group-count js-group-count">{len(OFFERS)}</span></summary>
+            <p class="menu-note">Combos for every need – grooming, glow, party, wedding and pamper. <a href="{up}{OFFERS_SLUG}/">See all offers with posters</a>.</p>
+            <div class="menu-list">
+{offer_rows}
             </div>
           </details>
         </section>''')
@@ -760,6 +895,7 @@ def patch_index(text):
     text = gen_block(text, "reviews", reviews_block("home"))
     text = gen_block(text, "services", home_services_block())
     text = gen_block(text, "deals", "\n".join(render_pkg_card(p) for p in PACKAGES))
+    text = gen_block(text, "offers", home_offers_block())
     text = gen_block(text, "popular", "\n".join(render_card(ITEM_BY_ID[i], n + 1) for n, i in enumerate(SERVICES["home_popular"])))
     # "Starting at" prices on the category tiles
     for p in PAGES:
@@ -788,7 +924,10 @@ def patch_index(text):
             [{"@type": "OfferCatalog", "name": c["name"], "itemListElement": offers_ld([it for g in c["groups"] for it in g["items"]])} for c in CATS]
             + [{"@type": "OfferCatalog", "name": "Packages", "itemListElement": [
                 {"@type": "Offer", "price": str(p["price"]), "priceCurrency": "INR",
-                 "itemOffered": {"@type": "Service", "name": p["name"], "description": p["desc"]}} for p in PACKAGES]}]}
+                 "itemOffered": {"@type": "Service", "name": p["name"], "description": p["desc"]}} for p in PACKAGES]},
+               {"@type": "OfferCatalog", "name": "Combo Offers", "itemListElement": [
+                {"@type": "Offer", "price": str(o["price"]), "priceCurrency": "INR",
+                 "itemOffered": {"@type": "Service", "name": o["name"], "description": o["desc"]}} for o in OFFERS]}]}
         return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/") + "\n  </script>"
     text = re.sub(r'<script type="application/ld\+json">\n(.*?)\n  </script>', fix_ld, text, count=1, flags=re.S)
     return text
@@ -815,7 +954,7 @@ header = between('  <header class="site-header">', "  </header>")
 tail = between("  <!-- ============ FOOTER ============ -->", "</body>", include_end=False)
 head_assets = between('  <link rel="icon" href="favicon.ico"', '  <link rel="stylesheet" href="css/style.css">')
 
-HOME_ANCHORS = ("services", "deals", "popular", "faq", "contact", "book", "about")
+HOME_ANCHORS = ("services", "deals", "offers", "popular", "faq", "contact", "book", "about")
 
 def relink(block, up="../"):
     """Make shared HTML (written for the site root) work from a page `up` levels deep."""
@@ -1064,7 +1203,12 @@ def render_info(p):
     if p["slug"] == "areas-we-serve-indore":
         page_ld["about"]["areaServed"] = [{"@type": "Place", "name": n + ", Indore"} for ns in AREAS.values() for n in ns]
     cards_block = ""
-    if p.get("cards"):
+    if p.get("cards") == "offers":
+        cards_block = render_offers_sections()
+        page_ld["mainEntity"] = {"@type": "OfferCatalog", "name": "Ready2Glow combo offers", "itemListElement": [
+            {"@type": "Offer", "price": str(o["price"]), "priceCurrency": "INR", "url": url + "#services",
+             "itemOffered": {"@type": "Service", "name": o["name"], "description": o["desc"]}} for o in OFFERS]}
+    elif p.get("cards"):
         card_html = "\n".join(relink(render_pkg_card(pk)) for pk in PACKAGES)
         cards_block = f'''
     <section class="section" id="services" aria-label="{E(p["name"])}">
@@ -1190,6 +1334,13 @@ def price_tables_md():
     for pk in PACKAGES:
         out.append(f"| {pk['name']} | {pk['desc']} | {rupee(pk['price'])} (save {pk['off']}%) |")
     out.append("")
+    if OFFERS:
+        out.append("## Combo offers\n")
+        out.append(f"See every combo with its poster on our [offers page](/{OFFERS_SLUG}/).\n")
+        out.append("| Combo | Includes | Price |\n|---|---|---|")
+        for o in OFFERS:
+            out.append(f"| {o['name']} | {o['desc']} | {rupee(o['price'])} (save {o['off']}%) |")
+        out.append("")
     return "\n".join(out)
 
 HIDDEN = set()   # slugs whose release date has not come yet: not built, and links to them show as plain text

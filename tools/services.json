@@ -1330,5 +1330,395 @@
         "face-threading"
       ]
     }
-  ]
+  ],
+  "offer_groups": [
+    {
+      "id": "grooming",
+      "name": "Grooming Combos",
+      "note": "Monthly must-haves – threading, waxing and cleanup – bundled at a lower price."
+    },
+    {
+      "id": "glow",
+      "name": "Skin & Glow Combos",
+      "note": "Facials, de-tan and polishing for winter skin, weddings and backless blouses."
+    },
+    {
+      "id": "party-wedding",
+      "name": "Party & Wedding Combos",
+      "note": "Makeup, mehndi and draping together. For wedding dates, book 3–7 days ahead."
+    },
+    {
+      "id": "pamper",
+      "name": "Pamper & Family Combos",
+      "note": "Massage, hair care and mani-pedi – for you, your mom, or both together."
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-quick-grooming",
+      "name": "Quick Grooming Combo",
+      "group": "grooming",
+      "tag": "Budget Pick",
+      "tagline": "Brows, lip, underarms and arms – done in one quick visit",
+      "price": 449,
+      "includes": [
+        "eyebrow-threading",
+        "upper-lip-threading",
+        "underarms-waxing-rica",
+        "full-arms-waxing-honey"
+      ],
+      "image": "eyebrow-threading.jpg"
+    },
+    {
+      "id": "offer-student-saver",
+      "name": "Student Saver Combo",
+      "group": "grooming",
+      "tag": "Under ₹500",
+      "tagline": "Complete grooming under ₹500 – made for college girls",
+      "price": 499,
+      "includes": [
+        "eyebrow-threading",
+        "upper-lip-threading",
+        "underarms-waxing-honey",
+        "half-arms-waxing-honey",
+        "half-legs-waxing-honey"
+      ],
+      "image": "upper-lip-threading.jpg",
+      "featured": true
+    },
+    {
+      "id": "offer-sunday-reset",
+      "name": "Sunday Reset Combo",
+      "group": "grooming",
+      "tag": "Weekend Special",
+      "tagline": "For busy working women – a whole week's grooming in one visit",
+      "price": 1049,
+      "includes": [
+        "cleanup",
+        "full-arms-waxing-honey",
+        "full-legs-waxing-honey",
+        "eyebrow-upper-lip-threading"
+      ],
+      "image": "cleanup.jpg"
+    },
+    {
+      "id": "offer-office-express",
+      "name": "Office Fresh Express",
+      "group": "grooming",
+      "tag": "Under 90 Minutes",
+      "tagline": "Fresh face, neat brows and polished nails – fits a weekday evening",
+      "price": 749,
+      "includes": [
+        "cleanup",
+        "eyebrow-upper-lip-threading",
+        "cut-file-polish-hands"
+      ],
+      "image": "nail-file.jpg"
+    },
+    {
+      "id": "offer-smooth-skin",
+      "name": "Smooth Skin Combo",
+      "group": "grooming",
+      "tag": "Rica Wax",
+      "tagline": "Smooth arms, legs and back with gentle Rica wax",
+      "price": 1049,
+      "includes": [
+        "full-arms-waxing-rica",
+        "full-legs-waxing-rica",
+        "half-back-waxing-rica"
+      ],
+      "image": "full-legs-waxing.jpg"
+    },
+    {
+      "id": "offer-wax-glow",
+      "name": "Full Body Wax + Glow",
+      "group": "grooming",
+      "tag": "Combo of the Month",
+      "tagline": "Smooth, glowing skin in one visit – at a combo price",
+      "price": 1899,
+      "includes": [
+        "full-body-waxing-rica",
+        "cleanup",
+        "eyebrow-upper-lip-threading"
+      ],
+      "image": "full-body-waxing.jpg",
+      "featured": true
+    },
+    {
+      "id": "offer-facial-glow",
+      "name": "Facial Glow Combo",
+      "group": "glow",
+      "tag": "Festive Glow",
+      "tagline": "Gold facial plus de-tan for an instant, even glow",
+      "price": 1299,
+      "includes": [
+        "gold-facial",
+        "d-tan",
+        "eyebrow-upper-lip-threading"
+      ],
+      "image": "gold-facial.jpg"
+    },
+    {
+      "id": "offer-tan-free",
+      "name": "Tan-Free Combo",
+      "group": "glow",
+      "tag": "Sun Tan Fix",
+      "tagline": "Beat the Indore sun – de-tan for face, neck and arms",
+      "price": 1349,
+      "includes": [
+        "anti-tan-cleanup",
+        "detan-full-arms",
+        "d-tan"
+      ],
+      "image": "d-tan.jpg"
+    },
+    {
+      "id": "offer-winter-rescue",
+      "name": "Winter Skin Rescue",
+      "group": "glow",
+      "tag": "Winter Special",
+      "tagline": "Dry skin, cracked heels, stressed scalp? Fix all three at home",
+      "price": 1699,
+      "includes": [
+        "hydrating-cleanup",
+        "head-massage",
+        "pedicure",
+        "heel-peel"
+      ],
+      "image": "blog-winter-moisturise.jpg",
+      "featured": true
+    },
+    {
+      "id": "offer-backless-ready",
+      "name": "Backless Blouse Ready",
+      "group": "glow",
+      "tag": "Wedding Season",
+      "tagline": "Smooth, even-toned back for blouses & lehengas",
+      "price": 1399,
+      "includes": [
+        "back-polishing",
+        "full-back-waxing-rica",
+        "bleach-face-neck-back"
+      ],
+      "image": "body-polishing.jpg"
+    },
+    {
+      "id": "offer-pre-wedding",
+      "name": "Pre-Wedding Glow Combo",
+      "group": "glow",
+      "tag": "For Brides-to-be",
+      "tagline": "O3+ facial, full body wax and mani-pedi before the big day",
+      "price": 3799,
+      "includes": [
+        "o3-shine-glow-facial",
+        "full-body-waxing-rica",
+        "spa-pedicure",
+        "manicure"
+      ],
+      "image": "cat-facials.jpg"
+    },
+    {
+      "id": "offer-party-express",
+      "name": "Party Express Combo",
+      "group": "party-wedding",
+      "tag": "Party Ready",
+      "tagline": "Makeup, hairstyle and saree draping – function-ready at home",
+      "price": 2999,
+      "includes": [
+        "party-makeup",
+        "party-hairstyle",
+        "saree-draping"
+      ],
+      "image": "party-makeup.jpg"
+    },
+    {
+      "id": "offer-wedding-guest",
+      "name": "Wedding Guest Combo",
+      "group": "party-wedding",
+      "tag": "Guest Special",
+      "tagline": "Soft makeup, mehndi and draping for family and guests",
+      "price": 2199,
+      "includes": [
+        "guest-makeup",
+        "mehndi-both-hands",
+        "saree-draping"
+      ],
+      "image": "saree-draping.jpg"
+    },
+    {
+      "id": "offer-mehndi-night",
+      "name": "Mehndi Night Combo",
+      "group": "party-wedding",
+      "tag": "Mehndi Special",
+      "tagline": "Full hands and feet mehndi plus a party hairstyle",
+      "price": 1999,
+      "includes": [
+        "mehndi-both-hands-full",
+        "mehndi-feet",
+        "party-hairstyle"
+      ],
+      "image": "mehndi.jpg"
+    },
+    {
+      "id": "offer-sisters-squad",
+      "name": "Sisters Squad Combo",
+      "group": "party-wedding",
+      "tag": "Group Offer",
+      "tagline": "3 party looks for sisters, cousins or friends – one booking",
+      "price": 6999,
+      "includes": [
+        "party-makeup*3",
+        "saree-draping*3"
+      ],
+      "image": "promo-party.jpg",
+      "note": "For 3 people at one address. Book 3–7 days ahead for wedding dates.",
+      "featured": true
+    },
+    {
+      "id": "offer-complete-bride",
+      "name": "Complete Bride Combo",
+      "group": "party-wedding",
+      "tag": "Bridal Offer",
+      "tagline": "Facial, waxing, mehndi & bridal makeup – one trusted team",
+      "price": 13999,
+      "includes": [
+        "o3-bridal-facial",
+        "full-body-waxing-rica",
+        "bridal-mehndi",
+        "bridal-makeup"
+      ],
+      "image": "bridal-makeup.jpg",
+      "note": "Bridal mehndi price may vary with design. Book at least 2 weeks ahead."
+    },
+    {
+      "id": "offer-date-night",
+      "name": "Date Night Ready",
+      "group": "party-wedding",
+      "tag": "Valentine's Special",
+      "tagline": "Glowing skin, bouncy hair and gel nails for your special evening",
+      "price": 1599,
+      "includes": [
+        "aroma-glow-facial",
+        "blow-dry",
+        "gel-polish-hands",
+        "eyebrow-threading"
+      ],
+      "image": "gel-polish.jpg"
+    },
+    {
+      "id": "offer-weekend-relax",
+      "name": "Weekend Relax Combo",
+      "group": "pamper",
+      "tag": "Relax at Home",
+      "tagline": "Head, back and foot massage plus a pedicure",
+      "price": 1399,
+      "includes": [
+        "head-massage",
+        "back-shoulder-massage",
+        "foot-massage",
+        "pedicure"
+      ],
+      "image": "back-massage.jpg"
+    },
+    {
+      "id": "offer-hair-rescue",
+      "name": "Hair Rescue Combo",
+      "group": "pamper",
+      "tag": "Hair Offer",
+      "tagline": "L'Oréal hair spa, a fresh cut and a smooth blow dry",
+      "price": 1449,
+      "includes": [
+        "hair-spa",
+        "hair-cut",
+        "blow-dry"
+      ],
+      "image": "hair-spa.jpg"
+    },
+    {
+      "id": "offer-hands-feet",
+      "name": "Hands & Feet Glam Combo",
+      "group": "pamper",
+      "tag": "Nail Offer",
+      "tagline": "Manicure, pedicure and long-lasting gel polish",
+      "price": 1399,
+      "includes": [
+        "manicure",
+        "pedicure",
+        "gel-polish-hands"
+      ],
+      "image": "spa-pedicure.jpg"
+    },
+    {
+      "id": "offer-mummy-pamper",
+      "name": "Mummy Pamper Combo",
+      "group": "pamper",
+      "tag": "For Mom",
+      "tagline": "Grey roots covered, stress melted away, tired feet cared for",
+      "price": 1599,
+      "includes": [
+        "root-touch-up",
+        "head-massage",
+        "pedicure"
+      ],
+      "image": "hair-colour.jpg"
+    },
+    {
+      "id": "offer-mother-daughter",
+      "name": "Mother–Daughter Combo",
+      "group": "pamper",
+      "tag": "Book Together",
+      "tagline": "Glow together at home – a facial for mom, a cleanup for you",
+      "price": 1199,
+      "includes": [
+        {
+          "id": "fruit-facial",
+          "label": "Mom: Fruit Facial"
+        },
+        {
+          "id": "eyebrow-threading",
+          "label": "Mom: Eyebrow Threading"
+        },
+        {
+          "id": "cleanup",
+          "label": "Daughter: Fruit Cleanup"
+        },
+        {
+          "id": "eyebrow-threading",
+          "label": "Daughter: Eyebrow Threading"
+        }
+      ],
+      "image": "fruit-facial.jpg",
+      "note": "Both services in one visit at the same address."
+    },
+    {
+      "id": "offer-colour-care",
+      "name": "Colour & Care Combo",
+      "group": "pamper",
+      "tag": "Hair Offer",
+      "tagline": "Fresh global colour plus a L'Oréal hair spa to keep it shiny",
+      "price": 2699,
+      "includes": [
+        "global-hair-colour",
+        "hair-spa"
+      ],
+      "image": "keratin.jpg",
+      "note": "Price for shoulder-length hair; longer hair costs more."
+    },
+    {
+      "id": "offer-pamper-day",
+      "name": "Full Pamper Day",
+      "group": "pamper",
+      "tag": "Best Value",
+      "tagline": "Head-to-toe glow: polishing, waxing, facial & spa pedicure",
+      "price": 4499,
+      "includes": [
+        "body-polishing",
+        "full-body-waxing-rica",
+        "gold-facial",
+        "spa-pedicure"
+      ],
+      "image": "body-scrub.jpg"
+    }
+  ],
+  "_readme_offers": "offers: combo offers shown on /offers/ and in the Instagram posters (../ready2glow-posters/build.py). includes = option ids; 'id*3' = three of it; {id,label} renames a line. Savings are computed from the service prices."
 }
