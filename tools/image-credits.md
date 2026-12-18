@@ -42,3 +42,17 @@ Blog photos added on 7 December 2026, all CC0.
 | images/blog-pedicure-soak.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5960380/free-public-domain-cc0-photo |
 | images/blog-pedicure-polish.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5917999/image-public-domain-people-red |
 | images/blog-beauty-tools.jpg | stocksnap (cc0) | https://stocksnap.io/photo/makeup-brush-PZ0Z7K0JRR |
+
+Service and package photos added on 19 December 2026. The Wikimedia Commons photos below need attribution (CC BY / CC BY-SA); it is shown on the Privacy Policy page under "Photo credits". Files were cropped to 300×300; cropped versions are shared under the same licence.
+
+| File | Author | Licence | Original |
+|---|---|---|---|
+| images/mehndi-one-hand.jpg | The open draft | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Application_of_mehendi_(henna)_design_on_hand_in_India.jpg |
+| images/guest-mehndi.jpg | Antony Trivet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MEHNDI-93.jpg |
+| images/mehndi-full-hand.jpg | Praveenapraviii | CC0 | https://commons.wikimedia.org/wiki/File:Floral_mehndi_designs.jpg |
+| images/engagement-makeup.jpg | Jodhsingh pabla | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Indian_bride_with_false_eyelashes.jpg |
+| images/foot-massage.jpg | Alpes de Haute Provence | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Massage_aux_thermes_de_Digne.jpg |
+| images/heel-care.jpg | FlexiLexi18 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Foot_Art_by_@FlexiLexi.jpg |
+| images/pkg-pre-bridal.jpg | Delhi bird | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hindu_Bride_from_bihar.jpg |
+
+Re-crops of photos already on the site (CC0, sources above): gold-facial.jpg and korean-facial.jpg (from blog-winter-skin / blog-winter-moisturise), mani-pedi.jpg (blog-pedicure-polish), pkg-monthly-pamper.jpg (blog-pedicure-soak), guest-makeup.jpg (blog-beauty-tools), pkg-party-ready.jpg (blog-home-parlour-kit), o3-facial.jpg (hero-2), pkg-glow-essentials.jpg (blog-home-parlour), face-threading.jpg (mirrored eyebrow-threading).

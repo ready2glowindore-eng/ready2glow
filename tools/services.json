@@ -165,7 +165,8 @@
                   "price": 449
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "full-body-waxing.jpg"
             },
             {
               "id": "half-back-waxing",
@@ -189,7 +190,8 @@
                   "price": 349
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "full-body-waxing.jpg"
             },
             {
               "id": "full-back-waxing",
@@ -213,7 +215,8 @@
                   "price": 599
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "full-body-waxing.jpg"
             },
             {
               "id": "butt-waxing",
@@ -232,7 +235,8 @@
                   "price": 449
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "full-body-waxing.jpg"
             },
             {
               "id": "full-body-waxing",
@@ -283,7 +287,7 @@
                 }
               ],
               "default": "rica",
-              "thumb": "face-waxing.jpg"
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "chin-waxing",
@@ -302,7 +306,8 @@
                   "price": 99
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "forehead-waxing",
@@ -321,7 +326,8 @@
                   "price": 99
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "side-locks-waxing",
@@ -340,7 +346,8 @@
                   "price": 159
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "neck-waxing",
@@ -359,7 +366,8 @@
                   "price": 179
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "full-face-waxing",
@@ -379,7 +387,7 @@
                 }
               ],
               "default": "rica",
-              "thumb": "face-waxing.jpg"
+              "thumb": "wax-pot.jpg"
             }
           ],
           "image": "wax-pot.jpg"
@@ -406,7 +414,8 @@
                   "price": 399
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             },
             {
               "id": "brazilian-waxing",
@@ -426,7 +435,8 @@
                   "price": 1299
                 }
               ],
-              "default": "rica"
+              "default": "rica",
+              "thumb": "wax-pot.jpg"
             }
           ],
           "image": "wax-pot.jpg"
@@ -474,35 +484,40 @@
               "name": "Lower Lip Threading",
               "desc": "Hair below the lower lip.",
               "duration": "5 min",
-              "price": 49
+              "price": 49,
+              "thumb": "upper-lip-threading.jpg"
             },
             {
               "id": "chin-threading",
               "name": "Chin Threading",
               "desc": "Chin and jawline.",
               "duration": "5 min",
-              "price": 49
+              "price": 49,
+              "thumb": "upper-lip-threading.jpg"
             },
             {
               "id": "forehead-threading",
               "name": "Forehead Threading",
               "desc": "Clean forehead line.",
               "duration": "5 min",
-              "price": 49
+              "price": 49,
+              "thumb": "face-threading.jpg"
             },
             {
               "id": "side-locks-threading",
               "name": "Side Locks Threading",
               "desc": "Both sides of the face.",
               "duration": "10 min",
-              "price": 69
+              "price": 69,
+              "thumb": "face-threading.jpg"
             },
             {
               "id": "neck-threading",
               "name": "Neck Threading",
               "desc": "Front of the neck.",
               "duration": "10 min",
-              "price": 69
+              "price": 69,
+              "thumb": "face-threading.jpg"
             },
             {
               "id": "face-threading",
@@ -539,35 +554,40 @@
               "name": "Bleach – Face, Neck & Half Back",
               "desc": "Great before backless blouses.",
               "duration": "30 min",
-              "price": 549
+              "price": 549,
+              "thumb": "bleach.jpg"
             },
             {
               "id": "bleach-full-arms",
               "name": "Bleach – Full Arms",
               "desc": "Both arms.",
               "duration": "20 min",
-              "price": 399
+              "price": 399,
+              "thumb": "body-scrub.jpg"
             },
             {
               "id": "bleach-full-legs",
               "name": "Bleach – Full Legs",
               "desc": "Both legs.",
               "duration": "30 min",
-              "price": 549
+              "price": 549,
+              "thumb": "body-scrub.jpg"
             },
             {
               "id": "bleach-full-back",
               "name": "Bleach – Full Back",
               "desc": "Complete back.",
               "duration": "20 min",
-              "price": 499
+              "price": 499,
+              "thumb": "body-polishing.jpg"
             },
             {
               "id": "bleach-full-body",
               "name": "Bleach – Full Body",
               "desc": "Face, arms, legs, stomach and back.",
               "duration": "90 min",
-              "price": 1799
+              "price": 1799,
+              "thumb": "body-polishing.jpg"
             }
           ],
           "image": "bleach.jpg"
@@ -591,7 +611,8 @@
               "desc": "Face, neck and upper back.",
               "duration": "40 min",
               "price": 649,
-              "keywords": "detan de-tan"
+              "keywords": "detan de-tan",
+              "thumb": "d-tan.jpg"
             },
             {
               "id": "detan-full-arms",
@@ -599,7 +620,8 @@
               "desc": "Both arms.",
               "duration": "25 min",
               "price": 449,
-              "keywords": "detan de-tan"
+              "keywords": "detan de-tan",
+              "thumb": "body-scrub.jpg"
             },
             {
               "id": "detan-full-legs",
@@ -607,7 +629,8 @@
               "desc": "Both legs.",
               "duration": "30 min",
               "price": 599,
-              "keywords": "detan de-tan"
+              "keywords": "detan de-tan",
+              "thumb": "body-scrub.jpg"
             },
             {
               "id": "detan-full-back",
@@ -615,7 +638,8 @@
               "desc": "Complete back.",
               "duration": "25 min",
               "price": 549,
-              "keywords": "detan de-tan"
+              "keywords": "detan de-tan",
+              "thumb": "body-polishing.jpg"
             },
             {
               "id": "detan-full-body",
@@ -623,7 +647,8 @@
               "desc": "Face, arms, legs, stomach and back.",
               "duration": "90 min",
               "price": 1999,
-              "keywords": "detan de-tan"
+              "keywords": "detan de-tan",
+              "thumb": "body-polishing.jpg"
             }
           ],
           "image": "d-tan.jpg"
@@ -655,7 +680,8 @@
               "desc": "Cleanup with a de-tan mask for dull, tanned skin.",
               "duration": "45 min",
               "price": 849,
-              "keywords": "clean up detan"
+              "keywords": "clean up detan",
+              "thumb": "d-tan.jpg"
             },
             {
               "id": "hydrating-cleanup",
@@ -663,7 +689,8 @@
               "desc": "Moisture boost for dry or tired skin.",
               "duration": "50 min",
               "price": 849,
-              "keywords": "clean up"
+              "keywords": "clean up",
+              "thumb": "korean-facial.jpg"
             }
           ],
           "image": "cleanup.jpg"
@@ -685,7 +712,8 @@
               "name": "Aroma Instant Glow Facial",
               "desc": "Aromatherapy facial for a quick glow.",
               "duration": "65 min",
-              "price": 899
+              "price": 899,
+              "thumb": "facial-massage.jpg"
             },
             {
               "id": "gold-facial",
@@ -700,14 +728,16 @@
               "name": "Wine Anti-Ageing Facial",
               "desc": "Antioxidant facial for firmer-looking skin.",
               "duration": "75 min",
-              "price": 1199
+              "price": 1199,
+              "thumb": "facial-massage.jpg"
             },
             {
               "id": "diamond-facial",
               "name": "Diamond Facial",
               "desc": "Brightening facial for a polished finish.",
               "duration": "75 min",
-              "price": 1299
+              "price": 1299,
+              "thumb": "gold-facial.jpg"
             },
             {
               "id": "kumkumadi-facial",
@@ -733,7 +763,8 @@
               "desc": "Professional O3+ facial for radiant skin.",
               "duration": "80 min",
               "price": 1749,
-              "keywords": "o3 o3+"
+              "keywords": "o3 o3+",
+              "thumb": "o3-facial.jpg"
             },
             {
               "id": "o3-brightening-facial",
@@ -741,7 +772,8 @@
               "desc": "Targets dullness and uneven tone.",
               "duration": "85 min",
               "price": 2049,
-              "keywords": "o3 o3+"
+              "keywords": "o3 o3+",
+              "thumb": "o3-facial.jpg"
             },
             {
               "id": "o3-bridal-facial",
@@ -749,7 +781,8 @@
               "desc": "Our most complete facial before the wedding.",
               "duration": "90 min",
               "price": 2299,
-              "keywords": "o3 o3+ bride wedding"
+              "keywords": "o3 o3+ bride wedding",
+              "thumb": "o3-facial.jpg"
             }
           ],
           "image": "facial-massage.jpg"
@@ -760,7 +793,8 @@
     {
       "id": "body-care",
       "name": "Body Care & Massage",
-      "page": "facial-cleanup-at-home-indore", "own_page": "body-polishing-massage-at-home-indore",
+      "page": "facial-cleanup-at-home-indore",
+      "own_page": "body-polishing-massage-at-home-indore",
       "groups": [
         {
           "name": "Body Polishing & Scrub",
@@ -779,7 +813,8 @@
               "name": "Full Body Scrub",
               "desc": "Exfoliating scrub to remove dead skin.",
               "duration": "60 min",
-              "price": 1199
+              "price": 1199,
+              "thumb": "body-scrub.jpg"
             },
             {
               "id": "body-polishing",
@@ -796,7 +831,8 @@
               "desc": "Coffee scrub and hydrating polish, our most indulgent body ritual.",
               "duration": "100 min",
               "price": 2999,
-              "keywords": "body polish coffee caffeine"
+              "keywords": "body polish coffee caffeine",
+              "thumb": "body-polishing.jpg"
             }
           ],
           "image": "body-scrub.jpg"
@@ -811,7 +847,8 @@
               "desc": "Quick stress-relief scalp massage.",
               "duration": "15 min",
               "price": 249,
-              "keywords": "champi oil"
+              "keywords": "champi oil",
+              "thumb": "head-massage.jpg"
             },
             {
               "id": "head-massage",
@@ -890,7 +927,7 @@
               "desc": "Nail shaping and polish.",
               "duration": "15 min",
               "price": 249,
-              "thumb": "nail-file.jpg"
+              "thumb": "mani-pedi.jpg"
             },
             {
               "id": "pedicure",
@@ -937,14 +974,16 @@
               "name": "Classic Mani-Pedi Combo",
               "desc": "Classic manicure + classic pedicure.",
               "duration": "90 min",
-              "price": 999
+              "price": 999,
+              "thumb": "mani-pedi.jpg"
             },
             {
               "id": "mani-pedi-spa",
               "name": "Spa Mani-Pedi Combo",
               "desc": "Candle spa manicure + crystal spa pedicure.",
               "duration": "2 hr",
-              "price": 1499
+              "price": 1499,
+              "thumb": "spa-pedicure.jpg"
             }
           ],
           "image": "spa-pedicure.jpg"
@@ -955,7 +994,8 @@
     {
       "id": "nails",
       "name": "Nails",
-      "page": "manicure-pedicure-at-home-indore", "own_page": "nail-art-gel-polish-at-home-indore",
+      "page": "manicure-pedicure-at-home-indore",
+      "own_page": "nail-art-gel-polish-at-home-indore",
       "groups": [
         {
           "name": "Gel Polish & Nail Art",
@@ -1034,7 +1074,8 @@
               "desc": "Layered cut for volume and movement.",
               "duration": "45 min",
               "price": 549,
-              "keywords": "haircut"
+              "keywords": "haircut",
+              "thumb": "hair-cut.jpg"
             },
             {
               "id": "fringe-cut",
@@ -1042,7 +1083,8 @@
               "desc": "Fringe cut or touch-up.",
               "duration": "15 min",
               "price": 149,
-              "keywords": "haircut"
+              "keywords": "haircut",
+              "thumb": "party-hairstyle.jpg"
             },
             {
               "id": "kids-hair-cut",
@@ -1051,7 +1093,7 @@
               "duration": "20 min",
               "price": 349,
               "keywords": "haircut children",
-              "thumb": "kids-hair-cut.jpg"
+              "thumb": "party-hairstyle.jpg"
             },
             {
               "id": "blow-dry",
@@ -1099,7 +1141,8 @@
               "name": "Keratin Hair Spa",
               "desc": "Protein spa for frizzy, damaged hair.",
               "duration": "75 min",
-              "price": 1299
+              "price": 1299,
+              "thumb": "keratin.jpg"
             },
             {
               "id": "keratin-treatment",
@@ -1124,7 +1167,8 @@
               "desc": "Application of your own henna on hair.",
               "duration": "30 min",
               "price": 249,
-              "keywords": "mehendi heena"
+              "keywords": "mehendi heena",
+              "thumb": "hair-colour.jpg"
             },
             {
               "id": "root-touch-up-application",
@@ -1132,7 +1176,8 @@
               "desc": "We apply your hair colour.",
               "duration": "30 min",
               "price": 299,
-              "keywords": "colour color"
+              "keywords": "colour color",
+              "thumb": "hair-colour.jpg"
             },
             {
               "id": "root-touch-up",
@@ -1174,7 +1219,7 @@
               "desc": "Soft, elegant look for family members and guests.",
               "duration": "60 min",
               "price": 1799,
-              "thumb": "makeup-brushes.jpg"
+              "thumb": "guest-makeup.jpg"
             },
             {
               "id": "party-makeup",
@@ -1200,7 +1245,7 @@
               "duration": "2 hr",
               "price": 5499,
               "keywords": "sangeet roka",
-              "thumb": "bridal-makeup.jpg"
+              "thumb": "engagement-makeup.jpg"
             },
             {
               "id": "bridal-makeup",
@@ -1284,7 +1329,8 @@
               "desc": "Simple Arabic design.",
               "duration": "20 min",
               "price": 299,
-              "keywords": "mehendi mehandi henna"
+              "keywords": "mehendi mehandi henna",
+              "thumb": "mehndi-one-hand.jpg"
             },
             {
               "id": "mehndi-both-hands",
@@ -1301,7 +1347,8 @@
               "desc": "Fuller design on both sides of both hands.",
               "duration": "75 min",
               "price": 999,
-              "keywords": "mehendi mehandi henna"
+              "keywords": "mehendi mehandi henna",
+              "thumb": "mehndi-full-hand.jpg"
             },
             {
               "id": "mehndi-feet",
@@ -1309,7 +1356,8 @@
               "desc": "Design on both feet.",
               "duration": "40 min",
               "price": 549,
-              "keywords": "mehendi mehandi henna"
+              "keywords": "mehendi mehandi henna",
+              "thumb": "bridal-mehndi.jpg"
             },
             {
               "id": "guest-mehndi",
@@ -1317,7 +1365,8 @@
               "desc": "Quick designs for family and guests.",
               "duration": "15 min",
               "price": 249,
-              "keywords": "mehendi mehandi henna"
+              "keywords": "mehendi mehandi henna",
+              "thumb": "guest-mehndi.jpg"
             },
             {
               "id": "bridal-mehndi",
