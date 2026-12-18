@@ -555,12 +555,11 @@ for o in OFFERS:
         if oid not in OPTION_BY_ID:
             raise SystemExit(f"services.json: offer {o['id']} includes unknown option '{oid}'")
         o["mrp"] += OPTION_BY_ID[oid]["price"] * qty
-        o["lines"].append(label or OPTION_BY_ID[oid]["name"] + (f" × {qty}" if qty > 1 else ""))
+        o["lines"].append((label or OPTION_BY_ID[oid]["name"] + (f" × {qty}" if qty > 1 else ""), OPTION_BY_ID[oid]["price"] * qty))
     if o["mrp"] <= o["price"]:
         raise SystemExit(f"services.json: offer {o['id']} must cost less than its services (₹{o['mrp']})")
     o["off"] = round((o["mrp"] - o["price"]) * 100 / o["mrp"])
-    o["desc"] = " + ".join(o["lines"])
-    o["poster"] = img_exists(f"offers/{o['key']}.jpg") and img_exists(f"offers/{o['key']}-540.jpg")
+    o["desc"] = " + ".join(l for l, _ in o["lines"])
 
 # --------------------------------------------------------------------------
 # Prices in page text. Never type a service price by hand; write a token:
@@ -666,27 +665,28 @@ def render_pkg_card(p):
         </article>'''
 
 def render_offer_card(o, up=""):
-    """Offer card: the Instagram poster as the picture (opens full size), bookable like any service."""
-    k = o["key"]
-    img_name = f"offers/{k}-540.jpg" if o["poster"] else o["image"]
-    srcset = f' srcset="{up}images/offers/{k}-540.jpg 540w, {up}images/offers/{k}.jpg 1080w" sizes="(max-width: 520px) 50vw, 270px"' if o["poster"] else ""
-    media_open = (f'<a class="svc-media offer-media" href="{up}images/offers/{k}.jpg" target="_blank" rel="noopener" aria-label="See the {E(o["name"])} poster">'
-                  if o["poster"] else '<div class="svc-media offer-media">')
-    media_close = "</a>" if o["poster"] else "</div>"
-    note = f'\n          <p class="offer-note">{E(o["note"])}</p>' if o.get("note") else ""
-    return f'''        <article class="svc deal offer-card" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="offers" data-group="{o["group"]}">
-          {media_open}
-            <img src="{up}images/{img_name}"{srcset} alt="{E(o["name"])} offer at home in Indore: {E(o["desc"])} for {rupee(o["price"])}" width="540" height="675" loading="lazy" decoding="async">
-            <span class="deal-tag">{o["off"]}% OFF</span><span class="svc-added" aria-hidden="true">✓ Added</span>
-          {media_close}
-          <p class="offer-tag">{E(o["tag"])}</p>
-          <h3 class="svc-name">{E(o["name"])}</h3>
-          <p class="offer-for">{E(o["tagline"])}</p>
-          <ul class="offer-lines">{"".join(f"<li>{E(l)}</li>" for l in o["lines"])}</ul>
-          <p class="svc-price">{rupee(o["price"])} <s>{rupee(o["mrp"])}</s> <span class="offer-save">Save {rupee(o["mrp"] - o["price"])}</span></p>{note}
-          <div class="svc-actions">
-            <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
-            <button type="button" class="pill pill-solid js-book">Book</button>
+    """Offer card, all HTML/CSS (no poster image); bookable like any service."""
+    note = f'\n            <p class="oc-note">{E(o["note"])}</p>' if o.get("note") else ""
+    lines = "".join(f'<li><span>{E(l)}</span><span class="oc-lp">{rupee(pr)}</span></li>' for l, pr in o["lines"])
+    return f'''        <article class="svc offer-card oc-{o["group"]}" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="offers" data-group="{o["group"]}">
+          <header class="oc-head">
+            <span class="oc-tag">{E(o["tag"])}</span>
+            <span class="oc-off" aria-label="{o["off"]}% off"><b>{o["off"]}%</b>OFF</span>
+            <h3 class="oc-name">{E(o["name"])}</h3>
+            <p class="oc-for">{E(o["tagline"])}</p>
+            <span class="svc-added" aria-hidden="true">✓ Added</span>
+          </header>
+          <div class="oc-body">
+            <ul class="oc-lines">{lines}</ul>
+            <div class="oc-price">
+              <div><span class="oc-lbl">Worth</span><s>{rupee(o["mrp"])}</s></div>
+              <div class="oc-now"><span class="oc-lbl">Combo price</span><strong>{rupee(o["price"])}</strong></div>
+            </div>
+            <p class="oc-save">You save {rupee(o["mrp"] - o["price"])}</p>{note}
+            <div class="svc-actions oc-actions">
+              <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
+              <button type="button" class="pill pill-solid js-book">Book Now</button>
+            </div>
           </div>
           <button type="button" class="svc-remove js-remove">Remove</button>
         </article>'''
@@ -702,7 +702,7 @@ def render_offers_sections(up="../"):
         out.append(f'''      <div class="offer-group" id="offers-{g["id"]}" data-group="{g["id"]}">
         <h2 class="h-sm offer-group-title">{E(g["name"])}</h2>
         <p class="offer-group-note">{E(g["note"])}</p>
-        <div class="grid grid-deals grid-offers">
+        <div class="offer-grid">
 {cards}
         </div>
       </div>''')
@@ -711,7 +711,7 @@ def render_offers_sections(up="../"):
       <div class="container">
         {chips}
 {chr(10).join(out)}
-        <p class="offer-small">Tap a poster to see it full size. Savings are against booking the same services one by one at our <a href="{up}home-salon-price-list-indore/">listed prices</a>. The final price is confirmed on WhatsApp.</p>
+        <p class="offer-small">Savings are against booking the same services one by one at our <a href="{up}home-salon-price-list-indore/">listed prices</a>. The final price is confirmed on WhatsApp.</p>
       </div>
     </section>
 '''
@@ -723,7 +723,7 @@ def home_offers_block():
 def render_offer_row(o, up):
     s = E(" ".join([o["name"], o["tagline"], o["desc"], "combo offer deal package"]).lower())
     return f'''            <article class="svc menu-item" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="packages" data-search="{s}">
-              <img class="mi-img" src="{up}images/{"offers/" + o["key"] + "-540.jpg" if o["poster"] else o["image"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <img class="mi-img" src="{up}images/{o["image"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div class="mi-info">
                 <h4 class="mi-name">{E(o["name"])} <span class="mi-off">{o["off"]}% OFF</span></h4>
                 <p class="mi-desc">{E(o["desc"])}</p>

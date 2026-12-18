@@ -756,23 +756,70 @@ body.has-selection .toast { bottom: 96px; }
 /* ---------- Combo offers (beauty-offers-indore + home page) ---------- */
 .main-nav a.nav-offer { color: var(--pink); font-weight: 700; }
 .section-offers { background: var(--pink-50); }
-.grid-offers { align-items: stretch; }
-.offer-media { display: block; aspect-ratio: 4 / 5; background: var(--pink-50); }
-.offer-media img { object-fit: cover; }
-.offer-tag { margin-top: 8px; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--pink); }
-.offer-card .svc-name { margin-top: 2px; font-size: 14px; }
-.offer-for { font-size: 11.5px; color: var(--ink-2); margin-top: 2px; line-height: 1.4; }
-.offer-lines { list-style: none; margin: 6px 0 0; padding: 0; font-size: 11.5px; line-height: 1.5; color: var(--ink-2); }
-.offer-lines li::before { content: "✓ "; color: var(--pink); font-weight: 700; }
-.offer-save {
-  display: inline-block; background: var(--pink-100); color: var(--pink-600); font-size: 10.5px; font-weight: 700;
-  padding: 2px 7px; border-radius: 999px; margin-left: 2px; vertical-align: 1px; white-space: nowrap;
+.offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+.section-offers .offer-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 1080px) { .section-offers .offer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .offer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+@media (max-width: 600px) { .offer-grid, .section-offers .offer-grid { grid-template-columns: 1fr; gap: 16px; } }
+
+.offer-card {
+  background: #fff; border-radius: 14px; overflow: hidden; border: 1px solid #f3d3e3;
+  box-shadow: 0 6px 22px rgba(176, 18, 143, .08); transition: transform .15s, box-shadow .15s, border-color .15s;
 }
-.offer-note { font-size: 10.5px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
-.offer-chips { margin-bottom: 22px; }
-.offer-group + .offer-group { margin-top: 40px; }
+.offer-card:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(176, 18, 143, .14); }
+.offer-card.is-selected { border-color: var(--pink); box-shadow: 0 0 0 3px rgba(230, 0, 126, .18); }
+.oc-head {
+  position: relative; padding: 18px 20px 18px; color: #fff;
+  background: linear-gradient(135deg, var(--magenta-b), var(--magenta-a));
+}
+.oc-glow .oc-head { background: linear-gradient(135deg, #c2185b, #ff6f91); }
+.oc-party-wedding .oc-head { background: linear-gradient(135deg, #7b1fa2, #e6007e); }
+.oc-pamper .oc-head { background: linear-gradient(135deg, #ad1457, #f06292); }
+.oc-tag {
+  display: inline-block; background: rgba(255, 255, 255, .2); border: 1px solid rgba(255, 255, 255, .45);
+  font-size: 10.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px;
+}
+.oc-off {
+  position: absolute; top: 14px; right: 14px; width: 58px; height: 58px; border-radius: 50%; background: #fff; color: var(--pink);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 10px; font-weight: 700;
+  line-height: 1; box-shadow: 0 4px 12px rgba(0, 0, 0, .15); transform: rotate(-8deg);
+}
+.oc-off b { font-size: 19px; font-weight: 800; margin-bottom: 2px; }
+.oc-name { font-size: 19px; font-weight: 700; line-height: 1.25; margin: 10px 66px 4px 0; color: #fff; }
+.oc-for { font-size: 12.5px; line-height: 1.45; opacity: .95; margin: 0 4px 0 0; }
+.offer-card .svc-added { top: auto; bottom: 10px; right: 12px; background: #fff; color: var(--pink); }
+.oc-body { display: flex; flex-direction: column; flex: 1; padding: 16px 20px 18px; }
+.oc-lines { list-style: none; margin: 0; padding: 0; font-size: 13px; color: var(--ink); }
+.oc-lines li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed #f0d6e4; }
+.oc-lines li span:first-child::before { content: "✓"; color: var(--pink); font-weight: 700; margin-right: 7px; }
+.oc-lp { color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.oc-price { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; margin-top: auto; padding-top: 14px; }
+.oc-lbl { display: block; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.oc-price s { font-size: 15px; color: var(--muted); text-decoration-color: var(--pink); }
+.oc-now { text-align: right; }
+.oc-now strong { font-size: 28px; font-weight: 800; color: var(--pink); line-height: 1; }
+.oc-save {
+  margin-top: 10px; background: var(--pink-50); color: var(--pink-600); border-radius: 8px; padding: 6px 10px;
+  font-size: 12.5px; font-weight: 700; text-align: center;
+}
+.oc-note { font-size: 11.5px; color: var(--ink-2); margin-top: 8px; line-height: 1.45; }
+.oc-actions { margin-top: 14px; gap: 10px; }
+.oc-actions .pill { padding: 10px 6px; font-size: 11.5px; border-radius: 8px; }
+.offer-card .svc-remove { top: 10px; left: auto; right: 80px; }
+
+.offer-chips { margin-bottom: 26px; }
+.offer-group + .offer-group { margin-top: 48px; }
 .offer-group[hidden] { display: none; }
-.offer-group-note { color: var(--ink-2); font-size: 13px; margin: 4px 0 16px; }
-.offer-small { margin-top: 32px; font-size: 12px; color: var(--muted); text-align: center; }
-.section-offers .center { margin-top: 26px; }
-.offer-media .deal-tag { top: 0; bottom: auto; border-radius: 0 0 6px 0; }
+.offer-group-title { margin-bottom: 2px; }
+.offer-group-note { color: var(--ink-2); font-size: 13.5px; margin: 4px 0 18px; }
+.offer-small { margin-top: 36px; font-size: 12px; color: var(--muted); text-align: center; }
+.section-offers .center { margin-top: 28px; }
+.oc-for { min-height: 2.9em; }
+@media (max-width: 600px) {
+  .section-offers .offer-grid {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+    margin: 0 -16px; padding: 4px 16px 14px; -webkit-overflow-scrolling: touch;
+  }
+  .section-offers .offer-card { flex: 0 0 86%; scroll-snap-align: center; }
+  .section-offers .offer-card:hover { transform: none; }
+}
