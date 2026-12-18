@@ -30,7 +30,7 @@ release: 2027-01-22
 | Cooking, typing, childcare | Easy | Takes practice |
 | Removal | About 20 min | Longer, best done by a professional |
 | Risk to your nails | Low if removed properly | Higher, because of filing and weight |
-| Offered by Ready2Glow | Yes, ₹599 for hands | No |
+| Offered by Ready2Glow | Yes, {{price:gel-polish-hands}} for hands | No |
 
 We don't sell extensions, so we have no reason to push you either way. For a wedding or a photoshoot they can look lovely. For normal life, most women find gel polish easier.
 

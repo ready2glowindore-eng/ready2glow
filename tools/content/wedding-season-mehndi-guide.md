@@ -22,12 +22,12 @@ Mehndi colour usually deepens over the first day or two. Apply it **1–2 days b
 
 | Option | Time | Price |
 |---|---|---|
-| Guest mehndi | 15 min | ₹199 |
-| One hand | 20 min | ₹249 |
-| Both hands | 40 min | ₹449 |
-| Both hands, full | 75 min | ₹799 |
-| Feet | 40 min | ₹499 |
-| Bridal mehndi | 4–5 hr | from ₹3,999 |
+| Guest mehndi | 15 min | {{price:guest-mehndi}} |
+| One hand | 20 min | {{price:mehndi-one-hand}} |
+| Both hands | 40 min | {{price:mehndi-both-hands}} |
+| Both hands, full | 75 min | {{price:mehndi-both-hands-full}} |
+| Feet | 40 min | {{price:mehndi-feet}} |
+| Bridal mehndi | 4–5 hr | from {{price:bridal-mehndi}} |
 
 *The final price is confirmed on WhatsApp.* Ready to book? See our [mehndi artist at home](/mehndi-artist-at-home-indore/) page.
 

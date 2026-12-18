@@ -18,9 +18,9 @@ release: 2027-02-02
 
 | Wax | Underarms only | Full arms with underarms |
 |---|---|---|
-| Honey | ₹69 | ₹249 |
-| Rica | ₹129 | ₹399 |
-| Chocolate | ₹149 | ₹449 |
+| Honey | {{price:underarms-waxing-honey}} | {{price:full-arms-waxing-honey}} |
+| Rica | {{price:underarms-waxing-rica}} | {{price:full-arms-waxing-rica}} |
+| Chocolate | {{price:underarms-waxing-chocolate}} | {{price:full-arms-waxing-chocolate}} |
 
 Our full arms service already includes underarms, so don't add both.
 

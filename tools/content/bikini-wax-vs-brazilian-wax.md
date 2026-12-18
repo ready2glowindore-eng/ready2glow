@@ -22,7 +22,7 @@ release: 2026-12-25
 | Time | About 20 min | About 40 min |
 | Discomfort | Mild to medium | Stronger, mostly the first time |
 | Good for first-timers? | Yes | Better after you have tried the bikini line |
-| Price at Ready2Glow | from ₹299 | from ₹999 |
+| Price at Ready2Glow | from {{price:bikini-line-waxing-rica}} | from {{price:brazilian-waxing-rica}} |
 
 Some parlours use "full bikini" and "Brazilian" for slightly different services. One may leave a small strip, the other may not. Say exactly what you want before starting.
 

@@ -66,7 +66,7 @@ Treat these as tips, not rules. Choose what makes you happy.
 3. Say how you wear your hair on a normal day.
 4. Ask for the length to be cut first and layers after that.
 
-Straight, U and V cuts are ₹349, and layers, step or feather cuts are ₹499. Book a [haircut at home in Indore](/haircut-at-home-indore/).
+Straight, U and V cuts are {{price:hair-cut}}, and layers, step or feather cuts are {{price:hair-cut-layers}}. Book a [haircut at home in Indore](/haircut-at-home-indore/).
 
 ## Frequently asked questions
 

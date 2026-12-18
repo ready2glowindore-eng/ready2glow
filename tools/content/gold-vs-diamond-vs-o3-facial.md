@@ -16,7 +16,7 @@ release: 2027-01-05
 ---
 ## Which one should you book?
 
-- **Gold:** you want a warm, festive glow under ₹1,000.
+- **Gold:** you want a warm, festive glow at the lowest price of the three.
 - **Diamond:** you want smoother, polished skin before makeup.
 - **O3+:** your skin looks dull or uneven, and you can spend more.
 
@@ -24,7 +24,7 @@ release: 2027-01-05
 
 | | Gold | Diamond | O3+ Shine & Glow | O3+ Power Brightening |
 |---|---|---|---|---|
-| Price | ₹999 | ₹1,199 | ₹1,699 | ₹1,899 |
+| Price | {{price:gold-facial}} | {{price:diamond-facial}} | {{price:o3-shine-glow-facial}} | {{price:o3-brightening-facial}} |
 | Time | 75 min | 75 min | 80 min | 85 min |
 | Main aim | Glow | Polish | Radiance | Dullness |
 | Texture | Rich creams | Finer scrub | Lighter, professional range | Lighter, professional range |
@@ -49,7 +49,7 @@ Some kits have a tiny amount of gold leaf or diamond dust. Others only use the n
 | Festival or family dinner | Gold | 2 days before |
 | Reception guest | Diamond | 2–3 days before |
 | Own engagement | O3+ Shine & Glow | 3 days before |
-| Own wedding | O3+ Bridal, ₹1,999 | 2–3 days before, after a trial |
+| Own wedding | O3+ Bridal, {{price:o3-bridal-facial}} | 2–3 days before, after a trial |
 
 ## If your skin is sensitive
 

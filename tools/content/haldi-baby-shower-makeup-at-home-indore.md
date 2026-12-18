@@ -3,7 +3,7 @@ slug: haldi-baby-shower-makeup-at-home-indore
 type: landing
 parent: makeup-artist-at-home-indore
 title: Haldi, Sangeet & Baby Shower Makeup, Indore | Ready2Glow
-description: Makeup at home in Indore for haldi, sangeet, baby shower and birthdays. Guest makeup ₹1,499, party makeup ₹1,999, HD ₹2,999. Look ideas and timing tips.
+description: Makeup at home in Indore for haldi, sangeet, baby shower and birthdays. Guest makeup {{price:guest-makeup}}, party makeup {{price:party-makeup}}, HD {{price:hd-party-makeup}}. Look ideas and timing tips.
 h1: Haldi, Sangeet, Baby Shower & Birthday Makeup at Home in Indore
 crumb: Haldi & Baby Shower Makeup
 intro: Small functions need a lighter look than a wedding. Pick the right makeup for your event, and get ready at home with a female makeup artist.
@@ -19,12 +19,12 @@ release: 2027-01-26
 
 | Function | What we suggest | Price |
 |---|---|---|
-| Haldi | Family / Guest Makeup | ₹1,499 |
-| Baby shower (godh bharai) | Guest or Party Makeup | ₹1,499–₹1,999 |
-| Birthday or anniversary | Party Makeup | ₹1,999 |
-| Sangeet or cocktail | Party or HD Party Makeup | ₹1,999–₹2,999 |
+| Haldi | Family / Guest Makeup | {{price:guest-makeup}} |
+| Baby shower (godh bharai) | Guest or Party Makeup | {{price:guest-makeup}}–{{price:party-makeup}} |
+| Birthday or anniversary | Party Makeup | {{price:party-makeup}} |
+| Sangeet or cocktail | Party or HD Party Makeup | {{price:party-makeup}}–{{price:hd-party-makeup}} |
 
-A bun, braid or open hairstyle is ₹799 extra. Saree draping is ₹499, and lehenga or dupatta draping is ₹699.
+A bun, braid or open hairstyle is {{price:party-hairstyle}} extra. Saree draping is {{price:saree-draping}}, and lehenga or dupatta draping is {{price:lehenga-draping}}.
 
 ## Haldi look
 
@@ -32,7 +32,7 @@ Haldi is messy and usually outdoors. Keep it light: thin base, waterproof mascar
 
 ## Sangeet look
 
-You will dance for hours under coloured lights. Ask for a long-wear base, defined eyes and a lip colour that is easy to touch up. Keep blotting paper in your bag. HD makeup is worth the extra ₹1,000 if a photographer is booked.
+You will dance for hours under coloured lights. Ask for a long-wear base, defined eyes and a lip colour that is easy to touch up. Keep blotting paper in your bag. HD makeup is worth the extra {{price:hd-party-makeup - party-makeup}} if a photographer is booked.
 
 ## Baby shower look
 
@@ -57,7 +57,7 @@ Send us all your dates together. The team can plan each look, so your photos don
 
 ### How much does baby shower makeup cost in Indore?
 
-At Ready2Glow, guest makeup is ₹1,499 and party makeup is ₹1,999 at your home. Hairstyle and draping are separate.
+At Ready2Glow, guest makeup is {{price:guest-makeup}} and party makeup is {{price:party-makeup}} at your home. Hairstyle and draping are separate.
 
 ### Can you come early for a morning haldi?
 
@@ -65,7 +65,7 @@ We start at 8 AM. For an earlier slot, ask on WhatsApp before you book.
 
 ### Can my family get makeup too?
 
-Yes. Guest makeup is ₹1,499 per person and takes about an hour each.
+Yes. Guest makeup is {{price:guest-makeup}} per person and takes about an hour each.
 
 ### Do you do makeup for children?
 

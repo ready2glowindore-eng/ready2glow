@@ -6,7 +6,7 @@ title: Party vs Engagement vs Bridal Makeup Compared | Ready2Glow
 description: How party, engagement and bridal makeup differ in look, time, price and what is included, with a guide to who in the family should book which one.
 h1: Party Makeup vs Engagement Makeup vs Bridal Makeup
 crumb: Party vs Bridal Makeup
-intro: Why does one look cost ₹1,999 and another ₹7,999? Here is what changes between them, and which one each person in the family needs.
+intro: Why does one look cost {{price:party-makeup}} and another {{price:bridal-makeup}}? Here is what changes between them, and which one each person in the family needs.
 image: images/party-makeup.jpg
 image_alt: Woman with finished party makeup
 cards: guest-makeup, party-makeup, engagement-makeup, bridal-makeup
@@ -19,7 +19,7 @@ release: 2027-01-01
 | | Guest | Party | Engagement / reception | Bridal |
 |---|---|---|---|---|
 | Time | 60 min | 90 min | 2 hr | 3 hr |
-| Price | ₹1,499 | ₹1,999 | ₹4,999 | ₹7,999 |
+| Price | {{price:guest-makeup}} | {{price:party-makeup}} | {{price:engagement-makeup}} | {{price:bridal-makeup}} |
 | Hairstyle | Extra | Extra | Included | Included |
 | Draping | Extra | Extra | Extra | Included |
 | Look | Soft | Defined | Full, photo-ready | Full, made for a long day |
@@ -32,12 +32,12 @@ It is not only the products. The artist spends twice as long as for party makeup
 
 A party look with everything added costs:
 
-- Party makeup ₹1,999
-- Hairstyle ₹799
-- Saree draping ₹499
-- **Total ₹3,297**
+- Party makeup {{price:party-makeup}}
+- Hairstyle {{price:party-hairstyle}}
+- Saree draping {{price:saree-draping}}
+- **Total {{price:party-makeup + party-hairstyle + saree-draping}}**
 
-Engagement makeup with saree draping comes to ₹5,498. The gap is smaller than it first looks, so think about how central you are to the function, not only the price.
+Engagement makeup with saree draping comes to {{price:engagement-makeup + saree-draping}}. The gap is smaller than it first looks, so think about how central you are to the function, not only the price.
 
 ## Who should book what?
 
@@ -69,7 +69,7 @@ Yes, for a small home function. Add the hairstyle and draping separately.
 
 ### Is reception makeup the same as engagement makeup?
 
-On our menu they are one service, at ₹4,999 with hairstyle. The look itself is planned around your outfit.
+On our menu they are one service, at {{price:engagement-makeup}} with hairstyle. The look itself is planned around your outfit.
 
 ### What should the groom's mother book?
 

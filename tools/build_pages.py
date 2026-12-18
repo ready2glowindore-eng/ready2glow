@@ -83,9 +83,9 @@ Full body waxing covers arms, underarms, legs, stomach and back, and takes about
 
 | Full body wax price for women | Time | Price |
 |---|---|---|
-| Honey wax | 90 min | ₹999 |
-| Rica wax | 90 min | ₹1,599 |
-| Chocolate wax | 90 min | ₹1,799 |
+| Honey wax | 90 min | {{price:full-body-waxing-honey}} |
+| Rica wax | 90 min | {{price:full-body-waxing-rica}} |
+| Chocolate wax | 90 min | {{price:full-body-waxing-chocolate}} |
 
 The final price is confirmed on WhatsApp.
 
@@ -144,7 +144,7 @@ Gel polish, French tips and nail art are in the **Nails** part of the menu above
 
 ## Single service or mani-pedi combo?
 
-A classic manicure and a classic pedicure cost ₹998 when booked separately. The Classic Mani-Pedi Combo covers hands and feet for ₹899 and takes about 90 minutes. Choose the Spa Mani-Pedi Combo (₹1,399, about two hours) if you want more time on massage and care.
+A classic manicure and a classic pedicure cost {{price:manicure + pedicure}} when booked separately. The Classic Mani-Pedi Combo covers hands and feet for {{price:mani-pedi-classic}} and takes about 90 minutes. Choose the Spa Mani-Pedi Combo ({{price:mani-pedi-spa}}, about two hours) if you want more time on massage and care.
 """,
         "steps": ["Old polish removed and nails shaped", "Soak in warm water", "Cuticle care and scrub", "Relaxing massage", "Nail polish of your choice"],
         "aftercare": ["Let polish dry fully – avoid water for 30 minutes.", "Moisturise hands and feet daily.", "Wear gloves while washing dishes to protect your nails."],
@@ -227,17 +227,17 @@ Regular party makeup suits most receptions, birthdays and festivals. HD makeup u
 
 ## Engagement and reception makeup
 
-Engagement / Reception Makeup is ₹4,999 and takes about two hours. It is a full look with the hairstyle for the bride-to-be, so it sits between party makeup and bridal makeup. Draping is separate: saree draping is ₹499 and lehenga or dupatta draping is ₹699. Share your outfit, jewellery and function time on WhatsApp, and book as soon as the date is fixed.
+Engagement / Reception Makeup is {{price:engagement-makeup}} and takes about two hours. It is a full look with the hairstyle for the bride-to-be, so it sits between party makeup and bridal makeup. Draping is separate: saree draping is {{price:saree-draping}} and lehenga or dupatta draping is {{price:lehenga-draping}}. Share your outfit, jewellery and function time on WhatsApp, and book as soon as the date is fixed.
 
 ## Makeup artist price list
 
 | Look | Time | Price |
 |---|---|---|
-| Family / Guest Makeup | 60 min | ₹1,499 |
-| Party Makeup | 90 min | ₹1,999 |
-| HD Party Makeup | 90 min | ₹2,999 |
-| Engagement / Reception Makeup | 2 hr | ₹4,999 |
-| Eyelash application | 15 min | ₹299 |
+| Family / Guest Makeup | 60 min | {{price:guest-makeup}} |
+| Party Makeup | 90 min | {{price:party-makeup}} |
+| HD Party Makeup | 90 min | {{price:hd-party-makeup}} |
+| Engagement / Reception Makeup | 2 hr | {{price:engagement-makeup}} |
+| Eyelash application | 15 min | {{price:eyelash-application}} |
 
 The final price is confirmed on WhatsApp.
 """,
@@ -506,6 +506,44 @@ for p in PACKAGES:
         raise SystemExit(f"services.json: package {p['id']} must cost less than its services (₹{p['mrp']})")
     p["off"] = round((p["mrp"] - p["price"]) * 100 / p["mrp"])
     p["desc"] = " + ".join(OPTION_BY_ID[i]["name"] for i in p["includes"])
+
+# --------------------------------------------------------------------------
+# Prices in page text. Never type a service price by hand; write a token:
+#   {{price:gold-facial}}                        one service (types: full-arms-waxing-rica)
+#   {{price:manicure + pedicure}}                a total; "-" gives a saving, "10*nail-art" multiplies
+#   {{price:pkg-pre-bridal}} / {{price:pkg-pre-bridal.mrp}}   package price / its services booked alone
+#   {{market:₹5,000}}                            somebody else's price, shown as typed
+# --------------------------------------------------------------------------
+PRICE_OF = {k: o["price"] for k, o in OPTION_BY_ID.items()}
+for p in PACKAGES:
+    PRICE_OF[p["id"]], PRICE_OF[p["id"] + ".mrp"] = p["price"], p["mrp"]
+
+def fill_prices(text, where):
+    def value(m):
+        total = 0
+        for n, term in enumerate(re.split(r"\s+(?=[+-]\s)", m.group(1).strip())):
+            t = re.fullmatch(r"(?:([+-])\s+)?(?:(\d+)\*)?([a-z0-9][a-z0-9.-]*)", term)
+            if not t or (n > 0) != bool(t.group(1)) or t.group(3) not in PRICE_OF:
+                raise SystemExit(f"{where}: cannot read price '{m.group(0)}'")
+            total += (-1 if t.group(1) == "-" else 1) * int(t.group(2) or 1) * PRICE_OF[t.group(3)]
+        if total <= 0:
+            raise SystemExit(f"{where}: '{m.group(0)}' is not a positive amount")
+        return rupee(total)
+    typed = re.search(r"₹\s?\d[\d,]*", re.sub(r"\{\{market:[^}]*\}\}", "", text))
+    if typed:
+        raise SystemExit(f"{where}: '{typed.group(0)}' is typed by hand – use {{{{price:service-id}}}} so it follows tools/services.json")
+    text = re.sub(r"\{\{price:([^}]*)\}\}", value, text)
+    return re.sub(r"\{\{market:([^}]*)\}\}", r"\1", text)
+
+def fill_all(v, where):
+    if isinstance(v, str):
+        return fill_prices(v, where)
+    if isinstance(v, (list, tuple)):
+        return type(v)(fill_all(x, where) for x in v)
+    return {k: fill_all(x, where) for k, x in v.items()} if isinstance(v, dict) else v
+
+PAGES[:] = [fill_all(p, p["slug"]) for p in PAGES]
+INFO_PAGES[:] = [fill_all(p, p["slug"]) for p in INFO_PAGES]
 
 def cats_for_page(p):
     cs = [c for c in CATS if c.get("page") == p["slug"]]
@@ -1167,7 +1205,7 @@ def load_content():
     for fn in names:
         if not fn.endswith(".md"):
             continue
-        raw = open(os.path.join(CONTENT_DIR, fn), encoding="utf-8").read().replace("{{price_tables}}", price_tables_md())
+        raw = fill_prices(open(os.path.join(CONTENT_DIR, fn), encoding="utf-8").read(), fn).replace("{{price_tables}}", price_tables_md())
         m = re.match(r"---\n(.*?)\n---\n(.*)", raw, re.S)
         if not m:
             raise SystemExit(f"{fn}: missing front matter")

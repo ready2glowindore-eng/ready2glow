@@ -18,7 +18,7 @@ published: 2026-11-14
 | Main goal | Remove dirt, oil and dead skin | Clean and nourish, for visible glow |
 | Key steps | Cleansing, scrub, steam, mask | Cleansing, scrub, steam, **facial massage**, face pack, toner and moisturiser |
 | Time at Ready2Glow | About 45 min | Fruit Facial about 60 min, Gold Facial about 75 min |
-| Ready2Glow price | ₹499 | Fruit Facial ₹699, Gold Facial ₹999 |
+| Ready2Glow price | {{price:cleanup}} | Fruit Facial {{price:fruit-facial}}, Gold Facial {{price:gold-facial}} |
 | Best for | Monthly maintenance, busy weeks | Dull or tired skin, events and festivals |
 
 *Prices are estimates from our current price list. The final price is confirmed on WhatsApp.*
@@ -50,9 +50,9 @@ A facial follows the same base steps and then goes further:
 4. **Face pack or mask** suited to the facial type
 5. Toner and moisturiser to finish
 
-**Fruit Facial (₹699, about 60 min):** gentle and refreshing, and suitable for most skin types. A good choice when your skin looks dull or tired.
+**Fruit Facial ({{price:fruit-facial}}, about 60 min):** gentle and refreshing, and suitable for most skin types. A good choice when your skin looks dull or tired.
 
-**Gold Facial (₹999, about 75 min):** a popular pick 2–3 days before weddings, parties and festivals, for a radiant finish.
+**Gold Facial ({{price:gold-facial}}, about 75 min):** a popular pick 2–3 days before weddings, parties and festivals, for a radiant finish.
 
 ## Cleanup or facial: which is better?
 
@@ -74,7 +74,7 @@ Mention sensitivity, allergies or acne in the booking form's **Additional Instru
 
 People often compare all three. Here's where D-Tan fits:
 
-- **D-Tan Pack (₹399, about 30 min)** helps reduce sun tan on the face and neck. It isn't a full cleanup or facial. Think of it as a targeted treatment.
+- **D-Tan Pack ({{price:d-tan}}, about 30 min)** helps reduce sun tan on the face and neck. It isn't a full cleanup or facial. Think of it as a targeted treatment.
 - It's a useful add-on after summer, a trip or a lot of time outdoors.
 - You can book it alongside a cleanup in the same home visit, so you get clean skin and tan care in one appointment.
 

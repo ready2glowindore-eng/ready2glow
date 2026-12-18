@@ -38,9 +38,9 @@ Now the detail.
 
 ## 4 weeks before: first full grooming round
 
-- **Facial or cleanup.** A Fruit Facial (₹699, about 60 minutes) is gentle and suits most skin types.
-- **Full body waxing** (Rica ₹1,599, about 90 minutes), or full arms (₹399) and full legs (₹449) with Rica wax – gentler on sensitive skin. Honey wax costs less. This "practice round" shows you how your skin reacts, so there are no surprises later. Follow our [waxing before-and-after care guide](/blog/waxing-before-and-after-care/).
-- **Hair spa** (₹799, about 60 minutes). A deep-conditioning treatment for dry or frizzy hair. A hair spa every 3–4 weeks works well for most hair types.
+- **Facial or cleanup.** A Fruit Facial ({{price:fruit-facial}}, about 60 minutes) is gentle and suits most skin types.
+- **Full body waxing** (Rica {{price:full-body-waxing-rica}}, about 90 minutes), or full arms ({{price:full-arms-waxing-rica}}) and full legs ({{price:full-legs-waxing-rica}}) with Rica wax – gentler on sensitive skin. Honey wax costs less. This "practice round" shows you how your skin reacts, so there are no surprises later. Follow our [waxing before-and-after care guide](/blog/waxing-before-and-after-care/).
+- **Hair spa** ({{price:hair-spa}}, about 60 minutes). A deep-conditioning treatment for dry or frizzy hair. A hair spa every 3–4 weeks works well for most hair types.
 
 ## 2 weeks before: fine-tune
 
@@ -52,25 +52,25 @@ Now the detail.
 ## 1 week before: hands, feet and final waxing
 
 - **Final waxing.** Doing it about a week before gives any redness or bumps time to settle before the functions.
-- **Manicure** (₹449, about 40 minutes) for neat, soft hands before the mehendi.
-- **Spa pedicure** (₹799, about 60 minutes). A pedicure with a mask and longer massage. Your feet will be on show with sandals and payal.
+- **Manicure** ({{price:manicure}}, about 40 minutes) for neat, soft hands before the mehendi.
+- **Spa pedicure** ({{price:spa-pedicure}}, about 60 minutes). A pedicure with a mask and longer massage. Your feet will be on show with sandals and payal.
 
 **Tip:** If you're having mehendi, plan your manicure before the mehendi function, not after.
 
 ## 2–3 days before: the glow
 
-- **Gold Facial** (₹999, about 75 minutes) is a popular choice 2–3 days before weddings for a radiant finish. **Don't get a facial on the wedding day or the day before.** Give your skin time to settle.
-- **Final threading:** eyebrows, upper lip or full face (₹149, about 20 minutes).
-- **Head massage** (₹299, about 30 minutes) if you want something relaxing for the nerves.
+- **Gold Facial** ({{price:gold-facial}}, about 75 minutes) is a popular choice 2–3 days before weddings for a radiant finish. **Don't get a facial on the wedding day or the day before.** Give your skin time to settle.
+- **Final threading:** eyebrows, upper lip or full face ({{price:face-threading}}, about 20 minutes).
+- **Head massage** ({{price:head-massage}}, about 30 minutes) if you want something relaxing for the nerves.
 
 After the facial, avoid direct sun and heavy makeup for 24 hours, and skip scrubs for 2 days.
 
 ## Function days
 
-- **Makeup at home.** For the wedding day, see [bridal makeup at home](/bridal-makeup-at-home-indore/) (₹7,999, about 3 hours, with hairstyle and draping). For sangeet, mehendi and other functions, Party Makeup (₹1,999, about 90 minutes) is a lighter choice. See [party makeup at home](/makeup-artist-at-home-indore/).
+- **Makeup at home.** For the wedding day, see [bridal makeup at home](/bridal-makeup-at-home-indore/) ({{price:bridal-makeup}}, about 3 hours, with hairstyle and draping). For sangeet, mehendi and other functions, Party Makeup ({{price:party-makeup}}, about 90 minutes) is a lighter choice. See [party makeup at home](/makeup-artist-at-home-indore/).
 - **Mehndi.** Book a [mehndi artist at home](/mehndi-artist-at-home-indore/) 1–2 days before the wedding. Our [wedding mehndi guide](/blog/wedding-season-mehndi-guide/) has tips for a darker colour.
 - **Nails.** [Gel polish](/blog/gel-polish-nail-art-guide/) lasts through several functions, so do it 1–3 days before.
-- **Saree draping** (₹499). Neat, secure draping so you can move comfortably all day. Read more about [saree draping at home](/saree-draping-at-home-indore/).
+- **Saree draping** ({{price:saree-draping}}). Neat, secure draping so you can move comfortably all day. Read more about [saree draping at home](/saree-draping-at-home-indore/).
 - **For the family:** mothers, sisters and cousins can book makeup and draping too. Add the services for each person and mention the number of people when you book.
 
 ## Prefer everything in one visit?

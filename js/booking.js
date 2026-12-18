@@ -8,7 +8,7 @@
   'use strict';
 
   var WHATSAPP_NUMBER = '918820369048';
-  var STORAGE_KEY = 'r2g-selected-v1';
+  var STORAGE_KEY = 'r2g-selected-v2';
   var SLOT_START = 8 * 60;   // 8:00 AM
   var SLOT_END = 20 * 60;    // 8:00 PM
   var SLOT_STEP = 30;        // minutes

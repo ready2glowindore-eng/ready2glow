@@ -41,7 +41,7 @@ Waxing does not stop hair for good either. Some women find it finer after regula
 
 ## What does it cost in a month?
 
-Full arms and legs with honey wax cost ₹548, and with Rica ₹848. One visit usually covers the month. A razor costs far less, but you will need it two or three times a week.
+Full arms and legs with honey wax cost {{price:full-arms-waxing-honey + full-legs-waxing-honey}}, and with Rica {{price:full-arms-waxing-rica + full-legs-waxing-rica}}. One visit usually covers the month. A razor costs far less, but you will need it two or three times a week.
 
 ## Choose shaving when
 

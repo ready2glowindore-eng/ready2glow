@@ -52,17 +52,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 149
+                  "price": 179
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 249
+                  "price": 279
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 279
+                  "price": 299
                 }
               ],
               "default": "rica",
@@ -78,17 +78,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 249
+                  "price": 299
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 399
+                  "price": 479
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 449
+                  "price": 499
                 }
               ],
               "default": "rica"
@@ -102,17 +102,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 199
+                  "price": 249
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 299
+                  "price": 349
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 349
+                  "price": 369
                 }
               ],
               "default": "rica",
@@ -128,17 +128,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 299
+                  "price": 349
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 449
+                  "price": 529
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 499
+                  "price": 549
                 }
               ],
               "default": "rica"
@@ -152,17 +152,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 249
+                  "price": 299
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 349
+                  "price": 399
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 399
+                  "price": 449
                 }
               ],
               "default": "rica"
@@ -176,17 +176,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 179
+                  "price": 229
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 249
+                  "price": 329
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 279
+                  "price": 349
                 }
               ],
               "default": "rica"
@@ -200,17 +200,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 299
+                  "price": 399
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 449
+                  "price": 549
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 499
+                  "price": 599
                 }
               ],
               "default": "rica"
@@ -244,17 +244,17 @@
                 {
                   "key": "honey",
                   "label": "Honey",
-                  "price": 999
+                  "price": 1199
                 },
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 1599
+                  "price": 1799
                 },
                 {
                   "key": "chocolate",
                   "label": "Chocolate",
-                  "price": 1799
+                  "price": 1949
                 }
               ],
               "default": "rica"
@@ -274,12 +274,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 49
+                  "price": 79
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 89
+                  "price": 99
                 }
               ],
               "default": "rica",
@@ -294,12 +294,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 49
+                  "price": 79
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 89
+                  "price": 99
                 }
               ],
               "default": "rica"
@@ -313,12 +313,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 49
+                  "price": 79
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 89
+                  "price": 99
                 }
               ],
               "default": "rica"
@@ -332,12 +332,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 79
+                  "price": 119
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 129
+                  "price": 159
                 }
               ],
               "default": "rica"
@@ -351,12 +351,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 99
+                  "price": 129
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 149
+                  "price": 179
                 }
               ],
               "default": "rica"
@@ -370,12 +370,12 @@
                 {
                   "key": "rica",
                   "label": "Rica",
-                  "price": 249
+                  "price": 329
                 },
                 {
                   "key": "peel-off",
                   "label": "Peel-off",
-                  "price": 399
+                  "price": 449
                 }
               ],
               "default": "rica",
@@ -448,7 +448,7 @@
               "name": "Eyebrow Threading",
               "desc": "Clean, defined brows shaped for your face.",
               "duration": "10 min",
-              "price": 49,
+              "price": 59,
               "image": "eyebrow-threading.jpg",
               "keywords": "eye brow aibrow"
             },
@@ -457,7 +457,7 @@
               "name": "Upper Lip Threading",
               "desc": "Quick, precise upper lip shaping.",
               "duration": "5 min",
-              "price": 29,
+              "price": 49,
               "image": "upper-lip-threading.jpg"
             },
             {
@@ -465,7 +465,7 @@
               "name": "Eyebrow + Upper Lip Threading",
               "desc": "The most-booked threading combo.",
               "duration": "15 min",
-              "price": 69,
+              "price": 99,
               "keywords": "eye brow combo",
               "thumb": "eyebrow-threading.jpg"
             },
@@ -474,42 +474,42 @@
               "name": "Lower Lip Threading",
               "desc": "Hair below the lower lip.",
               "duration": "5 min",
-              "price": 29
+              "price": 49
             },
             {
               "id": "chin-threading",
               "name": "Chin Threading",
               "desc": "Chin and jawline.",
               "duration": "5 min",
-              "price": 39
+              "price": 49
             },
             {
               "id": "forehead-threading",
               "name": "Forehead Threading",
               "desc": "Clean forehead line.",
               "duration": "5 min",
-              "price": 39
+              "price": 49
             },
             {
               "id": "side-locks-threading",
               "name": "Side Locks Threading",
               "desc": "Both sides of the face.",
               "duration": "10 min",
-              "price": 59
+              "price": 69
             },
             {
               "id": "neck-threading",
               "name": "Neck Threading",
               "desc": "Front of the neck.",
               "duration": "10 min",
-              "price": 59
+              "price": 69
             },
             {
               "id": "face-threading",
               "name": "Full Face Threading",
               "desc": "Brows, forehead, upper lip, chin and sides.",
               "duration": "20 min",
-              "price": 149,
+              "price": 199,
               "image": "face-threading.jpg"
             }
           ]
@@ -531,7 +531,7 @@
               "name": "Bleach – Face & Neck",
               "desc": "Even-looking skin tone in 20 minutes.",
               "duration": "20 min",
-              "price": 299,
+              "price": 349,
               "image": "bleach.jpg"
             },
             {
@@ -539,28 +539,28 @@
               "name": "Bleach – Face, Neck & Half Back",
               "desc": "Great before backless blouses.",
               "duration": "30 min",
-              "price": 449
+              "price": 549
             },
             {
               "id": "bleach-full-arms",
               "name": "Bleach – Full Arms",
               "desc": "Both arms.",
               "duration": "20 min",
-              "price": 299
+              "price": 399
             },
             {
               "id": "bleach-full-legs",
               "name": "Bleach – Full Legs",
               "desc": "Both legs.",
               "duration": "30 min",
-              "price": 449
+              "price": 549
             },
             {
               "id": "bleach-full-back",
               "name": "Bleach – Full Back",
               "desc": "Complete back.",
               "duration": "20 min",
-              "price": 449
+              "price": 499
             },
             {
               "id": "bleach-full-body",
@@ -581,7 +581,7 @@
               "name": "D-Tan – Face & Neck",
               "desc": "Reduces sun tan on face and neck.",
               "duration": "30 min",
-              "price": 399,
+              "price": 449,
               "image": "d-tan.jpg",
               "keywords": "detan de-tan tan removal"
             },
@@ -590,7 +590,7 @@
               "name": "D-Tan – Face, Neck & Half Back",
               "desc": "Face, neck and upper back.",
               "duration": "40 min",
-              "price": 549,
+              "price": 649,
               "keywords": "detan de-tan"
             },
             {
@@ -598,7 +598,7 @@
               "name": "D-Tan – Full Arms",
               "desc": "Both arms.",
               "duration": "25 min",
-              "price": 349,
+              "price": 449,
               "keywords": "detan de-tan"
             },
             {
@@ -606,7 +606,7 @@
               "name": "D-Tan – Full Legs",
               "desc": "Both legs.",
               "duration": "30 min",
-              "price": 499,
+              "price": 599,
               "keywords": "detan de-tan"
             },
             {
@@ -614,7 +614,7 @@
               "name": "D-Tan – Full Back",
               "desc": "Complete back.",
               "duration": "25 min",
-              "price": 499,
+              "price": 549,
               "keywords": "detan de-tan"
             },
             {
@@ -645,7 +645,7 @@
               "name": "Classic Fruit Cleanup",
               "desc": "Deep cleansing, scrub, steam and mask for fresh, clear skin.",
               "duration": "45 min",
-              "price": 499,
+              "price": 599,
               "image": "cleanup.jpg",
               "keywords": "clean up"
             },
@@ -654,7 +654,7 @@
               "name": "Anti-Tan Cleanup (O3+ / Raaga)",
               "desc": "Cleanup with a de-tan mask for dull, tanned skin.",
               "duration": "45 min",
-              "price": 699,
+              "price": 849,
               "keywords": "clean up detan"
             },
             {
@@ -662,7 +662,7 @@
               "name": "Hydrating Glow Cleanup",
               "desc": "Moisture boost for dry or tired skin.",
               "duration": "50 min",
-              "price": 749,
+              "price": 849,
               "keywords": "clean up"
             }
           ],
@@ -677,7 +677,7 @@
               "name": "Fruit Facial",
               "desc": "Vitamin-rich fruit facial for natural radiance.",
               "duration": "60 min",
-              "price": 699,
+              "price": 799,
               "image": "fruit-facial.jpg"
             },
             {
@@ -685,14 +685,14 @@
               "name": "Aroma Instant Glow Facial",
               "desc": "Aromatherapy facial for a quick glow.",
               "duration": "65 min",
-              "price": 799
+              "price": 899
             },
             {
               "id": "gold-facial",
               "name": "Gold Facial",
               "desc": "Luxurious gold facial for an instant festive glow.",
               "duration": "75 min",
-              "price": 999,
+              "price": 1099,
               "image": "gold-facial.jpg"
             },
             {
@@ -700,21 +700,21 @@
               "name": "Wine Anti-Ageing Facial",
               "desc": "Antioxidant facial for firmer-looking skin.",
               "duration": "75 min",
-              "price": 1099
+              "price": 1199
             },
             {
               "id": "diamond-facial",
               "name": "Diamond Facial",
               "desc": "Brightening facial for a polished finish.",
               "duration": "75 min",
-              "price": 1199
+              "price": 1299
             },
             {
               "id": "kumkumadi-facial",
               "name": "Kumkumadi Ayurvedic Facial",
               "desc": "Ayurvedic saffron facial for even tone.",
               "duration": "75 min",
-              "price": 1199,
+              "price": 1299,
               "keywords": "ayurveda saffron ubtan",
               "thumb": "ayurvedic-facial.jpg"
             },
@@ -723,7 +723,7 @@
               "name": "Korean Glass-Skin Facial",
               "desc": "Hydration facial for dewy, glass-like skin.",
               "duration": "80 min",
-              "price": 1499,
+              "price": 1649,
               "keywords": "korean k-beauty hydra",
               "thumb": "korean-facial.jpg"
             },
@@ -732,7 +732,7 @@
               "name": "O3+ Shine & Glow Facial",
               "desc": "Professional O3+ facial for radiant skin.",
               "duration": "80 min",
-              "price": 1699,
+              "price": 1749,
               "keywords": "o3 o3+"
             },
             {
@@ -740,7 +740,7 @@
               "name": "O3+ Power Brightening Facial",
               "desc": "Targets dullness and uneven tone.",
               "duration": "85 min",
-              "price": 1899,
+              "price": 2049,
               "keywords": "o3 o3+"
             },
             {
@@ -748,7 +748,7 @@
               "name": "O3+ Bridal Facial",
               "desc": "Our most complete facial before the wedding.",
               "duration": "90 min",
-              "price": 1999,
+              "price": 2299,
               "keywords": "o3 o3+ bride wedding"
             }
           ],
@@ -786,7 +786,7 @@
               "name": "Body Polishing – Classic",
               "desc": "Scrub, massage, pack and polish for full-body glow.",
               "duration": "90 min",
-              "price": 1999,
+              "price": 2199,
               "keywords": "body polish",
               "image": "body-polishing.jpg"
             },
@@ -810,7 +810,7 @@
               "name": "Head Massage (15 min)",
               "desc": "Quick stress-relief scalp massage.",
               "duration": "15 min",
-              "price": 199,
+              "price": 249,
               "keywords": "champi oil"
             },
             {
@@ -818,7 +818,7 @@
               "name": "Head Massage (30 min)",
               "desc": "Relaxing oil massage that eases stress.",
               "duration": "30 min",
-              "price": 299,
+              "price": 449,
               "image": "head-massage.jpg",
               "keywords": "champi oil"
             },
@@ -827,7 +827,7 @@
               "name": "Foot Massage",
               "desc": "Soothing massage for tired feet.",
               "duration": "15 min",
-              "price": 249,
+              "price": 299,
               "thumb": "foot-massage.jpg"
             },
             {
@@ -835,7 +835,7 @@
               "name": "Back & Shoulder Massage",
               "desc": "Releases tension in the neck, shoulders and back.",
               "duration": "20 min",
-              "price": 449,
+              "price": 499,
               "thumb": "back-massage.jpg"
             }
           ],
@@ -858,7 +858,7 @@
               "name": "Cut, File & Polish – Hands",
               "desc": "Nail shaping and polish.",
               "duration": "15 min",
-              "price": 149,
+              "price": 199,
               "thumb": "nail-file.jpg"
             },
             {
@@ -866,7 +866,7 @@
               "name": "Classic Manicure",
               "desc": "Nail shaping, cuticle care, scrub, massage and polish.",
               "duration": "40 min",
-              "price": 449,
+              "price": 499,
               "image": "manicure.jpg"
             },
             {
@@ -874,7 +874,7 @@
               "name": "Candle Spa Manicure",
               "desc": "Warm candle-oil massage and mask for soft hands.",
               "duration": "55 min",
-              "price": 699,
+              "price": 799,
               "thumb": "candle-spa.jpg"
             }
           ],
@@ -889,7 +889,7 @@
               "name": "Cut, File & Polish – Feet",
               "desc": "Nail shaping and polish.",
               "duration": "15 min",
-              "price": 199,
+              "price": 249,
               "thumb": "nail-file.jpg"
             },
             {
@@ -897,7 +897,7 @@
               "name": "Classic Pedicure",
               "desc": "Soak, scrub, callus care, massage and polish.",
               "duration": "50 min",
-              "price": 549,
+              "price": 599,
               "image": "pedicure.jpg"
             },
             {
@@ -905,7 +905,7 @@
               "name": "Crystal Spa Pedicure",
               "desc": "Pedicure with mask and longer massage.",
               "duration": "60 min",
-              "price": 799,
+              "price": 899,
               "image": "spa-pedicure.jpg"
             },
             {
@@ -913,7 +913,7 @@
               "name": "Candle Spa Pedicure",
               "desc": "Our most relaxing pedicure with warm candle oil.",
               "duration": "70 min",
-              "price": 999,
+              "price": 1049,
               "thumb": "candle-spa.jpg"
             },
             {
@@ -937,14 +937,14 @@
               "name": "Classic Mani-Pedi Combo",
               "desc": "Classic manicure + classic pedicure.",
               "duration": "90 min",
-              "price": 899
+              "price": 999
             },
             {
               "id": "mani-pedi-spa",
               "name": "Spa Mani-Pedi Combo",
               "desc": "Candle spa manicure + crystal spa pedicure.",
               "duration": "2 hr",
-              "price": 1399
+              "price": 1499
             }
           ],
           "image": "spa-pedicure.jpg"
@@ -966,7 +966,7 @@
               "name": "Gel Polish – Hands",
               "desc": "Long-lasting glossy gel colour, cured with a UV lamp.",
               "duration": "45 min",
-              "price": 599,
+              "price": 699,
               "keywords": "gel nails",
               "image": "gel-polish.jpg"
             },
@@ -975,7 +975,7 @@
               "name": "Gel Polish – Feet",
               "desc": "Gel colour for toenails.",
               "duration": "40 min",
-              "price": 499,
+              "price": 599,
               "keywords": "gel nails",
               "thumb": "gel-polish.jpg"
             },
@@ -1024,7 +1024,7 @@
               "name": "Hair Cut – Straight / U / V",
               "desc": "Simple cut or trim styled your way.",
               "duration": "30 min",
-              "price": 349,
+              "price": 449,
               "image": "hair-cut.jpg",
               "keywords": "haircut trim"
             },
@@ -1033,7 +1033,7 @@
               "name": "Hair Cut – Layers / Step / Feather",
               "desc": "Layered cut for volume and movement.",
               "duration": "45 min",
-              "price": 499,
+              "price": 549,
               "keywords": "haircut"
             },
             {
@@ -1049,7 +1049,7 @@
               "name": "Kids Hair Cut (under 10)",
               "desc": "Quick, gentle cut for girls.",
               "duration": "20 min",
-              "price": 199,
+              "price": 349,
               "keywords": "haircut children",
               "thumb": "kids-hair-cut.jpg"
             },
@@ -1058,7 +1058,7 @@
               "name": "Blow Dry",
               "desc": "Smooth, bouncy blow-dry finish.",
               "duration": "30 min",
-              "price": 299,
+              "price": 399,
               "thumb": "blow-dry.jpg"
             },
             {
@@ -1066,7 +1066,7 @@
               "name": "Straightening / Curls",
               "desc": "Temporary ironing or tong curls.",
               "duration": "40 min",
-              "price": 499,
+              "price": 549,
               "keywords": "styling iron",
               "thumb": "hair-styling.jpg"
             },
@@ -1075,7 +1075,7 @@
               "name": "Party Hairstyle / Bun",
               "desc": "Bun, braid or open style for functions.",
               "duration": "45 min",
-              "price": 799,
+              "price": 999,
               "keywords": "hairdo juda",
               "thumb": "party-hairstyle.jpg"
             }
@@ -1091,7 +1091,7 @@
               "name": "Hair Spa (L'Oréal)",
               "desc": "Deep conditioning with massage and steam.",
               "duration": "60 min",
-              "price": 799,
+              "price": 999,
               "image": "hair-spa.jpg"
             },
             {
@@ -1099,7 +1099,7 @@
               "name": "Keratin Hair Spa",
               "desc": "Protein spa for frizzy, damaged hair.",
               "duration": "75 min",
-              "price": 1199
+              "price": 1299
             },
             {
               "id": "keratin-treatment",
@@ -1123,7 +1123,7 @@
               "name": "Henna / Mehndi Application",
               "desc": "Application of your own henna on hair.",
               "duration": "30 min",
-              "price": 199,
+              "price": 249,
               "keywords": "mehendi heena"
             },
             {
@@ -1131,7 +1131,7 @@
               "name": "Root Touch-up – Application Only",
               "desc": "We apply your hair colour.",
               "duration": "30 min",
-              "price": 249,
+              "price": 299,
               "keywords": "colour color"
             },
             {
@@ -1139,7 +1139,7 @@
               "name": "Root Touch-up with L'Oréal Colour",
               "desc": "Colour included, ammonia-free option.",
               "duration": "45 min",
-              "price": 799,
+              "price": 999,
               "keywords": "colour color",
               "thumb": "hair-colour.jpg"
             },
@@ -1148,7 +1148,7 @@
               "name": "Global Hair Colour (shoulder length)",
               "desc": "Root-to-tip colour. Longer hair costs more.",
               "duration": "90 min",
-              "price": 1999,
+              "price": 2399,
               "from": true,
               "keywords": "colour color",
               "thumb": "hair-colour.jpg"
@@ -1173,7 +1173,7 @@
               "name": "Family / Guest Makeup",
               "desc": "Soft, elegant look for family members and guests.",
               "duration": "60 min",
-              "price": 1499,
+              "price": 1799,
               "thumb": "makeup-brushes.jpg"
             },
             {
@@ -1181,7 +1181,7 @@
               "name": "Party Makeup",
               "desc": "Complete, long-lasting party look.",
               "duration": "90 min",
-              "price": 1999,
+              "price": 2499,
               "image": "party-makeup.jpg"
             },
             {
@@ -1189,7 +1189,7 @@
               "name": "HD Party Makeup",
               "desc": "Camera-ready HD products for photos and video.",
               "duration": "90 min",
-              "price": 2999,
+              "price": 3499,
               "keywords": "hd",
               "thumb": "makeup-brushes.jpg"
             },
@@ -1198,7 +1198,7 @@
               "name": "Engagement / Reception Makeup",
               "desc": "Full look with hairstyle for the bride-to-be.",
               "duration": "2 hr",
-              "price": 4999,
+              "price": 5499,
               "keywords": "sangeet roka",
               "thumb": "bridal-makeup.jpg"
             },
@@ -1207,7 +1207,7 @@
               "name": "Bridal Makeup",
               "desc": "Complete bridal look with hairstyle and draping.",
               "duration": "3 hr",
-              "price": 7999,
+              "price": 8999,
               "keywords": "bride wedding dulhan",
               "image": "bridal-makeup.jpg"
             },
@@ -1216,7 +1216,7 @@
               "name": "HD Bridal Makeup",
               "desc": "Bridal look with premium HD products.",
               "duration": "3 hr",
-              "price": 11999,
+              "price": 12999,
               "keywords": "bride wedding hd dulhan",
               "thumb": "bridal-makeup.jpg"
             },
@@ -1225,7 +1225,7 @@
               "name": "Airbrush Bridal Makeup",
               "desc": "Flawless, lightweight airbrush finish for the bride.",
               "duration": "3 hr",
-              "price": 14999,
+              "price": 16999,
               "keywords": "bride wedding airbrush dulhan",
               "thumb": "bridal-makeup.jpg"
             },
@@ -1283,7 +1283,7 @@
               "name": "Arabic Mehndi – One Hand (front)",
               "desc": "Simple Arabic design.",
               "duration": "20 min",
-              "price": 249,
+              "price": 299,
               "keywords": "mehendi mehandi henna"
             },
             {
@@ -1291,7 +1291,7 @@
               "name": "Arabic Mehndi – Both Hands (front)",
               "desc": "Arabic design on both palms.",
               "duration": "40 min",
-              "price": 449,
+              "price": 549,
               "keywords": "mehendi mehandi henna",
               "image": "mehndi.jpg"
             },
@@ -1300,7 +1300,7 @@
               "name": "Mehndi – Both Hands (front & back)",
               "desc": "Fuller design on both sides of both hands.",
               "duration": "75 min",
-              "price": 799,
+              "price": 999,
               "keywords": "mehendi mehandi henna"
             },
             {
@@ -1308,7 +1308,7 @@
               "name": "Mehndi – Feet (pair)",
               "desc": "Design on both feet.",
               "duration": "40 min",
-              "price": 499,
+              "price": 549,
               "keywords": "mehendi mehandi henna"
             },
             {
@@ -1316,7 +1316,7 @@
               "name": "Guest Mehndi (per hand)",
               "desc": "Quick designs for family and guests.",
               "duration": "15 min",
-              "price": 199,
+              "price": 249,
               "keywords": "mehendi mehandi henna"
             },
             {
@@ -1324,7 +1324,7 @@
               "name": "Bridal Mehndi (hands to elbow + feet)",
               "desc": "Detailed bridal design. Final price depends on design.",
               "duration": "4–5 hr",
-              "price": 3999,
+              "price": 4499,
               "from": true,
               "keywords": "mehendi mehandi henna bride wedding dulhan",
               "thumb": "bridal-mehndi.jpg"
@@ -1341,7 +1341,7 @@
       "id": "pkg-glow-essentials",
       "name": "Glow Essentials Package",
       "image": "pkg-glow-essentials.jpg",
-      "price": 649,
+      "price": 799,
       "duration": "75 min",
       "includes": [
         "cleanup",
@@ -1354,7 +1354,7 @@
       "id": "pkg-party-ready",
       "name": "Party Ready Package",
       "image": "pkg-party-ready.jpg",
-      "price": 2699,
+      "price": 3199,
       "duration": "2 hr 45 min",
       "includes": [
         "gold-facial",
@@ -1366,7 +1366,7 @@
       "id": "pkg-monthly-pamper",
       "name": "Monthly Pamper Package",
       "image": "pkg-monthly-pamper.jpg",
-      "price": 1699,
+      "price": 1899,
       "duration": "3 hr",
       "includes": [
         "fruit-facial",
@@ -1379,7 +1379,7 @@
       "id": "pkg-pre-bridal",
       "name": "Pre-Bridal Glow Package",
       "image": "pkg-pre-bridal.jpg",
-      "price": 3799,
+      "price": 4299,
       "duration": "5 hr",
       "includes": [
         "gold-facial",

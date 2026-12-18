@@ -1,2 +1,7 @@
 tools/plans/
 __pycache__/
+
+# Spec Kit working files: kept local, because everything committed here is public on the live site
+.specify/
+.claude/
+specs/

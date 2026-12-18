@@ -121,7 +121,7 @@ Not sure which wax to book? Compare [Rica, honey and chocolate wax](/blog/rica-v
 
 ## Book waxing at home in Indore
 
-When your hair is at the right length, book [waxing at home in Indore](/waxing-at-home-indore/): full arms (Honey ₹249 / Rica ₹399), full legs (Honey ₹299 / Rica ₹449), underarms (from ₹69) or full body (Honey ₹999 / Rica ₹1,599). Rica and peel-off wax are gentler on sensitive skin. Add a note about sensitive skin and we'll take extra care. You can add a [pedicure](/manicure-pedicure-at-home-indore/) or threading in the same visit.
+When your hair is at the right length, book [waxing at home in Indore](/waxing-at-home-indore/): full arms (Honey {{price:full-arms-waxing-honey}} / Rica {{price:full-arms-waxing-rica}}), full legs (Honey {{price:full-legs-waxing-honey}} / Rica {{price:full-legs-waxing-rica}}), underarms (from {{price:underarms-waxing-honey}}) or full body (Honey {{price:full-body-waxing-honey}} / Rica {{price:full-body-waxing-rica}}). Rica and peel-off wax are gentler on sensitive skin. Add a note about sensitive skin and we'll take extra care. You can add a [pedicure](/manicure-pedicure-at-home-indore/) or threading in the same visit.
 
 ## Frequently asked questions
 

@@ -16,12 +16,12 @@ published: 2026-12-11
 
 | Service | Time | Price |
 |---|---|---|
-| Guest Mehndi (per hand) | 15 min | ₹199 |
-| Arabic Mehndi, one hand (front) | 20 min | ₹249 |
-| Arabic Mehndi, both hands (front) | 40 min | ₹449 |
-| Both hands, front and back | 75 min | ₹799 |
-| Feet (pair) | 40 min | ₹499 |
-| Bridal Mehndi, hands to elbow and feet | 4–5 hr | from ₹3,999 |
+| Guest Mehndi (per hand) | 15 min | {{price:guest-mehndi}} |
+| Arabic Mehndi, one hand (front) | 20 min | {{price:mehndi-one-hand}} |
+| Arabic Mehndi, both hands (front) | 40 min | {{price:mehndi-both-hands}} |
+| Both hands, front and back | 75 min | {{price:mehndi-both-hands-full}} |
+| Feet (pair) | 40 min | {{price:mehndi-feet}} |
+| Bridal Mehndi, hands to elbow and feet | 4–5 hr | from {{price:bridal-mehndi}} |
 
 Bridal prices depend on the design. Send a reference photo on WhatsApp and the team will confirm the price.
 
@@ -57,7 +57,7 @@ Our [wedding mehndi guide](/blog/wedding-season-mehndi-guide/) explains how to g
 
 ### How much does a mehndi artist charge in Indore?
 
-At Ready2Glow, guest mehndi is ₹199 per hand, an Arabic design on both palms is ₹449 and bridal mehndi starts at ₹3,999. The final price is confirmed on WhatsApp.
+At Ready2Glow, guest mehndi is {{price:guest-mehndi}} per hand, an Arabic design on both palms is {{price:mehndi-both-hands}} and bridal mehndi starts at {{price:bridal-mehndi}}. The final price is confirmed on WhatsApp.
 
 ### How early should I book?
 

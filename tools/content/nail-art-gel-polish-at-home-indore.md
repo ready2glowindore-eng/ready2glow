@@ -2,7 +2,7 @@
 slug: nail-art-gel-polish-at-home-indore
 type: landing
 title: Nail Art & Gel Polish at Home in Indore | Ready2Glow
-description: Nail art from ₹49 per nail and gel polish from ₹499, done at your home in Indore by a female beautician. See the price list and book on WhatsApp.
+description: Nail art from {{price:nail-art}} per nail and gel polish from {{price:gel-polish-feet}}, done at your home in Indore by a female beautician. See the price list and book on WhatsApp.
 h1: Nail Art & Gel Polish at Home in Indore
 crumb: Nail Art & Gel Polish
 intro: Get glossy gel nails, French tips or a little nail art without a trip to a nail studio. A female beautician brings the polish, tools and UV lamp to your home in Indore.
@@ -16,13 +16,13 @@ published: 2026-12-11
 
 | Service | Time | Price |
 |---|---|---|
-| Gel Polish, hands | 45 min | ₹599 |
-| Gel Polish, feet | 40 min | ₹499 |
-| French Tips | 30 min | ₹299 |
-| Nail Art | about 5 min per nail | ₹49 per nail |
-| Gel Polish Removal | 20 min | ₹199 |
+| Gel Polish, hands | 45 min | {{price:gel-polish-hands}} |
+| Gel Polish, feet | 40 min | {{price:gel-polish-feet}} |
+| French Tips | 30 min | {{price:french-tips}} |
+| Nail Art | about 5 min per nail | {{price:nail-art}} per nail |
+| Gel Polish Removal | 20 min | {{price:gel-removal}} |
 
-You can mix these. Gel polish on both hands with one accent nail on each hand comes to ₹697. Gel polish with nail art on all ten nails comes to ₹1,089. The final price is confirmed on WhatsApp.
+You can mix these. Gel polish on both hands with one accent nail on each hand comes to {{price:gel-polish-hands + 2*nail-art}}. Gel polish with nail art on all ten nails comes to {{price:gel-polish-hands + 10*nail-art}}. The final price is confirmed on WhatsApp.
 
 ## What nail art can you have done at home?
 
@@ -54,7 +54,7 @@ Not sure which finish to pick? Our guide compares [gel polish, nail art and Fren
 
 ### How much does nail art cost in Indore?
 
-At Ready2Glow, nail art is ₹49 per nail at your home. Two accent nails cost ₹98 and all ten cost ₹490. Gel polish is separate.
+At Ready2Glow, nail art is {{price:nail-art}} per nail at your home. Two accent nails cost {{price:2*nail-art}} and all ten cost {{price:10*nail-art}}. Gel polish is separate.
 
 ### Do you come home for nail art?
 

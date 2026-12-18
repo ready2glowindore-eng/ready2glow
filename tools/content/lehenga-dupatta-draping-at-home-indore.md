@@ -3,10 +3,10 @@ slug: lehenga-dupatta-draping-at-home-indore
 type: landing
 parent: saree-draping-at-home-indore
 title: Lehenga & Dupatta Draping at Home, Indore | Ready2Glow
-description: Lehenga and dupatta draping at home in Indore for ₹699. Styles for brides, sisters and guests, how to keep a heavy dupatta in place and what to keep ready.
+description: Lehenga and dupatta draping at home in Indore for {{price:lehenga-draping}}. Styles for brides, sisters and guests, how to keep a heavy dupatta in place and what to keep ready.
 h1: Lehenga & Dupatta Draping at Home in Indore
 crumb: Lehenga Draping
-intro: A heavy dupatta can slip, pull your hair or hide your blouse. We pleat it, set it and pin it at home in about 20 minutes, for ₹699.
+intro: A heavy dupatta can slip, pull your hair or hide your blouse. We pleat it, set it and pin it at home in about 20 minutes, for {{price:lehenga-draping}}.
 image: images/lehenga.jpg
 image_alt: Woman wearing a lehenga with a draped dupatta
 cards: lehenga-draping, saree-draping, party-hairstyle, party-makeup, engagement-makeup
@@ -16,7 +16,7 @@ release: 2027-01-15
 ---
 ## Price and time
 
-Lehenga or dupatta draping is **₹699 per person** and takes about 20 minutes. Two dupattas take longer, so mention them when you book. Saree draping is ₹499 on our [saree draping page](/saree-draping-at-home-indore/).
+Lehenga or dupatta draping is **{{price:lehenga-draping}} per person** and takes about 20 minutes. Two dupattas take longer, so mention them when you book. Saree draping is {{price:saree-draping}} on our [saree draping page](/saree-draping-at-home-indore/).
 
 ## Dupatta styles for a lehenga
 
@@ -55,7 +55,7 @@ Finish your hair and makeup before draping. See [hairstyles at home](/hairstyle-
 
 ### How much does lehenga draping cost in Indore?
 
-₹699 per person at Ready2Glow, at your home.
+{{price:lehenga-draping}} per person at Ready2Glow, at your home.
 
 ### Is draping included in bridal makeup?
 

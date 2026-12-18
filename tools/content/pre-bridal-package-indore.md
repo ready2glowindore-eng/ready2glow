@@ -2,7 +2,7 @@
 slug: pre-bridal-package-indore
 type: landing
 title: Pre-Bridal Package at Home in Indore | Ready2Glow
-description: Pre-bridal package at home in Indore for ₹3,799: gold facial, full body waxing, mani-pedi, hair spa and threading. See what is included and book on WhatsApp.
+description: Pre-bridal package at home in Indore for {{price:pkg-pre-bridal}}: gold facial, full body waxing, mani-pedi, hair spa and threading. See what is included and book on WhatsApp.
 h1: Pre-Bridal Package at Home in Indore
 crumb: Pre-Bridal Package
 intro: Facial, full body waxing, manicure, spa pedicure, hair spa and threading in one home visit, so you don't have to travel between parlours in your wedding week.
@@ -17,16 +17,16 @@ published: 2026-12-11
 
 | Service | Price if booked alone |
 |---|---|
-| Gold Facial | ₹999 |
-| Full Body Waxing (Rica) | ₹1,599 |
-| Crystal Spa Pedicure | ₹799 |
-| Classic Manicure | ₹449 |
-| Hair Spa (L'Oréal) | ₹799 |
-| Full Face Threading | ₹149 |
-| **Total if booked alone** | **₹4,794** |
-| **Pre-Bridal Glow Package** | **₹3,799** |
+| Gold Facial | {{price:gold-facial}} |
+| Full Body Waxing (Rica) | {{price:full-body-waxing-rica}} |
+| Crystal Spa Pedicure | {{price:spa-pedicure}} |
+| Classic Manicure | {{price:manicure}} |
+| Hair Spa (L'Oréal) | {{price:hair-spa}} |
+| Full Face Threading | {{price:face-threading}} |
+| **Total if booked alone** | **{{price:pkg-pre-bridal.mrp}}** |
+| **Pre-Bridal Glow Package** | **{{price:pkg-pre-bridal}}** |
 
-The package saves you ₹995. It takes about five hours. Bikini waxing, bridal makeup and mehndi are not included, but you can book them separately.
+The package saves you {{price:pkg-pre-bridal.mrp - pkg-pre-bridal}}. It takes about five hours. Bikini waxing, bridal makeup and mehndi are not included, but you can book them separately.
 
 ## One visit or several?
 
@@ -36,7 +36,7 @@ The package saves you ₹995. It takes about five hours. Bikini waxing, bridal m
 
 ## Popular extras for brides
 
-- **Bridal facial:** the O3+ Bridal Facial (₹1,999) is our most complete facial.
+- **Bridal facial:** the O3+ Bridal Facial ({{price:o3-bridal-facial}}) is our most complete facial.
 - **Body polishing:** for a backless blouse or a full glow. See [body polishing at home](/body-polishing-massage-at-home-indore/).
 - **Nails:** [gel polish and nail art](/nail-art-gel-polish-at-home-indore/) that lasts through the functions.
 - **Mehndi:** book a [mehndi artist](/mehndi-artist-at-home-indore/) one or two days before the wedding.
@@ -55,7 +55,7 @@ If you want body polishing as well as waxing, keep a day or two between them.
 
 ### What is the price of a pre-bridal package in Indore?
 
-The Ready2Glow Pre-Bridal Glow package is ₹3,799 at your home. The six services cost ₹4,794 when booked one by one. The final price is confirmed on WhatsApp.
+The Ready2Glow Pre-Bridal Glow package is {{price:pkg-pre-bridal}} at your home. The six services cost {{price:pkg-pre-bridal.mrp}} when booked one by one. The final price is confirmed on WhatsApp.
 
 ### Is bridal makeup part of the pre-bridal package?
 

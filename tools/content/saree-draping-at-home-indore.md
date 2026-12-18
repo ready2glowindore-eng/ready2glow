@@ -1,11 +1,11 @@
 ---
 slug: saree-draping-at-home-indore
 type: landing
-title: Saree Draping at Home in Indore – ₹499 | Ready2Glow
-description: Saree draper at home in Indore for weddings, farewells and festivals. Neat, secure draping for ₹499. Book for one person or the family on WhatsApp.
+title: Saree Draping at Home in Indore – {{price:saree-draping}} | Ready2Glow
+description: Saree draper at home in Indore for weddings, farewells and festivals. Neat, secure draping for {{price:saree-draping}}. Book for one person or the family on WhatsApp.
 h1: Saree Draping at Home in Indore
 crumb: Saree Draping
-intro: Neat, secure saree draping at your home in Indore for weddings, receptions and festivals – so you can sit, walk and dance without worrying about your pleats. Saree draping costs ₹499.
+intro: Neat, secure saree draping at your home in Indore for weddings, receptions and festivals – so you can sit, walk and dance without worrying about your pleats. Saree draping costs {{price:saree-draping}}.
 image: images/saree-draping.jpg
 image_alt: Saree draping service at home in Indore
 cards: saree-draping, lehenga-draping, party-makeup, party-hairstyle
@@ -19,10 +19,10 @@ A saree that keeps slipping, or pleats that open up halfway through the function
 
 | Service | Time | Price |
 |---|---|---|
-| Saree Draping | 20 min | ₹499 |
-| Lehenga / Dupatta Draping | 20 min | ₹699 |
-| Party Hairstyle / Bun | 45 min | ₹799 |
-| Party Makeup | 90 min | ₹1,999 |
+| Saree Draping | 20 min | {{price:saree-draping}} |
+| Lehenga / Dupatta Draping | 20 min | {{price:lehenga-draping}} |
+| Party Hairstyle / Bun | 45 min | {{price:party-hairstyle}} |
+| Party Makeup | 90 min | {{price:party-makeup}} |
 
 Prices are per person. The final price is confirmed on WhatsApp.
 
@@ -63,9 +63,9 @@ Wear your jewellery and finish your hair before draping where possible, so the p
 
 ## Pair it with party makeup
 
-You can add Saree Draping on its own, or together with [party makeup at home](/makeup-artist-at-home-indore/) (₹1,999, about 90 minutes). If you book both, makeup is usually done first, then draping, so the saree doesn't get powder or foundation on it.
+You can add Saree Draping on its own, or together with [party makeup at home](/makeup-artist-at-home-indore/) ({{price:party-makeup}}, about 90 minutes). If you book both, makeup is usually done first, then draping, so the saree doesn't get powder or foundation on it.
 
-For a function, a [gold facial a few days before](/facial-cleanup-at-home-indore/) (₹999) and neat [eyebrow threading](/threading-at-home-indore/) (₹49) help your makeup sit better. Book the facial 2–3 days before the event, not on the same day.
+For a function, a [gold facial a few days before](/facial-cleanup-at-home-indore/) ({{price:gold-facial}}) and neat [eyebrow threading](/threading-at-home-indore/) ({{price:eyebrow-threading}}) help your makeup sit better. Book the facial 2–3 days before the event, not on the same day.
 
 Getting ready for a big event? See our [beauty packages](/beauty-packages-indore/) – one of them combines Gold Facial + Party Makeup + Saree Draping.
 
@@ -96,7 +96,7 @@ We cover homes across Indore, from Vijay Nagar and Palasia to Bhawarkuan, Rau an
 
 ### How much does saree draping at home cost in Indore?
 
-Saree draping by Ready2Glow is ₹499. Prices are estimates, and the final price is confirmed on WhatsApp.
+Saree draping by Ready2Glow is {{price:saree-draping}}. Prices are estimates, and the final price is confirmed on WhatsApp.
 
 ### Can I book only saree draping, without makeup?
 

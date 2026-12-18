@@ -22,11 +22,11 @@ A home beauty parlour is a parlour service that travels to you. A trained beauti
 
 | You want | Popular choices | Starting price |
 |---|---|---|
-| Glowing skin | Cleanup, fruit or gold facial | ₹499 |
-| Smooth skin | Waxing and threading | ₹29 |
-| Soft hands and feet | Manicure and pedicure | ₹449 |
-| Healthier-feeling hair | Hair spa and head massage | ₹199 |
-| A function-ready look | Makeup, hairstyle and draping | ₹499 |
+| Glowing skin | Cleanup, fruit or gold facial | {{price:cleanup}} |
+| Smooth skin | Waxing and threading | {{price:upper-lip-threading}} |
+| Soft hands and feet | Manicure and pedicure | {{price:manicure}} |
+| Healthier-feeling hair | Hair spa and head massage | {{price:head-massage-short}} |
+| A function-ready look | Makeup, hairstyle and draping | {{price:saree-draping}} |
 
 See every option in the [full service menu](/services/).
 
@@ -36,15 +36,15 @@ See every option in the [full service menu](/services/).
 
 ### The busy professional
 
-Book **Glow Essentials** (₹649, about 75 minutes): cleanup, eyebrow and upper lip threading, and full arms waxing.
+Book **Glow Essentials** ({{price:pkg-glow-essentials}}, about 75 minutes): cleanup, eyebrow and upper lip threading, and full arms waxing.
 
 ### The "I need a Sunday off" woman
 
-Choose **Monthly Pamper** (₹1,699, about 3 hours): fruit facial, full legs waxing, manicure and pedicure.
+Choose **Monthly Pamper** ({{price:pkg-monthly-pamper}}, about 3 hours): fruit facial, full legs waxing, manicure and pedicure.
 
 ### The wedding guest
 
-Go for **Party Ready** (₹2,699, about 2 hours 45 minutes): gold facial, party makeup and saree draping. Facials look best done 2–3 days ahead, so tell us your function date and ask to split the visit.
+Go for **Party Ready** ({{price:pkg-party-ready}}, about 2 hours 45 minutes): gold facial, party makeup and saree draping. Facials look best done 2–3 days ahead, so tell us your function date and ask to split the visit.
 
 ## What to keep ready
 

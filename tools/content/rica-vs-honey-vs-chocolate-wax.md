@@ -35,10 +35,10 @@ Comfort is personal. Your pain level, hair growth and the beautician's technique
 
 | Area | Honey | Rica | Chocolate |
 |---|---|---|---|
-| Underarms | ₹69 | ₹129 | ₹149 |
-| Full arms, with underarms | ₹249 | ₹399 | ₹449 |
-| Full legs | ₹299 | ₹449 | ₹499 |
-| Full body, without bikini | ₹999 | ₹1,599 | ₹1,799 |
+| Underarms | {{price:underarms-waxing-honey}} | {{price:underarms-waxing-rica}} | {{price:underarms-waxing-chocolate}} |
+| Full arms, with underarms | {{price:full-arms-waxing-honey}} | {{price:full-arms-waxing-rica}} | {{price:full-arms-waxing-chocolate}} |
+| Full legs | {{price:full-legs-waxing-honey}} | {{price:full-legs-waxing-rica}} | {{price:full-legs-waxing-chocolate}} |
+| Full body, without bikini | {{price:full-body-waxing-honey}} | {{price:full-body-waxing-rica}} | {{price:full-body-waxing-chocolate}} |
 
 *Prices are estimates. The final price is confirmed on WhatsApp.*
 

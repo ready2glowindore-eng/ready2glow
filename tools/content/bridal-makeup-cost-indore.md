@@ -15,15 +15,15 @@ published: 2026-12-11
 ---
 ## How much does bridal makeup cost in Indore?
 
-On 11 December 2026 we looked at the [WeddingBazaar list of Indore bridal makeup artists](https://www.weddingbazaar.com/bridal-makeup-artists-in-indore). The bridal prices shown on that page ran from about ₹5,000 to ₹20,000, and many were between ₹7,000 and ₹15,000. Artists set their own prices and inclusions, so use this as a guide only.
+On 11 December 2026 we looked at the [WeddingBazaar list of Indore bridal makeup artists](https://www.weddingbazaar.com/bridal-makeup-artists-in-indore). The bridal prices shown on that page ran from about {{market:₹5,000}} to {{market:₹20,000}}, and many were between {{market:₹7,000}} and {{market:₹15,000}}. Artists set their own prices and inclusions, so use this as a guide only.
 
 At Ready2Glow the prices are:
 
 | Look | Time | Price |
 |---|---|---|
-| Bridal Makeup | 3 hr | ₹7,999 |
-| HD Bridal Makeup | 3 hr | ₹11,999 |
-| Airbrush Bridal Makeup | 3 hr | ₹14,999 |
+| Bridal Makeup | 3 hr | {{price:bridal-makeup}} |
+| HD Bridal Makeup | 3 hr | {{price:hd-bridal-makeup}} |
+| Airbrush Bridal Makeup | 3 hr | {{price:airbrush-bridal-makeup}} |
 
 *The final price is confirmed on WhatsApp.*
 

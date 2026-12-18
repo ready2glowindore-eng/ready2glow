@@ -27,10 +27,10 @@ Questions about payment or anything else before you book? Ask us on WhatsApp and
 
 These are simple sums of the prices above, not discounts:
 
-- **Quick monthly grooming:** Eyebrow Threading + Upper Lip Threading + Underarms Waxing (Rica) = ₹207
-- **Smooth arms and legs:** Full Arms + Full Legs Waxing – Honey ₹548, Rica ₹848, Chocolate ₹948
-- **Hands and feet:** Classic Manicure + Classic Pedicure = ₹998 (or the Classic Mani-Pedi Combo for ₹899)
-- **Before a function:** Gold Facial + Eyebrow Threading = ₹1,048
+- **Quick monthly grooming:** Eyebrow Threading + Upper Lip Threading + Underarms Waxing (Rica) = {{price:eyebrow-threading + upper-lip-threading + underarms-waxing-rica}}
+- **Smooth arms and legs:** Full Arms + Full Legs Waxing – Honey {{price:full-arms-waxing-honey + full-legs-waxing-honey}}, Rica {{price:full-arms-waxing-rica + full-legs-waxing-rica}}, Chocolate {{price:full-arms-waxing-chocolate + full-legs-waxing-chocolate}}
+- **Hands and feet:** Classic Manicure + Classic Pedicure = {{price:manicure + pedicure}} (or the Classic Mani-Pedi Combo for {{price:mani-pedi-classic}})
+- **Before a function:** Gold Facial + Eyebrow Threading = {{price:gold-facial + eyebrow-threading}}
 
 ## Book at home in Indore
 
@@ -52,4 +52,4 @@ You can add any single service to your booking. Many women add threading to a cl
 
 ### Waxing ka rate kya hai ghar par?
 
-With Rica wax: underarms ₹129, full arms ₹399, full legs ₹449 and full body ₹1,599. Honey wax is cheaper (full arms ₹249, full legs ₹299, full body ₹999) and Chocolate wax costs a little more. All are done at home with fresh strips and spatulas.
+With Rica wax: underarms {{price:underarms-waxing-rica}}, full arms {{price:full-arms-waxing-rica}}, full legs {{price:full-legs-waxing-rica}} and full body {{price:full-body-waxing-rica}}. Honey wax is cheaper (full arms {{price:full-arms-waxing-honey}}, full legs {{price:full-legs-waxing-honey}}, full body {{price:full-body-waxing-honey}}) and Chocolate wax costs a little more. All are done at home with fresh strips and spatulas.

@@ -15,7 +15,7 @@ published: 2026-11-17
 ---
 ## What is a hair spa?
 
-A hair spa is a salon conditioning treatment. At Ready2Glow it takes about 60 minutes and costs ₹799:
+A hair spa is a salon conditioning treatment. At Ready2Glow it takes about 60 minutes and costs {{price:hair-spa}}:
 
 1. Hair and scalp check
 2. Shampoo and conditioning
@@ -65,7 +65,7 @@ The softness and shine usually last **a few washes**, depending on your hair typ
 | Main goal | Deep-condition dry, frizzy hair | Relax and nourish the scalp |
 | Includes | Shampoo, spa cream, massage, steam, rinse | Oil massage of the scalp |
 | Time | About 60 min | About 30 min |
-| Ready2Glow price | ₹799 | ₹299 |
+| Ready2Glow price | {{price:hair-spa}} | {{price:head-massage}} |
 
 Choose a **hair spa** when your hair feels dry, rough or frizzy. Choose a **head massage** when you mainly want to unwind. It pairs well with a facial in the same appointment.
 

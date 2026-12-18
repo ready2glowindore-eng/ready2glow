@@ -3,7 +3,7 @@ slug: bikini-brazilian-waxing-at-home-indore
 type: landing
 parent: waxing-at-home-indore
 title: Bikini & Brazilian Wax Price in Indore | Ready2Glow
-description: Bikini line and Brazilian waxing at home in Indore, for women and by a female beautician. Bikini line from ₹299, full bikini from ₹999. Private and hygienic.
+description: Bikini line and Brazilian waxing at home in Indore, for women and by a female beautician. Bikini line from {{price:bikini-line-waxing-rica}}, full bikini from {{price:brazilian-waxing-rica}}. Private and hygienic.
 h1: Bikini & Brazilian Waxing at Home in Indore
 crumb: Bikini & Brazilian Waxing
 intro: Intimate waxing in your own room, with only you and a female beautician present. For women only, with fresh spatulas and strips each time.
@@ -18,10 +18,10 @@ release: 2026-12-25
 
 | Service | Time | Rica | Peel-off (stripless) |
 |---|---|---|---|
-| Bikini line | 20 min | ₹299 | ₹399 |
-| Full bikini / Brazilian | 40 min | ₹999 | ₹1,299 |
+| Bikini line | 20 min | {{price:bikini-line-waxing-rica}} | {{price:bikini-line-waxing-peel-off}} |
+| Full bikini / Brazilian | 40 min | {{price:brazilian-waxing-rica}} | {{price:brazilian-waxing-stripless}} |
 
-Buttock waxing is ₹399 with Rica and ₹449 with chocolate wax. The final price is confirmed on WhatsApp.
+Buttock waxing is {{price:butt-waxing-rica}} with Rica and {{price:butt-waxing-chocolate}} with chocolate wax. The final price is confirmed on WhatsApp.
 
 ## Which one do you need?
 

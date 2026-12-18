@@ -28,12 +28,12 @@ Waxing pulls off a little surface skin along with the hair. A scrub, bleach or D
 | How it works | Scrub, massage, pack, polish | De-tan pack |
 | Feels like | A relaxing spa session | Cool, mild tingling |
 | Full body time | 90–100 min | 90 min |
-| Full body price | ₹1,999–₹2,999 | ₹1,999 |
+| Full body price | {{price:body-polishing}}–{{price:body-polishing-premium}} | {{price:detan-full-body}} |
 | Choose it for | Dry, rough skin or a function | Uneven arms, neck, feet or back |
 
-**Tan only on the arms?** Don't pay for the full body. D-Tan for full arms is ₹349.
+**Tan only on the arms?** Don't pay for the full body. D-Tan for full arms is {{price:detan-full-arms}}.
 
-**Only the back will show?** Back polishing is ₹699, and D-Tan for the back is ₹499.
+**Only the back will show?** Back polishing is {{price:back-polishing}}, and D-Tan for the back is {{price:detan-full-back}}.
 
 ## A safe seven-day plan
 
@@ -57,7 +57,7 @@ If your skin reacts easily, drop either D-Tan or polishing. Skin needs rest more
 
 ## How much does the full plan cost?
 
-Waxing with Rica (₹1,599), D-Tan for arms (₹349) and classic polishing (₹1,999) add up to ₹3,947. For a smaller budget, book honey wax (₹999) with back polishing (₹699), which comes to ₹1,698.
+Waxing with Rica ({{price:full-body-waxing-rica}}), D-Tan for arms ({{price:detan-full-arms}}) and classic polishing ({{price:body-polishing}}) add up to {{price:full-body-waxing-rica + detan-full-arms + body-polishing}}. For a smaller budget, book honey wax ({{price:full-body-waxing-honey}}) with back polishing ({{price:back-polishing}}), which comes to {{price:full-body-waxing-honey + back-polishing}}.
 
 ## Keep it smooth afterwards
 

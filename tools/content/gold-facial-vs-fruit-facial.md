@@ -20,7 +20,7 @@ published: 2026-11-17
 | Best for | Regular monthly care, dull or tired skin | Weddings, receptions, festivals and parties |
 | Feel | Light and refreshing | Richer, more pampering |
 | Time at Ready2Glow | About 60 min | About 75 min |
-| Ready2Glow price | ₹699 | ₹999 |
+| Ready2Glow price | {{price:fruit-facial}} | {{price:gold-facial}} |
 | When to book before an event | 2–3 days before | 2–3 days before |
 
 *Prices are from our current price list. The final price is confirmed on WhatsApp.*
@@ -92,7 +92,7 @@ Add the facial you want to your booking above, choose your date and time, and se
 
 ### Gold facial or fruit facial – which is better?
 
-Neither is better for everyone. A Fruit Facial (₹699, about 60 minutes) suits regular monthly care. A Gold Facial (₹999, about 75 minutes) is the popular choice 2–3 days before weddings, parties and festivals.
+Neither is better for everyone. A Fruit Facial ({{price:fruit-facial}}, about 60 minutes) suits regular monthly care. A Gold Facial ({{price:gold-facial}}, about 75 minutes) is the popular choice 2–3 days before weddings, parties and festivals.
 
 ### Is fruit facial good for skin?
 

@@ -20,7 +20,7 @@ published: 2026-11-17
 | For | Hands and nails | Feet and toenails | Feet and toenails |
 | Includes | Shaping, cuticle care, scrub, massage, polish | Soak, scrub, callus care, massage, polish | Everything in a pedicure, plus a mask and a longer massage |
 | Time at Ready2Glow | About 40 min | About 50 min | About 60 min |
-| Ready2Glow price | ₹449 | ₹549 | ₹799 |
+| Ready2Glow price | {{price:manicure}} | {{price:pedicure}} | {{price:spa-pedicure}} |
 
 *Prices are from our current price list. The final price is confirmed on WhatsApp.*
 
@@ -57,9 +57,9 @@ A pedicure takes about 50 minutes:
 
 A spa pedicure includes everything in a regular pedicure, **plus a mask and a longer massage**. It takes about 60 minutes instead of 50.
 
-**Choose a regular Pedicure (₹549) if** you want neat, clean feet as part of your monthly routine.
+**Choose a regular Pedicure ({{price:pedicure}}) if** you want neat, clean feet as part of your monthly routine.
 
-**Choose a Spa Pedicure (₹799) if:**
+**Choose a Spa Pedicure ({{price:spa-pedicure}}) if:**
 
 - Your heels are dry or rough, especially in winter
 - Your feet are tired from standing or walking all day
@@ -106,11 +106,11 @@ A manicure is for your hands and fingernails. A pedicure is for your feet and to
 
 ### What is a spa pedicure?
 
-A pedicure with a mask and a longer massage for extra relaxation. At Ready2Glow it takes about 60 minutes and costs ₹799.
+A pedicure with a mask and a longer massage for extra relaxation. At Ready2Glow it takes about 60 minutes and costs {{price:spa-pedicure}}.
 
 ### Is a spa pedicure worth it?
 
-If your heels are dry or rough, your feet are tired, or you have an event coming up, many women find it worth the extra ₹250 over a regular pedicure. For routine care, a regular pedicure is enough.
+If your heels are dry or rough, your feet are tired, or you have an event coming up, many women find it worth the extra {{price:spa-pedicure - pedicure}} over a regular pedicure. For routine care, a regular pedicure is enough.
 
 ### Can I get a pedicure at home?
 

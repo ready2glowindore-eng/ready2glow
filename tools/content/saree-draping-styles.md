@@ -63,7 +63,7 @@ release: 2027-01-08
 
 Narrow pleats and a pleated pallu make you look taller. An open pallu covers the waist and stomach. Heavy, stiff fabrics add width, while chiffon and georgette fall close to the body.
 
-Want someone else to do it? We offer [saree draping at home](/saree-draping-at-home-indore/) in Indore for ₹499, and [lehenga and dupatta draping](/lehenga-dupatta-draping-at-home-indore/) for ₹699. Send a photo of the style first, as not every beautician does every regional drape.
+Want someone else to do it? We offer [saree draping at home](/saree-draping-at-home-indore/) in Indore for {{price:saree-draping}}, and [lehenga and dupatta draping](/lehenga-dupatta-draping-at-home-indore/) for {{price:lehenga-draping}}. Send a photo of the style first, as not every beautician does every regional drape.
 
 ## Frequently asked questions
 

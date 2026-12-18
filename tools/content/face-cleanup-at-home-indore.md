@@ -2,8 +2,8 @@
 slug: face-cleanup-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
-title: Face Cleanup at Home in Indore – ₹499 | Ready2Glow
-description: Face cleanup at home in Indore from ₹499. Fruit, anti-tan and hydrating cleanups compared by skin type, with steps, time and price. Book on WhatsApp.
+title: Face Cleanup at Home in Indore – {{price:cleanup}} | Ready2Glow
+description: Face cleanup at home in Indore from {{price:cleanup}}. Fruit, anti-tan and hydrating cleanups compared by skin type, with steps, time and price. Book on WhatsApp.
 h1: Face Cleanup at Home in Indore
 crumb: Face Cleanup
 intro: A 45-minute deep clean for dull, oily or dusty skin. It costs less than a facial and is easy to fit into a normal week.
@@ -19,9 +19,9 @@ release: 2027-01-12
 
 | Cleanup | Time | Price | Best for |
 |---|---|---|---|
-| Classic Fruit Cleanup | 45 min | ₹499 | Normal, oily or combination skin |
-| Anti-Tan Cleanup (O3+ / Raaga) | 45 min | ₹699 | Tanned or dull skin |
-| Hydrating Glow Cleanup | 50 min | ₹749 | Dry or tired skin |
+| Classic Fruit Cleanup | 45 min | {{price:cleanup}} | Normal, oily or combination skin |
+| Anti-Tan Cleanup (O3+ / Raaga) | 45 min | {{price:anti-tan-cleanup}} | Tanned or dull skin |
+| Hydrating Glow Cleanup | 50 min | {{price:hydrating-cleanup}} | Dry or tired skin |
 
 ## What happens in a cleanup?
 
@@ -59,7 +59,7 @@ Every three to four weeks suits most people. Oily skin, or a daily two-wheeler r
 
 ### How much does a face cleanup cost in Indore?
 
-Ready2Glow cleanups cost ₹499 to ₹749 at your home.
+Ready2Glow cleanups cost {{price:cleanup}} to {{price:hydrating-cleanup}} at your home.
 
 ### Does blackhead removal hurt?
 

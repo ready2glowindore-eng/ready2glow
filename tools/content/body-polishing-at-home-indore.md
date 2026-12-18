@@ -27,17 +27,17 @@ Women in Indore usually book it before a wedding, engagement, sangeet or festiva
 | Area | Back only | Full body | Full body | Full body |
 | Includes | Scrub, mask and polish | Exfoliating scrub | Scrub, massage, pack and polish | Coffee scrub and hydrating polish |
 | Time at Ready2Glow | About 40 min | About 60 min | About 90 min | About 100 min |
-| Ready2Glow price | ₹699 | ₹1,199 | ₹1,999 | ₹2,999 |
+| Ready2Glow price | {{price:back-polishing}} | {{price:body-scrub}} | {{price:body-polishing}} | {{price:body-polishing-premium}} |
 | Best for | Backless or deep-back blouses | Quick exfoliation for dry, rough skin | Full glow before a function | The most indulgent, pampering option |
 
 *Prices are from our current price list. The final price is confirmed on WhatsApp.*
 
 ### Which one should you choose?
 
-- **Back Polishing (₹699)** if only your back will show, for example with a backless blouse or a deep-back lehenga choli. It's quick and fits easily into a busy wedding week.
-- **Full Body Scrub (₹1,199)** if your skin mainly feels dry and rough and you want it smooth, without the full massage and pack.
-- **Body Polishing – Classic (₹1,999)** if you want the complete treatment for a visible glow before a big day.
-- **Body Polishing – Premium Coffee (₹2,999)** if you want the most indulgent version, with a coffee scrub and a richer hydrating polish. It's a good pick for the bride or a special occasion.
+- **Back Polishing ({{price:back-polishing}})** if only your back will show, for example with a backless blouse or a deep-back lehenga choli. It's quick and fits easily into a busy wedding week.
+- **Full Body Scrub ({{price:body-scrub}})** if your skin mainly feels dry and rough and you want it smooth, without the full massage and pack.
+- **Body Polishing – Classic ({{price:body-polishing}})** if you want the complete treatment for a visible glow before a big day.
+- **Body Polishing – Premium Coffee ({{price:body-polishing-premium}})** if you want the most indulgent version, with a coffee scrub and a richer hydrating polish. It's a good pick for the bride or a special occasion.
 
 ## Steps in a body polishing at home
 
@@ -111,7 +111,7 @@ Two to three days before is a good window. Get waxing done a day or two before p
 
 ### What is the difference between body scrub and body polishing?
 
-A full body scrub (₹1,199) is mainly exfoliation. Classic body polishing (₹1,999) adds a massage, a pack and a moisturising polish, so it takes longer and leaves a fuller glow.
+A full body scrub ({{price:body-scrub}}) is mainly exfoliation. Classic body polishing ({{price:body-polishing}}) adds a massage, a pack and a moisturising polish, so it takes longer and leaves a fuller glow.
 
 ### Is body polishing at home done by female beauticians?
 

@@ -37,14 +37,14 @@ Wash your face, use nothing on it and wait one hour.
 
 ## Each facial in one or two lines
 
-- **Fruit (₹699):** light and fresh. A safe first facial.
-- **Aroma Instant Glow (₹799):** scented oils and a relaxing massage. Skip it if fragrance bothers you.
-- **Gold (₹999):** rich and festive. Popular before weddings.
-- **Wine (₹1,099):** made with grape or wine extracts, and aimed at firmer-looking skin. The effect is a fresh look, not lifted skin.
-- **Diamond (₹1,199):** smoother feel before makeup.
-- **Kumkumadi (₹1,199):** Ayurvedic oil with saffron. Nice on dry skin, too heavy for many oily faces.
-- **Korean Glass-Skin (₹1,499):** layers of moisture for a dewy look.
-- **O3+ (₹1,699–₹1,999):** a professional range for dull skin or big functions.
+- **Fruit ({{price:fruit-facial}}):** light and fresh. A safe first facial.
+- **Aroma Instant Glow ({{price:aroma-glow-facial}}):** scented oils and a relaxing massage. Skip it if fragrance bothers you.
+- **Gold ({{price:gold-facial}}):** rich and festive. Popular before weddings.
+- **Wine ({{price:wine-facial}}):** made with grape or wine extracts, and aimed at firmer-looking skin. The effect is a fresh look, not lifted skin.
+- **Diamond ({{price:diamond-facial}}):** smoother feel before makeup.
+- **Kumkumadi ({{price:kumkumadi-facial}}):** Ayurvedic oil with saffron. Nice on dry skin, too heavy for many oily faces.
+- **Korean Glass-Skin ({{price:korean-glass-facial}}):** layers of moisture for a dewy look.
+- **O3+ ({{price:o3-shine-glow-facial}}–{{price:o3-bridal-facial}}):** a professional range for dull skin or big functions.
 
 Read more about [Korean facials](/korean-facial-at-home-indore/) and [O3+ facials](/o3-facial-at-home-indore/).
 

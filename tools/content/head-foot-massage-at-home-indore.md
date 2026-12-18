@@ -3,7 +3,7 @@ slug: head-foot-massage-at-home-indore
 type: landing
 parent: body-polishing-massage-at-home-indore
 title: Head & Foot Massage at Home in Indore, Women | Ready2Glow
-description: Head massage at home in Indore from ₹199, foot massage ₹249 and back and shoulder massage ₹449. For women only, by a female beautician. Book on WhatsApp.
+description: Head massage at home in Indore from {{price:head-massage-short}}, foot massage {{price:foot-massage}} and back and shoulder massage {{price:back-shoulder-massage}}. For women only, by a female beautician. Book on WhatsApp.
 h1: Head, Foot & Shoulder Massage at Home for Women in Indore
 crumb: Head & Foot Massage
 intro: A short, relaxing massage after a long day at work or on your feet. Women customers only, always by a female beautician.
@@ -18,12 +18,12 @@ release: 2027-01-19
 
 | Massage | Time | Price |
 |---|---|---|
-| Head massage, dry and quick | 15 min | ₹199 |
-| Head massage with oil | 30 min | ₹299 |
-| Foot massage | 15 min | ₹249 |
-| Back and shoulder massage | 20 min | ₹449 |
+| Head massage, dry and quick | 15 min | {{price:head-massage-short}} |
+| Head massage with oil | 30 min | {{price:head-massage}} |
+| Foot massage | 15 min | {{price:foot-massage}} |
+| Back and shoulder massage | 20 min | {{price:back-shoulder-massage}} |
 
-Head (30 minutes), foot and shoulder massage together cost ₹997 and take a little over an hour.
+Head (30 minutes), foot and shoulder massage together cost {{price:head-massage + foot-massage + back-shoulder-massage}} and take a little over an hour.
 
 ## Which massage should you pick?
 

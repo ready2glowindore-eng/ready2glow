@@ -3,7 +3,7 @@ slug: hair-colour-at-home-indore
 type: landing
 parent: hair-spa-at-home-indore
 title: Hair Colour at Home in Indore – Prices | Ready2Glow
-description: Hair colour at home in Indore for women. Root touch-up ₹799 with L'Oréal colour, global colour from ₹1,999, or ₹249 to apply your own. Book on WhatsApp.
+description: Hair colour at home in Indore for women. Root touch-up {{price:root-touch-up}} with L'Oréal colour, global colour from {{price:global-hair-colour}}, or {{price:root-touch-up-application}} to apply your own. Book on WhatsApp.
 h1: Hair Colour & Root Touch-Up at Home in Indore
 crumb: Hair Colour
 intro: Cover greys or change your shade without the mess in your own bathroom. A female beautician brings the colour, or applies the one you already use.
@@ -18,10 +18,10 @@ release: 2027-01-01
 
 | Service | Time | Price |
 |---|---|---|
-| Root touch-up, we apply your colour | 30 min | ₹249 |
-| Root touch-up with L'Oréal colour | 45 min | ₹799 |
-| Global hair colour, shoulder length | 90 min | from ₹1,999 |
-| Henna application, your own henna | 30 min | ₹199 |
+| Root touch-up, we apply your colour | 30 min | {{price:root-touch-up-application}} |
+| Root touch-up with L'Oréal colour | 45 min | {{price:root-touch-up}} |
+| Global hair colour, shoulder length | 90 min | from {{price:global-hair-colour}} |
+| Henna application, your own henna | 30 min | {{price:henna-application}} |
 
 Global colour costs more for hair below the shoulders, because it needs more product. Send a photo on WhatsApp to get your price.
 
@@ -57,11 +57,11 @@ Do a patch test 48 hours before, even if you have coloured your hair before. Put
 
 ### How much does global hair colour cost in Indore?
 
-At Ready2Glow it starts at ₹1,999 for shoulder-length hair. Longer hair costs more.
+At Ready2Glow it starts at {{price:global-hair-colour}} for shoulder-length hair. Longer hair costs more.
 
 ### Can you use my own colour?
 
-Yes. Choose the application-only service at ₹249 for roots. Keep the box ready with the instructions.
+Yes. Choose the application-only service at {{price:root-touch-up-application}} for roots. Keep the box ready with the instructions.
 
 ### Do you do highlights or balayage at home?
 

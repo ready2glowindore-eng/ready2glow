@@ -36,7 +36,7 @@ release: 2026-12-29
 | | Bleach | D-Tan | Facial |
 |---|---|---|---|
 | Time, face and neck | 20 min | 30 min | 60–90 min |
-| Price with us | ₹299 | ₹399 | ₹699–₹1,999 |
+| Price with us | {{price:bleach-face-neck}} | {{price:d-tan}} | {{price:fruit-facial}}–{{price:o3-bridal-facial}} |
 | Sting | Possible | Mild | Rare |
 | How often | Once a month at most | Every 3–4 weeks | Once a month |
 | Patch test | Always | If sensitive | If sensitive |

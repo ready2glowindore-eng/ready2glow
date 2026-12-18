@@ -18,10 +18,10 @@ published: 2026-12-11
 
 | Look | Time | Price |
 |---|---|---|
-| Engagement / Reception Makeup | 2 hr | ₹4,999 |
-| Bridal Makeup | 3 hr | ₹7,999 |
-| HD Bridal Makeup | 3 hr | ₹11,999 |
-| Airbrush Bridal Makeup | 3 hr | ₹14,999 |
+| Engagement / Reception Makeup | 2 hr | {{price:engagement-makeup}} |
+| Bridal Makeup | 3 hr | {{price:bridal-makeup}} |
+| HD Bridal Makeup | 3 hr | {{price:hd-bridal-makeup}} |
+| Airbrush Bridal Makeup | 3 hr | {{price:airbrush-bridal-makeup}} |
 
 Bridal Makeup includes the hairstyle and draping. Prices are estimates, and the final price is confirmed on WhatsApp before you book.
 
@@ -70,7 +70,7 @@ Sisters, mothers and guests can get ready at the same address. Choose [party or 
 
 ### How much does bridal makeup at home cost in Indore?
 
-Ready2Glow bridal makeup is ₹7,999. HD bridal makeup is ₹11,999 and airbrush is ₹14,999. The final price is confirmed on WhatsApp.
+Ready2Glow bridal makeup is {{price:bridal-makeup}}. HD bridal makeup is {{price:hd-bridal-makeup}} and airbrush is {{price:airbrush-bridal-makeup}}. The final price is confirmed on WhatsApp.
 
 ### Does bridal makeup include hairstyle and draping?
 

@@ -3,7 +3,7 @@ slug: keratin-treatment-at-home-indore
 type: landing
 parent: hair-spa-at-home-indore
 title: Keratin Treatment at Home in Indore – Price | Ready2Glow
-description: Keratin and smoothening at home in Indore for women, from ₹3,999 for shoulder length. See what changes the price, how to prepare and the aftercare.
+description: Keratin and smoothening at home in Indore for women, from {{price:keratin-treatment}} for shoulder length. See what changes the price, how to prepare and the aftercare.
 h1: Keratin & Smoothening Treatment at Home in Indore
 crumb: Keratin Treatment
 intro: Tired of frizz every morning? A female beautician does your keratin or smoothening treatment at home, so you don't spend half a day in a salon chair.
@@ -18,11 +18,11 @@ release: 2026-12-15
 
 | Service | Time | Price |
 |---|---|---|
-| Keratin / Smoothening, shoulder length | about 3 hr | from ₹3,999 |
-| Keratin Hair Spa | 75 min | ₹1,199 |
-| Hair Spa (L'Oréal) | 60 min | ₹799 |
+| Keratin / Smoothening, shoulder length | about 3 hr | from {{price:keratin-treatment}} |
+| Keratin Hair Spa | 75 min | {{price:keratin-hair-spa}} |
+| Hair Spa (L'Oréal) | 60 min | {{price:hair-spa}} |
 
-The ₹3,999 price is for shoulder-length hair. Longer or thicker hair needs more product and more time, so it costs more. Send a photo of your hair from the back on WhatsApp and the team will confirm your price before you book.
+The {{price:keratin-treatment}} price is for shoulder-length hair. Longer or thicker hair needs more product and more time, so it costs more. Send a photo of your hair from the back on WhatsApp and the team will confirm your price before you book.
 
 ## What will it do for your hair?
 
@@ -60,7 +60,7 @@ Not sure if you need keratin or only a good hair spa? Compare them in [keratin v
 
 ### How much does keratin cost for long hair?
 
-It starts at ₹3,999 for shoulder length and goes up with length and thickness. Send a photo on WhatsApp for your exact price.
+It starts at {{price:keratin-treatment}} for shoulder length and goes up with length and thickness. Send a photo on WhatsApp for your exact price.
 
 ### How long does keratin treatment last?
 

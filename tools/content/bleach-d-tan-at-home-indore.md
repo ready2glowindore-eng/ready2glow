@@ -3,7 +3,7 @@ slug: bleach-d-tan-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
 title: Face Bleach & D-Tan at Home in Indore – Price | Ready2Glow
-description: D-Tan and bleach at home in Indore for women. Face and neck bleach ₹299, D-Tan ₹399, plus arms, legs, back and full body prices. Book on WhatsApp.
+description: D-Tan and bleach at home in Indore for women. Face and neck bleach {{price:bleach-face-neck}}, D-Tan {{price:d-tan}}, plus arms, legs, back and full body prices. Book on WhatsApp.
 h1: Bleach & D-Tan at Home in Indore
 crumb: Bleach & D-Tan
 intro: For sun tan from scooter rides, travel or summer, or for fine facial hair that shows under makeup. Face, arms, legs, back or full body, at your home.
@@ -18,12 +18,12 @@ release: 2026-12-29
 
 | Area | Bleach | D-Tan |
 |---|---|---|
-| Face and neck | ₹299 | ₹399 |
-| Face, neck and half back | ₹449 | ₹549 |
-| Full arms | ₹299 | ₹349 |
-| Full legs | ₹449 | ₹499 |
-| Full back | ₹449 | ₹499 |
-| Full body | ₹1,799 | ₹1,999 |
+| Face and neck | {{price:bleach-face-neck}} | {{price:d-tan}} |
+| Face, neck and half back | {{price:bleach-face-neck-back}} | {{price:detan-face-neck-back}} |
+| Full arms | {{price:bleach-full-arms}} | {{price:detan-full-arms}} |
+| Full legs | {{price:bleach-full-legs}} | {{price:detan-full-legs}} |
+| Full back | {{price:bleach-full-back}} | {{price:detan-full-back}} |
+| Full body | {{price:bleach-full-body}} | {{price:detan-full-body}} |
 
 Single areas take 20 to 40 minutes. Full body takes about 90 minutes. Prices are confirmed on WhatsApp.
 
@@ -63,7 +63,7 @@ Tan builds up again without sun protection, so this matters more than the pack i
 
 ### How much does D-Tan cost in Indore?
 
-At Ready2Glow, D-Tan for the face and neck is ₹399, full arms ₹349 and full body ₹1,999 at your home.
+At Ready2Glow, D-Tan for the face and neck is {{price:d-tan}}, full arms {{price:detan-full-arms}} and full body {{price:detan-full-body}} at your home.
 
 ### Does D-Tan work in one session?
 

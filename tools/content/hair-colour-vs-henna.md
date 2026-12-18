@@ -25,7 +25,7 @@ release: 2027-01-26
 | Smell | Earthy | Chemical, less with ammonia-free |
 | Allergy risk | Low if it is pure | Higher, patch test needed |
 | Repeat | Every 3–4 weeks | Roots every 4–6 weeks |
-| Price with us | ₹199, your henna | ₹249 to ₹799 for roots |
+| Price with us | {{price:henna-application}}, your henna | {{price:root-touch-up-application}} to {{price:root-touch-up}} for roots |
 
 ## When henna is the better choice
 
@@ -83,4 +83,4 @@ No. It smells milder, but it can still contain dyes that cause allergies. Patch 
 
 ### Can I get only henna application at home?
 
-Yes. Keep your henna soaked and ready, and we will apply it for ₹199.
+Yes. Keep your henna soaked and ready, and we will apply it for {{price:henna-application}}.

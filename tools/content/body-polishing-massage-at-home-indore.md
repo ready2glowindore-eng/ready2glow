@@ -2,7 +2,7 @@
 slug: body-polishing-massage-at-home-indore
 type: landing
 title: Body Polishing at Home in Indore – Prices | Ready2Glow
-description: Body polishing at home in Indore for women, by a female beautician. Back polish ₹699, full body scrub ₹1,199, polishing from ₹1,999. Book on WhatsApp.
+description: Body polishing at home in Indore for women, by a female beautician. Back polish {{price:back-polishing}}, full body scrub {{price:body-scrub}}, polishing from {{price:body-polishing}}. Book on WhatsApp.
 h1: Body Polishing & Massage at Home in Indore for Women
 crumb: Body Polishing & Massage
 intro: Smooth, soft skin before a function, or a short massage after a long week. Our female beauticians do body polishing, scrubs and head, foot and shoulder massage at your home. For women only.
@@ -17,10 +17,10 @@ published: 2026-12-11
 
 | Service | Time | Price |
 |---|---|---|
-| Back Polishing | 40 min | ₹699 |
-| Full Body Scrub | 60 min | ₹1,199 |
-| Body Polishing, Classic | 90 min | ₹1,999 |
-| Body Polishing, Premium Coffee | 100 min | ₹2,999 |
+| Back Polishing | 40 min | {{price:back-polishing}} |
+| Full Body Scrub | 60 min | {{price:body-scrub}} |
+| Body Polishing, Classic | 90 min | {{price:body-polishing}} |
+| Body Polishing, Premium Coffee | 100 min | {{price:body-polishing-premium}} |
 
 Pick **back polishing** for a backless blouse, a **scrub** for dry, rough skin, and **classic or coffee polishing** for the full treatment before a big day. Prices are estimates, and the final price is confirmed on WhatsApp.
 
@@ -30,10 +30,10 @@ Body polishing makes skin softer and brighter for a while. It does not lighten y
 
 | Massage | Time | Price |
 |---|---|---|
-| Head massage | 15 min | ₹199 |
-| Head massage with oil | 30 min | ₹299 |
-| Foot massage | 15 min | ₹249 |
-| Back and shoulder massage | 20 min | ₹449 |
+| Head massage | 15 min | {{price:head-massage-short}} |
+| Head massage with oil | 30 min | {{price:head-massage}} |
+| Foot massage | 15 min | {{price:foot-massage}} |
+| Back and shoulder massage | 20 min | {{price:back-shoulder-massage}} |
 
 These are short, relaxing massages by a female beautician, for women customers only. They are not physiotherapy or medical treatment. If you have an injury, a health condition or are pregnant, ask your doctor first.
 
@@ -54,7 +54,7 @@ These are short, relaxing massages by a female beautician, for women customers o
 
 ### What is the price of body polishing at home in Indore?
 
-Classic body polishing is ₹1,999 and premium coffee polishing is ₹2,999. If you only need your back done, back polishing is ₹699.
+Classic body polishing is {{price:body-polishing}} and premium coffee polishing is {{price:body-polishing-premium}}. If you only need your back done, back polishing is {{price:back-polishing}}.
 
 ### Who does the body polishing?
 

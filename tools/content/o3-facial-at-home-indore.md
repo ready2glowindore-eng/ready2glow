@@ -3,7 +3,7 @@ slug: o3-facial-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
 title: O3+ Facial at Home in Indore – Price & Types | Ready2Glow
-description: O3+ facial at home in Indore from ₹1,699. Compare Shine & Glow, Power Brightening and Bridal facials by price, time and skin need. Book on WhatsApp.
+description: O3+ facial at home in Indore from {{price:o3-shine-glow-facial}}. Compare Shine & Glow, Power Brightening and Bridal facials by price, time and skin need. Book on WhatsApp.
 h1: O3+ Facial at Home in Indore
 crumb: O3+ Facial
 intro: Professional-range O3+ facials for dull or uneven-looking skin, done at home in 80 to 90 minutes. Choose from three types.
@@ -19,11 +19,11 @@ release: 2027-01-22
 
 | Facial | Time | Price | Choose it for |
 |---|---|---|---|
-| O3+ Shine & Glow | 80 min | ₹1,699 | A fresh look before a party or festival |
-| O3+ Power Brightening | 85 min | ₹1,899 | Dull, tired or uneven-looking skin |
-| O3+ Bridal | 90 min | ₹1,999 | The last facial before your wedding |
+| O3+ Shine & Glow | 80 min | {{price:o3-shine-glow-facial}} | A fresh look before a party or festival |
+| O3+ Power Brightening | 85 min | {{price:o3-brightening-facial}} | Dull, tired or uneven-looking skin |
+| O3+ Bridal | 90 min | {{price:o3-bridal-facial}} | The last facial before your wedding |
 
-On a smaller budget, the Anti-Tan Cleanup uses an O3+ or Raaga range at ₹699.
+On a smaller budget, the Anti-Tan Cleanup uses an O3+ or Raaga range at {{price:anti-tan-cleanup}}.
 
 ## Which O3+ facial is best for a bride?
 
@@ -37,7 +37,7 @@ The facial removes dead skin and adds moisture, so your face reflects light bett
 
 ## Is O3+ worth more than a gold facial?
 
-A gold facial costs ₹999 and gives a pleasant festive glow. O3+ costs at least ₹700 more. It makes sense when dullness is your main concern, or before a big event. For normal monthly care, a [cleanup](/face-cleanup-at-home-indore/) or fruit facial is enough. Compare more options in [gold vs diamond vs O3+ facial](/blog/gold-vs-diamond-vs-o3-facial/).
+A gold facial costs {{price:gold-facial}} and gives a pleasant festive glow. O3+ costs at least {{price:o3-shine-glow-facial - gold-facial}} more. It makes sense when dullness is your main concern, or before a big event. For normal monthly care, a [cleanup](/face-cleanup-at-home-indore/) or fruit facial is enough. Compare more options in [gold vs diamond vs O3+ facial](/blog/gold-vs-diamond-vs-o3-facial/).
 
 ## Check the product
 

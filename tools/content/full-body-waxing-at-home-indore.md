@@ -3,7 +3,7 @@ slug: full-body-waxing-at-home-indore
 type: landing
 parent: waxing-at-home-indore
 title: Full Body Wax Price in Indore, at Home | Ready2Glow
-description: Full body waxing at home in Indore for women. Honey ₹999, Rica ₹1,599, chocolate ₹1,799. See what is included, how long it takes and how to prepare.
+description: Full body waxing at home in Indore for women. Honey {{price:full-body-waxing-honey}}, Rica {{price:full-body-waxing-rica}}, chocolate {{price:full-body-waxing-chocolate}}. See what is included, how long it takes and how to prepare.
 h1: Full Body Waxing at Home in Indore for Women
 crumb: Full Body Waxing
 intro: Arms, underarms, legs, stomach and back in one visit, in the privacy of your own room. Done by a female beautician with fresh strips and spatulas.
@@ -18,9 +18,9 @@ release: 2026-12-15
 
 | Wax | Price | Choose it if |
 |---|---|---|
-| Honey | ₹999 | Your skin is normal and you wax regularly |
-| Rica | ₹1,599 | Your skin is sensitive or turns red |
-| Chocolate | ₹1,799 | You want a premium, gentle wax before a function |
+| Honey | {{price:full-body-waxing-honey}} | Your skin is normal and you wax regularly |
+| Rica | {{price:full-body-waxing-rica}} | Your skin is sensitive or turns red |
+| Chocolate | {{price:full-body-waxing-chocolate}} | You want a premium, gentle wax before a function |
 
 It takes about 90 minutes. The final price is confirmed on WhatsApp.
 
@@ -34,14 +34,14 @@ It takes about 90 minutes. The final price is confirmed on WhatsApp.
 
 | Booked separately | Honey | Rica | Chocolate |
 |---|---|---|---|
-| Full arms with underarms | ₹249 | ₹399 | ₹449 |
-| Full legs | ₹299 | ₹449 | ₹499 |
-| Stomach | ₹249 | ₹349 | ₹399 |
-| Full back | ₹299 | ₹449 | ₹499 |
-| **Total** | **₹1,096** | **₹1,646** | **₹1,846** |
-| **Full body price** | **₹999** | **₹1,599** | **₹1,799** |
+| Full arms with underarms | {{price:full-arms-waxing-honey}} | {{price:full-arms-waxing-rica}} | {{price:full-arms-waxing-chocolate}} |
+| Full legs | {{price:full-legs-waxing-honey}} | {{price:full-legs-waxing-rica}} | {{price:full-legs-waxing-chocolate}} |
+| Stomach | {{price:stomach-waxing-honey}} | {{price:stomach-waxing-rica}} | {{price:stomach-waxing-chocolate}} |
+| Full back | {{price:full-back-waxing-honey}} | {{price:full-back-waxing-rica}} | {{price:full-back-waxing-chocolate}} |
+| **Total** | **{{price:full-arms-waxing-honey + full-legs-waxing-honey + stomach-waxing-honey + full-back-waxing-honey}}** | **{{price:full-arms-waxing-rica + full-legs-waxing-rica + stomach-waxing-rica + full-back-waxing-rica}}** | **{{price:full-arms-waxing-chocolate + full-legs-waxing-chocolate + stomach-waxing-chocolate + full-back-waxing-chocolate}}** |
+| **Full body price** | **{{price:full-body-waxing-honey}}** | **{{price:full-body-waxing-rica}}** | **{{price:full-body-waxing-chocolate}}** |
 
-You save ₹97 with honey and ₹47 with Rica or chocolate. If you only need arms and legs, book just those. It costs less.
+You save {{price:full-arms-waxing-honey + full-legs-waxing-honey + stomach-waxing-honey + full-back-waxing-honey - full-body-waxing-honey}} with honey, {{price:full-arms-waxing-rica + full-legs-waxing-rica + stomach-waxing-rica + full-back-waxing-rica - full-body-waxing-rica}} with Rica and {{price:full-arms-waxing-chocolate + full-legs-waxing-chocolate + stomach-waxing-chocolate + full-back-waxing-chocolate - full-body-waxing-chocolate}} with chocolate. If you only need arms and legs, book just those. It costs less.
 
 ## Your first full body wax
 

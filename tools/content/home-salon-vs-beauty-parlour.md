@@ -64,7 +64,7 @@ Home service isn't right for everything. A parlour usually makes more sense when
 
 Both home services and parlours range from budget to premium, so it's hard to generalise. What matters is clarity: know the price before you book, and ask whether anything is extra.
 
-At Ready2Glow, prices are listed on the website (for example, Cleanup ₹499, Eyebrow Threading ₹49, Full Arms Waxing ₹299, Pedicure ₹549), and the booking form shows an estimated total before you send the request. The final price is confirmed on WhatsApp. See the full [home salon price list](/home-salon-price-list-indore/).
+At Ready2Glow, prices are listed on the website (for example, Cleanup {{price:cleanup}}, Eyebrow Threading {{price:eyebrow-threading}}, Full Arms Waxing (honey) {{price:full-arms-waxing-honey}}, Pedicure {{price:pedicure}}), and the booking form shows an estimated total before you send the request. The final price is confirmed on WhatsApp. See the full [home salon price list](/home-salon-price-list-indore/).
 
 ## Who home salon service suits best
 

@@ -3,7 +3,7 @@ slug: hairstyle-at-home-indore
 type: landing
 parent: makeup-artist-at-home-indore
 title: Hairstyle at Home in Indore for Weddings | Ready2Glow
-description: Party and wedding hairstyles at home in Indore. Bun, braid or open style ₹799, curls or straightening ₹499, blow dry ₹299. Book a hairstylist on WhatsApp.
+description: Party and wedding hairstyles at home in Indore. Bun, braid or open style {{price:party-hairstyle}}, curls or straightening {{price:hair-styling}}, blow dry {{price:blow-dry}}. Book a hairstylist on WhatsApp.
 h1: Hairstyle at Home in Indore for Weddings & Parties
 crumb: Hairstyles at Home
 intro: A bun that survives the dancing, soft curls for a reception or a neat blow dry for photos, done at home before you leave.
@@ -18,11 +18,11 @@ release: 2027-01-08
 
 | Style | Time | Price |
 |---|---|---|
-| Party hairstyle: bun, braid or open style | 45 min | ₹799 |
-| Straightening or curls, temporary | 40 min | ₹499 |
-| Blow dry | 30 min | ₹299 |
+| Party hairstyle: bun, braid or open style | 45 min | {{price:party-hairstyle}} |
+| Straightening or curls, temporary | 40 min | {{price:hair-styling}} |
+| Blow dry | 30 min | {{price:blow-dry}} |
 
-Add [party makeup](/makeup-artist-at-home-indore/) at ₹1,999 and your makeup with hairstyle comes to ₹2,798. Engagement and bridal makeup already include a hairstyle.
+Add [party makeup](/makeup-artist-at-home-indore/) at {{price:party-makeup}} and your makeup with hairstyle comes to {{price:party-makeup + party-hairstyle}}. Engagement and bridal makeup already include a hairstyle.
 
 ## Match the hairstyle to your outfit
 

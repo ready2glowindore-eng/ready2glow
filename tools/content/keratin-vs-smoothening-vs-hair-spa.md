@@ -29,7 +29,7 @@ release: 2026-12-18
 | Chemicals | Mild | Mild | Stronger | Strongest |
 | Keeps your waves? | Yes | Yes | Mostly, but looser | No |
 | How long it lasts | 2–4 weeks | 3–4 weeks | A few months | Until new hair grows |
-| Ready2Glow price | ₹799 | ₹1,199 | from ₹3,999 | Not on our menu |
+| Ready2Glow price | {{price:hair-spa}} | {{price:keratin-hair-spa}} | from {{price:keratin-treatment}} | Not on our menu |
 
 Salons use the word "smoothening" for different things. Some mean a keratin-type treatment, others mean a mild permanent straightening. Always ask: *"Will my natural wave come back after some months?"* If the answer is no, it is a straightening treatment.
 
@@ -41,8 +41,8 @@ Hair botox is a deep-conditioning filler treatment. It has nothing to do with bo
 
 A cheap treatment repeated often can cost as much as a bigger one:
 
-- **Hair spa every month:** 6 × ₹799 = ₹4,794
-- **Keratin once, shoulder length:** from ₹3,999, plus a suitable shampoo
+- **Hair spa every month:** 6 × {{price:hair-spa}} = {{price:6*hair-spa}}
+- **Keratin once, shoulder length:** from {{price:keratin-treatment}}, plus a suitable shampoo
 
 Keratin looks better value, but only if frizz is your real problem. It won't moisturise dry ends the way regular conditioning does.
 

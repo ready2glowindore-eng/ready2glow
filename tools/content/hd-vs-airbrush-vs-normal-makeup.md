@@ -23,7 +23,7 @@ release: 2026-12-22
 | Feel | Can feel heavier | Light to medium | Lightest |
 | Coverage | Easy to build up | Easy to build up | Thin layers, harder to fix by hand |
 | Good for | Most functions | Close-up photos and video | Long events, warm weather |
-| Bridal price with us | ₹7,999 | ₹11,999 | ₹14,999 |
+| Bridal price with us | {{price:bridal-makeup}} | {{price:hd-bridal-makeup}} | {{price:airbrush-bridal-makeup}} |
 
 ## When normal makeup is enough
 
@@ -33,7 +33,7 @@ For a birthday, office party or a family function, regular makeup done well is a
 
 High-definition cameras show thick foundation, dry patches and powder lines. HD products are made finer, so they blend better. Choose HD if a photographer will take close-ups or your wedding film is being shot.
 
-For guests, HD Party Makeup is ₹2,999, against ₹1,999 for regular party makeup.
+For guests, HD Party Makeup is {{price:hd-party-makeup}}, against {{price:party-makeup}} for regular party makeup.
 
 ## When airbrush makes sense
 

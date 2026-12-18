@@ -2,7 +2,7 @@
 slug: haircut-at-home-indore
 type: landing
 title: Haircut at Home in Indore for Women | Ready2Glow
-description: Haircut at home in Indore for women and girls. Straight, U, V, layer and step cuts from ₹349, plus blow dry and party hairstyles. Book on WhatsApp.
+description: Haircut at home in Indore for women and girls. Straight, U, V, layer and step cuts from {{price:hair-cut}}, plus blow dry and party hairstyles. Book on WhatsApp.
 h1: Haircut at Home in Indore for Women
 crumb: Haircut at Home
 intro: A fresh trim, a layered cut or a party hairstyle, done at your own mirror. A female beautician comes to your home in Indore, so there is no waiting at the salon.
@@ -17,13 +17,13 @@ published: 2026-12-11
 
 | Service | Time | Price |
 |---|---|---|
-| Straight, U or V cut | 30 min | ₹349 |
-| Layers, step or feather cut | 45 min | ₹499 |
-| Fringe or bangs | 15 min | ₹149 |
-| Girls' haircut (under 10) | 20 min | ₹199 |
-| Blow dry | 30 min | ₹299 |
-| Straightening or curls (temporary) | 40 min | ₹499 |
-| Party hairstyle or bun | 45 min | ₹799 |
+| Straight, U or V cut | 30 min | {{price:hair-cut}} |
+| Layers, step or feather cut | 45 min | {{price:hair-cut-layers}} |
+| Fringe or bangs | 15 min | {{price:fringe-cut}} |
+| Girls' haircut (under 10) | 20 min | {{price:kids-hair-cut}} |
+| Blow dry | 30 min | {{price:blow-dry}} |
+| Straightening or curls (temporary) | 40 min | {{price:hair-styling}} |
+| Party hairstyle or bun | 45 min | {{price:party-hairstyle}} |
 
 Prices are estimates, and the final price is confirmed on WhatsApp.
 
@@ -57,7 +57,7 @@ Hair spa, keratin, root touch-up and global colour are on our [hair spa and hair
 
 ### How much does a ladies' haircut at home cost in Indore?
 
-A straight, U or V cut is ₹349 and a layer, step or feather cut is ₹499. A fringe is ₹149.
+A straight, U or V cut is {{price:hair-cut}} and a layer, step or feather cut is {{price:hair-cut-layers}}. A fringe is {{price:fringe-cut}}.
 
 ### Do you cut men's or boys' hair?
 

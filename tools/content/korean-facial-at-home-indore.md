@@ -3,10 +3,10 @@ slug: korean-facial-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
 title: Korean Glass Skin Facial at Home, Indore | Ready2Glow
-description: Korean glass-skin facial at home in Indore for ₹1,499. What it does, who it suits, the steps and how it compares with gold and O3+ facials. Book on WhatsApp.
+description: Korean glass-skin facial at home in Indore for {{price:korean-glass-facial}}. What it does, who it suits, the steps and how it compares with gold and O3+ facials. Book on WhatsApp.
 h1: Korean Glass-Skin Facial at Home in Indore
 crumb: Korean Facial
-intro: A hydration-focused facial for a dewy, fresh finish. It takes about 80 minutes and costs ₹1,499 at your home in Indore.
+intro: A hydration-focused facial for a dewy, fresh finish. It takes about 80 minutes and costs {{price:korean-glass-facial}} at your home in Indore.
 image: images/facial-massage.jpg
 image_alt: Woman relaxing during a facial massage
 cards: korean-glass-facial, hydrating-cleanup, o3-shine-glow-facial, gold-facial
@@ -46,9 +46,9 @@ Be careful with big promises. One facial does not remove acne scars, pigmentatio
 
 ## Korean facial, gold facial or O3+?
 
-- **Korean glass-skin (₹1,499)** for moisture and a dewy finish.
-- **Gold facial (₹999)** for a classic festive glow on a smaller budget.
-- **[O3+ facial](/o3-facial-at-home-indore/) (from ₹1,699)** when dull, uneven-looking skin is the main worry.
+- **Korean glass-skin ({{price:korean-glass-facial}})** for moisture and a dewy finish.
+- **Gold facial ({{price:gold-facial}})** for a classic festive glow on a smaller budget.
+- **[O3+ facial](/o3-facial-at-home-indore/) (from {{price:o3-shine-glow-facial}})** when dull, uneven-looking skin is the main worry.
 
 It is not the same as a hydra facial, which uses a suction machine. We don't offer hydra facials.
 
@@ -60,7 +60,7 @@ Two to three days before a function works for most people. If it is your first t
 
 ### What is the price of a Korean facial in Indore?
 
-At Ready2Glow it is ₹1,499, done at your home by a female beautician.
+At Ready2Glow it is {{price:korean-glass-facial}}, done at your home by a female beautician.
 
 ### How often should I get one?
 

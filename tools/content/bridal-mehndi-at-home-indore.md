@@ -3,7 +3,7 @@ slug: bridal-mehndi-at-home-indore
 type: landing
 parent: mehndi-artist-at-home-indore
 title: Bridal Mehndi Price in Indore, at Home | Ready2Glow
-description: Bridal mehndi at home in Indore from ₹3,999 for hands to elbow and feet. See what changes the price, how long it takes and how to plan the mehndi day.
+description: Bridal mehndi at home in Indore from {{price:bridal-mehndi}} for hands to elbow and feet. See what changes the price, how long it takes and how to plan the mehndi day.
 h1: Bridal Mehndi at Home in Indore
 crumb: Bridal Mehndi
 intro: Detailed mehndi up to the elbows and on the feet, done at your home while family and friends sit with you. Natural henna only.
@@ -16,7 +16,7 @@ release: 2026-12-22
 ---
 ## Bridal mehndi price
 
-Bridal mehndi starts at **₹3,999**. It covers both hands up to the elbow, and the feet. It takes four to five hours.
+Bridal mehndi starts at **{{price:bridal-mehndi}}**. It covers both hands up to the elbow, and the feet. It takes four to five hours.
 
 What can raise the price:
 
@@ -50,7 +50,7 @@ Give the exact spelling of names in writing. It cannot be corrected once the hen
 
 ## Mehndi for your guests
 
-Book [guest mehndi](/mehndi-artist-at-home-indore/) at ₹199 per hand on the same day. One artist cannot do the bride and a full house at once, so tell us the number of guests early.
+Book [guest mehndi](/mehndi-artist-at-home-indore/) at {{price:guest-mehndi}} per hand on the same day. One artist cannot do the bride and a full house at once, so tell us the number of guests early.
 
 ## Getting a deep colour
 
@@ -64,7 +64,7 @@ Four to five hours for hands to the elbow and the feet. Dense designs can take l
 
 ### Can I book only the hands?
 
-Yes. Ask for a price on WhatsApp with a photo. For a simpler design, both hands front and back costs ₹799.
+Yes. Ask for a price on WhatsApp with a photo. For a simpler design, both hands front and back costs {{price:mehndi-both-hands-full}}.
 
 ### Can the artist come in the evening?
 

@@ -17,10 +17,10 @@ published: 2026-11-17
 
 | When | What to book | Ready2Glow time and price |
 |---|---|---|
-| About 1 week before | Waxing (arms, legs, underarms or full body) and manicure / pedicure | Full Legs ₹449 (40 min), Pedicure ₹549 (50 min) |
-| 2–3 days before | Gold Facial | ₹999, about 75 min |
-| 1–2 days before | Eyebrow and upper lip threading | ₹49 + ₹29, about 15 min |
-| Function day | Party Makeup and Saree Draping | Makeup ₹1,999 (about 90 min), Draping ₹499 |
+| About 1 week before | Waxing (arms, legs, underarms or full body) and manicure / pedicure | Full Legs {{price:full-legs-waxing-rica}} (40 min), Pedicure {{price:pedicure}} (50 min) |
+| 2–3 days before | Gold Facial | {{price:gold-facial}}, about 75 min |
+| 1–2 days before | Eyebrow and upper lip threading | {{price:eyebrow-threading}} + {{price:upper-lip-threading}}, about 15 min |
+| Function day | Party Makeup and Saree Draping | Makeup {{price:party-makeup}} (about 90 min), Draping {{price:saree-draping}} |
 
 *Prices are from our current price list. The final price is confirmed on WhatsApp.*
 
@@ -45,14 +45,14 @@ Thread your eyebrows and upper lip 1–2 days before, not on the day, so any red
 
 Getting ready at home means no travel in your outfit, no parlour queue in wedding season, and more time with family.
 
-**Party Makeup (₹1,999, about 90 minutes)** includes:
+**Party Makeup ({{price:party-makeup}}, about 90 minutes)** includes:
 
 1. A chat about your outfit and the look you want
 2. Skin prep and base
 3. Eyes, contour and lips
 4. Setting for long wear
 
-**Saree Draping (₹499)** comes after makeup, so nothing smudges on the fabric. Have your saree, a well-fitted blouse and petticoat ready, plus a few safety pins. More on [saree draping at home](/saree-draping-at-home-indore/).
+**Saree Draping ({{price:saree-draping}})** comes after makeup, so nothing smudges on the fabric. Have your saree, a well-fitted blouse and petticoat ready, plus a few safety pins. More on [saree draping at home](/saree-draping-at-home-indore/).
 
 ### Wedding guest makeup looks in a saree
 
