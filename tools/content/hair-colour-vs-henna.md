@@ -20,7 +20,6 @@ release: 2027-01-26
 |---|---|---|
 | Shade on grey hair | Orange to red-brown | Any natural shade |
 | Coverage | Sheer, shows as streaks | Full |
-| Time | 1–3 hours on the hair | 30–45 minutes |
 | Feel | Can feel dry or stiff | Soft, but can dry over time |
 | Smell | Earthy | Chemical, less with ammonia-free |
 | Allergy risk | Low if it is pure | Higher, patch test needed |

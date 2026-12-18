@@ -16,10 +16,10 @@ release: 2026-12-25
 ---
 ## Bikini wax price in Indore
 
-| Service | Time | Rica | Peel-off (stripless) |
-|---|---|---|---|
-| Bikini line | 20 min | {{price:bikini-line-waxing-rica}} | {{price:bikini-line-waxing-peel-off}} |
-| Full bikini / Brazilian | 40 min | {{price:brazilian-waxing-rica}} | {{price:brazilian-waxing-stripless}} |
+| Service | Rica | Peel-off (stripless) |
+|---|---|---|
+| Bikini line | {{price:bikini-line-waxing-rica}} | {{price:bikini-line-waxing-peel-off}} |
+| Full bikini / Brazilian | {{price:brazilian-waxing-rica}} | {{price:brazilian-waxing-stripless}} |
 
 Buttock waxing is {{price:butt-waxing-rica}} with Rica and {{price:butt-waxing-chocolate}} with chocolate wax. The final price is confirmed on WhatsApp.
 

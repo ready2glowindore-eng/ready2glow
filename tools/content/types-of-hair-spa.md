@@ -30,12 +30,12 @@ Here is a simple guide to the main types, so you can pick the right one and not 
 
 These are Ready2Glow prices for a female beautician at your home in Indore.
 
-| Service | Time | Ready2Glow price |
-|---|---|---|
-| Hair Spa (L'Oréal) | About 60 min | {{price:hair-spa}} |
-| Keratin Hair Spa | About 75 min | {{price:keratin-hair-spa}} |
-| Head Massage with oil | About 30 min | {{price:head-massage}} |
-| Keratin / Smoothening treatment (shoulder length) | About 3 hr | from {{price:keratin-treatment}} |
+| Service | Ready2Glow price |
+|---|---|
+| Hair Spa (L'Oréal) | {{price:hair-spa}} |
+| Keratin Hair Spa | {{price:keratin-hair-spa}} |
+| Head Massage with oil | {{price:head-massage}} |
+| Keratin / Smoothening treatment (shoulder length) | from {{price:keratin-treatment}} |
 
 *Prices are estimates. Very long or very thick hair can take more product and time. The final price is confirmed on WhatsApp before the visit.*
 
@@ -64,7 +64,7 @@ A keratin hair spa uses a protein-rich mask instead of a regular spa cream. It i
 
 **How often:** every 3 to 4 weeks, or as advised by your beautician.
 
-**Keratin hair spa is not keratin treatment.** This is the most common mix-up. A [keratin treatment](/keratin-treatment-at-home-indore/) is a chemical smoothening service. It takes about three hours, and the smoother, frizz-free effect lasts for months. A keratin hair spa takes about 75 minutes and conditions your hair for a few washes. Our guide on [keratin vs smoothening vs hair spa](/blog/keratin-vs-smoothening-vs-hair-spa/) explains the difference in detail.
+**Keratin hair spa is not keratin treatment.** This is the most common mix-up. A [keratin treatment](/keratin-treatment-at-home-indore/) is a chemical smoothening service. It is a much longer service, and the smoother, frizz-free effect lasts for months. A keratin hair spa conditions your hair for a few washes. Our guide on [keratin vs smoothening vs hair spa](/blog/keratin-vs-smoothening-vs-hair-spa/) explains the difference in detail.
 
 ![Woman enjoying a head massage](/images/head-massage.jpg "Oiling and massage are part of most hair spa types") ![Hair spa at home in Indore](/images/hair-spa.jpg "Steam helps the spa cream absorb")
 

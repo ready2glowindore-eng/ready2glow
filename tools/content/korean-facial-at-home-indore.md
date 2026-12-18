@@ -6,7 +6,7 @@ title: Korean Glass Skin Facial at Home, Indore | Ready2Glow
 description: Korean glass-skin facial at home in Indore for {{price:korean-glass-facial}}. What it does, who it suits, the steps and how it compares with gold and O3+ facials. Book on WhatsApp.
 h1: Korean Glass-Skin Facial at Home in Indore
 crumb: Korean Facial
-intro: A hydration-focused facial for a dewy, fresh finish. It takes about 80 minutes and costs {{price:korean-glass-facial}} at your home in Indore.
+intro: A hydration-focused facial for a dewy, fresh finish. It is done by a female beautician and costs {{price:korean-glass-facial}} at your home in Indore.
 image: images/facial-massage.jpg
 image_alt: Woman relaxing during a facial massage
 cards: korean-glass-facial, hydrating-cleanup, o3-shine-glow-facial, gold-facial

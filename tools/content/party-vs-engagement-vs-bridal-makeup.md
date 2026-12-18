@@ -3,7 +3,7 @@ slug: blog/party-vs-engagement-vs-bridal-makeup
 type: article
 parent: makeup-artist-at-home-indore
 title: Party vs Engagement vs Bridal Makeup Compared | Ready2Glow
-description: How party, engagement and bridal makeup differ in look, time, price and what is included, with a guide to who in the family should book which one.
+description: How party, engagement and bridal makeup differ in look, price, finish and what is included, with a guide to who in the family should book which one.
 h1: Party Makeup vs Engagement Makeup vs Bridal Makeup
 crumb: Party vs Bridal Makeup
 intro: Why does one look cost {{price:party-makeup}} and another {{price:bridal-makeup}}? Here is what changes between them, and which one each person in the family needs.
@@ -18,7 +18,6 @@ release: 2027-01-01
 
 | | Guest | Party | Engagement / reception | Bridal |
 |---|---|---|---|---|
-| Time | 60 min | 90 min | 2 hr | 3 hr |
 | Price | {{price:guest-makeup}} | {{price:party-makeup}} | {{price:engagement-makeup}} | {{price:bridal-makeup}} |
 | Hairstyle | Extra | Extra | Included | Included |
 | Draping | Extra | Extra | Extra | Included |
@@ -26,7 +25,7 @@ release: 2027-01-01
 
 ## Why bridal makeup costs more
 
-It is not only the products. The artist spends twice as long as for party makeup. She also does your hairstyle, sets the dupatta, works around heavy jewellery and plans the base for hours of heat, rituals and tears. You are also in almost every photo.
+It is not only the products. The artist builds a much more detailed look than party makeup. She also does your hairstyle, sets the dupatta, works around heavy jewellery and plans the base for hours of heat, rituals and tears. You are also in almost every photo.
 
 ## Add up the extras before you compare
 
@@ -50,7 +49,7 @@ Engagement makeup with saree draping comes to {{price:engagement-makeup + saree-
 
 ## Plan the order on a busy morning
 
-With one artist, 90 minutes per person adds up fast. Three party looks take four and a half hours. Ask about extra artists, and fix the order: guests who must leave early first, the bride's final touch-up last.
+With one artist, several looks in a row add up fast. Ask about extra artists, and fix the order: guests who must leave early first, the bride's final touch-up last.
 
 ## Avoid these common mistakes
 

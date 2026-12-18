@@ -15,12 +15,12 @@ published: 2026-11-17
 ---
 ## The short plan
 
-| When | What to book | Ready2Glow time and price |
+| When | What to book | Ready2Glow price |
 |---|---|---|
-| About 1 week before | Waxing (arms, legs, underarms or full body) and manicure / pedicure | Full Legs {{price:full-legs-waxing-rica}} (40 min), Pedicure {{price:pedicure}} (50 min) |
-| 2–3 days before | Gold Facial | {{price:gold-facial}}, about 75 min |
-| 1–2 days before | Eyebrow and upper lip threading | {{price:eyebrow-threading}} + {{price:upper-lip-threading}}, about 15 min |
-| Function day | Party Makeup and Saree Draping | Makeup {{price:party-makeup}} (about 90 min), Draping {{price:saree-draping}} |
+| About 1 week before | Waxing (arms, legs, underarms or full body) and manicure / pedicure | Full Legs {{price:full-legs-waxing-rica}}, Pedicure {{price:pedicure}} |
+| 2–3 days before | Gold Facial | {{price:gold-facial}} |
+| 1–2 days before | Eyebrow and upper lip threading | {{price:eyebrow-threading}} + {{price:upper-lip-threading}} |
+| Function day | Party Makeup and Saree Draping | Makeup {{price:party-makeup}}, Draping {{price:saree-draping}} |
 
 *Prices are from our current price list. The final price is confirmed on WhatsApp.*
 
@@ -45,7 +45,7 @@ Thread your eyebrows and upper lip 1–2 days before, not on the day, so any red
 
 Getting ready at home means no travel in your outfit, no parlour queue in wedding season, and more time with family.
 
-**Party Makeup ({{price:party-makeup}}, about 90 minutes)** includes:
+**Party Makeup ({{price:party-makeup}})** includes:
 
 1. A chat about your outfit and the look you want
 2. Skin prep and base
@@ -72,7 +72,7 @@ If several women in the family need makeup or draping, add the services for each
 
 - **Book 3–7 days ahead** for wedding and festival dates. Popular dates fill up quickly.
 - Our appointments run **8 AM to 8 PM**. For an early function, tell us your "ready by" time when you book and we'll confirm what's possible.
-- **Count backwards from when you need to leave.** Makeup takes about 90 minutes, and draping comes after it.
+- **Count backwards from when you need to leave.** Leave enough time for makeup, and remember draping comes after it.
 - **Keep the day simple.** Only makeup and draping on the function day, nothing new on your skin.
 
 ## Frequently asked questions

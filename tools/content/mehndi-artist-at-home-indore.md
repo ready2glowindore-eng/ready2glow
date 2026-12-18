@@ -14,20 +14,20 @@ published: 2026-12-11
 ---
 ## Mehndi prices in Indore
 
-| Service | Time | Price |
-|---|---|---|
-| Guest Mehndi (per hand) | 15 min | {{price:guest-mehndi}} |
-| Arabic Mehndi, one hand (front) | 20 min | {{price:mehndi-one-hand}} |
-| Arabic Mehndi, both hands (front) | 40 min | {{price:mehndi-both-hands}} |
-| Both hands, front and back | 75 min | {{price:mehndi-both-hands-full}} |
-| Feet (pair) | 40 min | {{price:mehndi-feet}} |
-| Bridal Mehndi, hands to elbow and feet | 4–5 hr | from {{price:bridal-mehndi}} |
+| Service | Price |
+|---|---|
+| Guest Mehndi (per hand) | {{price:guest-mehndi}} |
+| Arabic Mehndi, one hand (front) | {{price:mehndi-one-hand}} |
+| Arabic Mehndi, both hands (front) | {{price:mehndi-both-hands}} |
+| Both hands, front and back | {{price:mehndi-both-hands-full}} |
+| Feet (pair) | {{price:mehndi-feet}} |
+| Bridal Mehndi, hands to elbow and feet | from {{price:bridal-mehndi}} |
 
 Bridal prices depend on the design. Send a reference photo on WhatsApp and the team will confirm the price.
 
 ## Bridal mehndi at home
 
-Bridal mehndi covers the hands up to the elbow, and the feet. Keep four to five hours free, and book at least a week ahead. If you want names, dates or a special motif in the design, share them before the visit.
+Bridal mehndi covers the hands up to the elbow, and the feet. It is a long sitting, so keep most of the day free, and book at least a week ahead. If you want names, dates or a special motif in the design, share them before the visit.
 
 Apply it one or two days before the wedding, because the colour usually deepens over that time. Finish waxing, manicure and pedicure first.
 
@@ -39,7 +39,7 @@ Guest mehndi uses quick designs, so several people can have it done in one sitti
 - The function date and the time it should be finished
 - Your locality in Indore
 
-As a rough guide, ten guests with one hand each need about two and a half hours with one artist. For a larger group, ask about extra artists.
+For a larger group, ask about extra artists so everyone is ready in time.
 
 ## Popular occasions
 

@@ -59,7 +59,7 @@ A good pre-bridal plan covers six areas. You may not need every item. Choose by 
 
 ## What our pre-bridal package includes
 
-The Ready2Glow Pre-Bridal Glow package covers the core of this list in one home visit of about five hours.
+The Ready2Glow Pre-Bridal Glow package covers the core of this list in one home visit.
 
 | Service | Price if booked alone |
 |---|---|

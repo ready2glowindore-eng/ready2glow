@@ -3,10 +3,10 @@ slug: o3-facial-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
 title: O3+ Facial at Home in Indore – Price & Types | Ready2Glow
-description: O3+ facial at home in Indore from {{price:o3-shine-glow-facial}}. Compare Shine & Glow, Power Brightening and Bridal facials by price, time and skin need. Book on WhatsApp.
+description: O3+ facial at home in Indore from {{price:o3-shine-glow-facial}}. Compare Shine & Glow, Power Brightening and Bridal facials by price and skin need. Book on WhatsApp.
 h1: O3+ Facial at Home in Indore
 crumb: O3+ Facial
-intro: Professional-range O3+ facials for dull or uneven-looking skin, done at home in 80 to 90 minutes. Choose from three types.
+intro: Professional-range O3+ facials for dull or uneven-looking skin, done in the comfort of your home. Choose from three types.
 image: images/cat-facials.jpg
 image_alt: Facial treatment at home
 cards: o3-shine-glow-facial, o3-brightening-facial, o3-bridal-facial, anti-tan-cleanup
@@ -17,11 +17,11 @@ release: 2027-01-22
 ---
 ## O3+ facial price
 
-| Facial | Time | Price | Choose it for |
-|---|---|---|---|
-| O3+ Shine & Glow | 80 min | {{price:o3-shine-glow-facial}} | A fresh look before a party or festival |
-| O3+ Power Brightening | 85 min | {{price:o3-brightening-facial}} | Dull, tired or uneven-looking skin |
-| O3+ Bridal | 90 min | {{price:o3-bridal-facial}} | The last facial before your wedding |
+| Facial | Price | Choose it for |
+|---|---|---|
+| O3+ Shine & Glow | {{price:o3-shine-glow-facial}} | A fresh look before a party or festival |
+| O3+ Power Brightening | {{price:o3-brightening-facial}} | Dull, tired or uneven-looking skin |
+| O3+ Bridal | {{price:o3-bridal-facial}} | The last facial before your wedding |
 
 On a smaller budget, the Anti-Tan Cleanup uses an O3+ or Raaga range at {{price:anti-tan-cleanup}}.
 

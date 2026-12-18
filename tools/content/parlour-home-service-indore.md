@@ -26,7 +26,7 @@ Many women call it "parlour wali home service" or simply *ghar par parlour*. Rea
 ## Who books a parlour at home?
 
 - **Working women** who can only spare an early morning or a late evening slot.
-- **New mothers** who cannot leave a small baby for two hours.
+- **New mothers** who cannot leave a small baby at home for long.
 - **Older women** who find stairs, traffic and waiting tiring.
 - **Families before a function**, when three or four people need threading, waxing or a facial on the same day.
 - **Anyone who likes privacy**, especially for full body or bikini waxing.

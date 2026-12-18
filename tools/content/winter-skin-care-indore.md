@@ -49,10 +49,10 @@ If you nod at two or more of these, it probably does:
 
 ## Salon care that suits winter
 
-- **Hydrating Cleanup ({{price:hydrating-cleanup}}, 50 min):** a good pick when skin feels dry and looks dull.
-- **Fruit Facial ({{price:fruit-facial}}, 60 min):** a gentle refresh before a get-together.
-- **Pedicure ({{price:pedicure}}, 50 min):** soaking, scrubbing and care for rough feet.
-- **Hair Spa ({{price:hair-spa}}, 60 min):** conditioning for dry, frizzy hair. Read [what a hair spa can and can't do](/blog/hair-spa-benefits/).
+- **Hydrating Cleanup ({{price:hydrating-cleanup}}):** a good pick when skin feels dry and looks dull.
+- **Fruit Facial ({{price:fruit-facial}}):** a gentle refresh before a get-together.
+- **Pedicure ({{price:pedicure}}):** soaking, scrubbing and care for rough feet.
+- **Hair Spa ({{price:hair-spa}}):** conditioning for dry, frizzy hair. Read [what a hair spa can and can't do](/blog/hair-spa-benefits/).
 
 All of these can be done by a home beauty parlour, so you don't have to head out into the evening chill afterwards.
 

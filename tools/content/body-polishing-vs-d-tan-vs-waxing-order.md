@@ -27,7 +27,6 @@ Waxing pulls off a little surface skin along with the hair. A scrub, bleach or D
 | Main aim | Soft, smooth, moisturised skin | Fade sun tan |
 | How it works | Scrub, massage, pack, polish | De-tan pack |
 | Feels like | A relaxing spa session | Cool, mild tingling |
-| Full body time | 90–100 min | 90 min |
 | Full body price | {{price:body-polishing}}–{{price:body-polishing-premium}} | {{price:detan-full-body}} |
 | Choose it for | Dry, rough skin or a function | Uneven arms, neck, feet or back |
 

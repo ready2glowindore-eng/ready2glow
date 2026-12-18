@@ -25,7 +25,7 @@ release: 2026-12-29
 | Full back | {{price:bleach-full-back}} | {{price:detan-full-back}} |
 | Full body | {{price:bleach-full-body}} | {{price:detan-full-body}} |
 
-Single areas take 20 to 40 minutes. Full body takes about 90 minutes. Prices are confirmed on WhatsApp.
+Prices are confirmed on WhatsApp.
 
 ## Bleach or D-Tan: which do you need?
 

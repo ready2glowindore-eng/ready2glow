@@ -17,12 +17,12 @@ release: 2026-12-18
 ---
 ## Engagement makeup price
 
-| Service | Time | Price |
-|---|---|---|
-| Engagement / Reception Makeup, with hairstyle | 2 hr | {{price:engagement-makeup}} |
-| Saree draping | 20 min | {{price:saree-draping}} |
-| Lehenga or dupatta draping | 20 min | {{price:lehenga-draping}} |
-| Eyelash application | 15 min | {{price:eyelash-application}} |
+| Service | Price |
+|---|---|
+| Engagement / Reception Makeup, with hairstyle | {{price:engagement-makeup}} |
+| Saree draping | {{price:saree-draping}} |
+| Lehenga or dupatta draping | {{price:lehenga-draping}} |
+| Eyelash application | {{price:eyelash-application}} |
 
 With lehenga draping the total is {{price:engagement-makeup + lehenga-draping}}. With saree draping it is {{price:engagement-makeup + saree-draping}}. Ask on WhatsApp whether lashes are already part of your look, so you don't add them twice.
 

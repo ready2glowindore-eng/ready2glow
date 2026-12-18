@@ -78,7 +78,3 @@ Nivi with narrow pleats, a thin border and a pleated pallu.
 ### Which style is best for a farewell?
 
 A pleated pallu. It stays in place and leaves your hands free.
-
-### How long does professional draping take?
-
-About 20 minutes for a regular drape. Heavy silk or a regional style can take longer.

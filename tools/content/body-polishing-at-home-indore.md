@@ -26,7 +26,6 @@ Women in Indore usually book it before a wedding, engagement, sangeet or festiva
 |---|---|---|---|---|
 | Area | Back only | Full body | Full body | Full body |
 | Includes | Scrub, mask and polish | Exfoliating scrub | Scrub, massage, pack and polish | Coffee scrub and hydrating polish |
-| Time at Ready2Glow | About 40 min | About 60 min | About 90 min | About 100 min |
 | Ready2Glow price | {{price:back-polishing}} | {{price:body-scrub}} | {{price:body-polishing}} | {{price:body-polishing-premium}} |
 | Best for | Backless or deep-back blouses | Quick exfoliation for dry, rough skin | Full glow before a function | The most indulgent, pampering option |
 
@@ -97,9 +96,9 @@ Many women book body polishing as part of a pre-function day at home, for exampl
 
 ## Frequently asked questions
 
-### How long does body polishing take at home?
+### What is the difference between a body scrub and body polishing?
 
-Back polishing takes about 40 minutes and a full body scrub about 60 minutes. Classic body polishing takes about 90 minutes, and premium coffee polishing about 100 minutes.
+A full body scrub is an exfoliating scrub only. Classic body polishing adds a massage, pack and polish after the scrub, and premium coffee polishing uses a coffee scrub with a hydrating polish.
 
 ### Does body polishing make skin fairer?
 

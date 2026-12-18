@@ -3,7 +3,7 @@
 Build Ready2Glow's SEO service pages from index.html.
 
 index.html is the single source of truth: header, footer, booking modal and
-service cards (names, prices, durations, images) are copied from it, so the
+service cards (names, prices, images) are copied from it, so the
 service pages always match the home page.
 
 Usage (from the project root):   python3 tools/build_pages.py
@@ -58,7 +58,6 @@ It is a glow treatment, not a permanent skin-lightening one. Our [body polishing
             ("How often should I get a facial or cleanup?", "A cleanup every 3–4 weeks is ideal for most people. A facial such as fruit or gold facial can be done once a month or before special occasions."),
             ("Is a home facial suitable for sensitive skin?", "Yes. Tell us about sensitivity, allergies or acne on WhatsApp and our beautician will choose suitable products and skip harsh steps."),
             ("What do I need to arrange at home?", "Just a bed or reclining chair, a pillow and access to water. Our beautician brings the products, towels and disposable items."),
-            ("How long does a facial at home take?", "A cleanup takes about 45 minutes and a facial between 60 and 75 minutes, depending on the service you choose."),
         ],
     },
     {
@@ -79,13 +78,13 @@ It is a glow treatment, not a permanent skin-lightening one. Our [body polishing
         "more": """
 ## Full body waxing at home
 
-Full body waxing covers arms, underarms, legs, stomach and back, and takes about 90 minutes. Bikini waxing is separate, so add it if you need it. 
+Full body waxing covers arms, underarms, legs, stomach and back. Bikini waxing is separate, so add it if you need it. 
 
-| Full body wax price for women | Time | Price |
-|---|---|---|
-| Honey wax | 90 min | {{price:full-body-waxing-honey}} |
-| Rica wax | 90 min | {{price:full-body-waxing-rica}} |
-| Chocolate wax | 90 min | {{price:full-body-waxing-chocolate}} |
+| Full body wax price for women | Price |
+|---|---|
+| Honey wax | {{price:full-body-waxing-honey}} |
+| Rica wax | {{price:full-body-waxing-rica}} |
+| Chocolate wax | {{price:full-body-waxing-chocolate}} |
 
 The final price is confirmed on WhatsApp.
 
@@ -110,8 +109,8 @@ Not sure which wax to pick? Read [Rica vs honey vs chocolate wax](/blog/rica-vs-
         "intro": "Perfectly shaped brows and smooth facial skin without a trip to the parlour. Our beauticians shape your eyebrows to suit your face and remove facial hair quickly and neatly using clean cotton thread.",
         "guide_title": "Threading services",
         "guide": [
-            ("Eyebrow Threading", "Clean, defined brows shaped to suit your face – takes about 10 minutes."),
-            ("Upper Lip Threading", "Quick and precise upper lip hair removal in about 5 minutes."),
+            ("Eyebrow Threading", "Clean, defined brows shaped to suit your face."),
+            ("Upper Lip Threading", "Quick and precise upper lip hair removal."),
             ("Full Face Threading", "Forehead, upper lip, chin and sides of the face for a smooth, even finish."),
         ],
         "steps": ["Discuss the brow shape you want", "Skin cleaned and lightly powdered", "Hair removed with fresh cotton thread", "Soothing toner or aloe gel applied"],
@@ -144,14 +143,13 @@ Gel polish, French tips and nail art are in the **Nails** part of the menu above
 
 ## Single service or mani-pedi combo?
 
-A classic manicure and a classic pedicure cost {{price:manicure + pedicure}} when booked separately. The Classic Mani-Pedi Combo covers hands and feet for {{price:mani-pedi-classic}} and takes about 90 minutes. Choose the Spa Mani-Pedi Combo ({{price:mani-pedi-spa}}, about two hours) if you want more time on massage and care.
+A classic manicure and a classic pedicure cost {{price:manicure + pedicure}} when booked separately. The Classic Mani-Pedi Combo covers hands and feet for {{price:mani-pedi-classic}}. Choose the Spa Mani-Pedi Combo ({{price:mani-pedi-spa}}) if you want more time on massage and care.
 """,
         "steps": ["Old polish removed and nails shaped", "Soak in warm water", "Cuticle care and scrub", "Relaxing massage", "Nail polish of your choice"],
         "aftercare": ["Let polish dry fully – avoid water for 30 minutes.", "Moisturise hands and feet daily.", "Wear gloves while washing dishes to protect your nails."],
         "faqs": [
             ("What do I need to arrange for a pedicure at home?", "A chair to sit on and access to warm water. Our beautician brings the tub, tools, products and towels."),
             ("Are the tools sanitised?", "Yes. Metal tools are sanitised before every appointment and disposable items such as files are fresh for each customer."),
-            ("How long does a manicure and pedicure take?", "A manicure takes about 40 minutes and a pedicure about 50 minutes. A spa pedicure takes around an hour."),
         ],
     },
     {
@@ -182,7 +180,6 @@ If you have sensitive skin or have ever reacted to hair colour, do a patch test 
 
 | | Keratin hair spa | Keratin / smoothening |
 |---|---|---|
-| Time | About 75 minutes | About 3 hours |
 | Good for | Softer, smoother feel | Reducing frizz for longer |
 | Price | Fixed | Depends on hair length |
 
@@ -227,17 +224,17 @@ Regular party makeup suits most receptions, birthdays and festivals. HD makeup u
 
 ## Engagement and reception makeup
 
-Engagement / Reception Makeup is {{price:engagement-makeup}} and takes about two hours. It is a full look with the hairstyle for the bride-to-be, so it sits between party makeup and bridal makeup. Draping is separate: saree draping is {{price:saree-draping}} and lehenga or dupatta draping is {{price:lehenga-draping}}. Share your outfit, jewellery and function time on WhatsApp, and book as soon as the date is fixed.
+Engagement / Reception Makeup is {{price:engagement-makeup}}. It is a full look with the hairstyle for the bride-to-be, so it sits between party makeup and bridal makeup. Draping is separate: saree draping is {{price:saree-draping}} and lehenga or dupatta draping is {{price:lehenga-draping}}. Share your outfit, jewellery and function time on WhatsApp, and book as soon as the date is fixed.
 
 ## Makeup artist price list
 
-| Look | Time | Price |
-|---|---|---|
-| Family / Guest Makeup | 60 min | {{price:guest-makeup}} |
-| Party Makeup | 90 min | {{price:party-makeup}} |
-| HD Party Makeup | 90 min | {{price:hd-party-makeup}} |
-| Engagement / Reception Makeup | 2 hr | {{price:engagement-makeup}} |
-| Eyelash application | 15 min | {{price:eyelash-application}} |
+| Look | Price |
+|---|---|
+| Family / Guest Makeup | {{price:guest-makeup}} |
+| Party Makeup | {{price:party-makeup}} |
+| HD Party Makeup | {{price:hd-party-makeup}} |
+| Engagement / Reception Makeup | {{price:engagement-makeup}} |
+| Eyelash application | {{price:eyelash-application}} |
 
 The final price is confirmed on WhatsApp.
 """,
@@ -572,18 +569,16 @@ def variant_select(it, cls):
 
 def svc_attrs(it):
     d = it["default_opt"]
-    dur = f' data-duration="{E(it["duration"])}"' if it.get("duration") else ""
-    return f'data-id="{d["id"]}" data-name="{E(d["name"])}" data-price="{d["price"]}"{dur} data-cat="{it["cat"]}"'
+    return f'data-id="{d["id"]}" data-name="{E(d["name"])}" data-price="{d["price"]}" data-cat="{it["cat"]}"'
 
 TONES = ("lilac", "pink")
 
 def render_card(it, n=0, extra=False):
     """Photo card (home page grid, blog pages)."""
-    chip = f'<span class="svc-chip"><span aria-hidden="true">⏱</span> {E(it["duration"])}</span>' if it.get("duration") else ""
     return f'''        <article class="svc{" is-extra" if extra else ""}" {svc_attrs(it)}>
           <div class="svc-media tone-{TONES[n % 2]}">
             <img src="images/{it["img"]}" alt="{E(it["name"])} at home in Indore" width="300" height="300" loading="lazy" decoding="async">
-            {chip}<span class="svc-added" aria-hidden="true">✓ Added</span>
+            <span class="svc-added" aria-hidden="true">✓ Added</span>
           </div>
           <h3 class="svc-name">{E(it["name"])}</h3>
           <p class="svc-desc">{E(it["desc"])}</p>
@@ -597,14 +592,14 @@ def render_card(it, n=0, extra=False):
         </article>'''
 
 def render_pkg_card(p):
-    return f'''        <article class="svc deal" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-duration="{E(p["duration"])}" data-cat="packages">
+    return f'''        <article class="svc deal" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-cat="packages">
           <div class="svc-media tone-warm">
             <img src="images/{p["image"]}" alt="{E(p["name"].replace(" Package", ""))} beauty package at home in Indore" width="300" height="300" loading="lazy" decoding="async">
             <span class="deal-tag">{p["off"]}% OFF</span><span class="svc-added" aria-hidden="true">✓ Added</span>
           </div>
           <h3 class="svc-name">{E(p["name"])}</h3>
           <p class="svc-desc">{E(p["desc"])}</p>
-          <p class="svc-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s> <span class="svc-dur-inline">· {E(p["duration"])}</span></p>
+          <p class="svc-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s></p>
           <div class="svc-actions">
             <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
             <button type="button" class="pill pill-solid js-book">Book</button>
@@ -613,13 +608,11 @@ def render_pkg_card(p):
         </article>'''
 
 def render_row(it, up):
-    dur = f'<span class="mi-dur"><span aria-hidden="true">⏱</span> {E(it["duration"])}</span>' if it.get("duration") else ""
     return f'''            <article class="svc menu-item" {svc_attrs(it)} data-search="{search_text(it)}">
               <img class="mi-img" src="{up}images/{it["img"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div class="mi-info">
                 <h4 class="mi-name">{E(it["name"])}</h4>
                 <p class="mi-desc">{E(it["desc"])}</p>
-                {dur}
               </div>
               <div class="mi-buy">
                 {variant_select(it, "mi-variant")}
@@ -630,12 +623,11 @@ def render_row(it, up):
 
 def render_pkg_row(p, up):
     s = E(" ".join([p["name"], p["desc"], "package combo offer deal"]).lower())
-    return f'''            <article class="svc menu-item" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-duration="{E(p["duration"])}" data-cat="packages" data-search="{s}">
+    return f'''            <article class="svc menu-item" data-id="{p["id"]}" data-name="{E(p["name"])}" data-price="{p["price"]}" data-cat="packages" data-search="{s}">
               <img class="mi-img" src="{up}images/{p["image"]}" alt="" width="64" height="64" loading="lazy" decoding="async">
               <div class="mi-info">
                 <h4 class="mi-name">{E(p["name"])} <span class="mi-off">{p["off"]}% OFF</span></h4>
                 <p class="mi-desc">{E(p["desc"])}</p>
-                <span class="mi-dur"><span aria-hidden="true">⏱</span> {E(p["duration"])}</span>
               </div>
               <div class="mi-buy">
                 <p class="svc-price mi-price">{rupee(p["price"])} <s>{rupee(p["mrp"])}</s></p>
@@ -702,10 +694,10 @@ def render_menu(cats, up, packages=False, show_titles=True):
         </div>'''
 
 def price_rows(it):
-    """(name, duration, price text) rows for price tables – one row per variant."""
+    """(name, price text) rows for price tables – one row per variant."""
     if len(it["options"]) > 1:
-        return [(o["name"], it.get("duration") or "–", rupee(o["price"])) for o in it["options"]]
-    return [(it["name"], it.get("duration") or "–", price_label(it))]
+        return [(o["name"], rupee(o["price"])) for o in it["options"]]
+    return [(it["name"], price_label(it))]
 
 def offers_ld(items):
     out = []
@@ -879,7 +871,7 @@ def render(p):
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]}
 
-    rows = "\n".join(f'              <tr><td>{E(n)}</td><td>{E(d)}</td><td class="num">{E(pr)}</td></tr>' for i in items for n, d, pr in price_rows(i))
+    rows = "\n".join(f'              <tr><td>{E(n)}</td><td class="num">{E(pr)}</td></tr>' for i in items for n, pr in price_rows(i))
     guide = "\n".join(f'            <li><strong>{E(t)}</strong> – {E(d)}</li>' for t, d in p["guide"])
     steps = "\n".join(f'            <li>{E(s)}</li>' for s in p["steps"])
     after = "\n".join(f'            <li>{E(s)}</li>' for s in p["aftercare"])
@@ -979,7 +971,7 @@ def render(p):
           </ul>
           <h2 class="h-sm">Price List</h2>
           <div class="table-wrap"><table class="price-table">
-            <thead><tr><th scope="col">Service</th><th scope="col">Duration</th><th scope="col" class="num">Price</th></tr></thead>
+            <thead><tr><th scope="col">Service</th><th scope="col" class="num">Price</th></tr></thead>
             <tbody>
 {rows}
             </tbody>
@@ -1186,10 +1178,10 @@ def price_tables_md():
         for g in c["groups"]:
             if len(c["groups"]) > 1:
                 out.append(f"### {g['name']}\n")
-            out.append("| Service | Time | Price |\n|---|---|---|")
+            out.append("| Service | Price |\n|---|---|")
             for it in g["items"]:
-                for n, d, pr in price_rows(it):
-                    out.append(f"| {n} | {d} | {pr} |")
+                for n, pr in price_rows(it):
+                    out.append(f"| {n} | {pr} |")
             out.append("")
         if page:
             out.append(f"Book these on our [{c['name'].lower()} page](/{page}/) or the [full service menu](/services/).\n")

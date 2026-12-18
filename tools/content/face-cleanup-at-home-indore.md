@@ -3,10 +3,10 @@ slug: face-cleanup-at-home-indore
 type: landing
 parent: facial-cleanup-at-home-indore
 title: Face Cleanup at Home in Indore – {{price:cleanup}} | Ready2Glow
-description: Face cleanup at home in Indore from {{price:cleanup}}. Fruit, anti-tan and hydrating cleanups compared by skin type, with steps, time and price. Book on WhatsApp.
+description: Face cleanup at home in Indore from {{price:cleanup}}. Fruit, anti-tan and hydrating cleanups compared by skin type, with steps, benefits and price. Book on WhatsApp.
 h1: Face Cleanup at Home in Indore
 crumb: Face Cleanup
-intro: A 45-minute deep clean for dull, oily or dusty skin. It costs less than a facial and is easy to fit into a normal week.
+intro: A deep clean for dull, oily or dusty skin. It costs less than a facial and is easy to fit into a normal week.
 image: images/cleanup.jpg
 image_alt: Face cleanup being done on a woman
 cards: cleanup, anti-tan-cleanup, hydrating-cleanup, fruit-facial
@@ -17,11 +17,11 @@ release: 2027-01-12
 ---
 ## Cleanup price and types
 
-| Cleanup | Time | Price | Best for |
-|---|---|---|---|
-| Classic Fruit Cleanup | 45 min | {{price:cleanup}} | Normal, oily or combination skin |
-| Anti-Tan Cleanup (O3+ / Raaga) | 45 min | {{price:anti-tan-cleanup}} | Tanned or dull skin |
-| Hydrating Glow Cleanup | 50 min | {{price:hydrating-cleanup}} | Dry or tired skin |
+| Cleanup | Price | Best for |
+|---|---|---|
+| Classic Fruit Cleanup | {{price:cleanup}} | Normal, oily or combination skin |
+| Anti-Tan Cleanup (O3+ / Raaga) | {{price:anti-tan-cleanup}} | Tanned or dull skin |
+| Hydrating Glow Cleanup | {{price:hydrating-cleanup}} | Dry or tired skin |
 
 ## What happens in a cleanup?
 

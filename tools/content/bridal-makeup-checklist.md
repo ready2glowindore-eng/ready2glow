@@ -58,20 +58,18 @@ This order works for most brides:
 
 Wear a front-open shirt from the start. Put contact lenses in before makeup.
 
-## A sample timeline
+## The order on the day
 
-If you leave for the venue at 6 PM:
+Work backwards from the time you leave for the venue:
 
-| Time | Step |
-|---|---|
-| 1:00 PM | Proper lunch, brush your teeth |
-| 1:45 PM | Artist arrives and sets up |
-| 2:00 PM | Makeup and hair start |
-| 5:00 PM | Outfit and jewellery |
-| 5:30 PM | Photos at home |
-| 6:00 PM | Leave |
+1. Proper lunch, brush your teeth
+2. Artist arrives and sets up
+3. Makeup and hair
+4. Outfit and jewellery
+5. Photos at home
+6. Leave
 
-Keep 30 minutes spare. Something always runs late.
+Keep some time spare. Something always runs late.
 
 ## Touch-up kit for your bag
 
@@ -105,9 +103,9 @@ Don't try a new facial, peel, bleach or skincare product in the last week.
 
 No. Do threading two or three days before, so the redness is gone.
 
-### How many hours before the wedding should makeup start?
+### When should bridal makeup start?
 
-About four hours before you leave home. Makeup takes around three hours, and you need time for the outfit and photos.
+Start early enough to leave time for makeup, hair, the outfit and photos. Tell us the time you must leave home when you book, and the team will confirm the start time.
 
 ### Do I need a trial?
 

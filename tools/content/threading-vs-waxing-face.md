@@ -32,22 +32,22 @@ At Ready2Glow we offer **threading for the face** (eyebrows, upper lip and full 
 
 Eyebrow shape depends on millimetres. Threading removes hair in fine lines, so the beautician can shape your arch, tail and thickness exactly. Wax covers an area at once, which makes it harder to control around the brow line.
 
-That's why **eyebrow threading** is the standard choice in Indian salons. At Ready2Glow it takes about 10 minutes and costs {{price:eyebrow-threading}}. Brows usually need it again every **2–3 weeks**.
+That's why **eyebrow threading** is the standard choice in Indian salons. At Ready2Glow it costs {{price:eyebrow-threading}}. Brows usually need it again every **2–3 weeks**.
 
 ## Threading vs waxing for upper lip
 
 Both work. Here's how they compare:
 
-- **Pain:** both sting briefly. Threading takes a few seconds per section and is over in about 5 minutes. Waxing is one or two quick pulls. Many women find threading easier once they're used to it.
+- **Pain:** both sting briefly. Threading takes a few seconds per section and is over quickly. Waxing is one or two quick pulls. Many women find threading easier once they're used to it.
 - **Skin:** facial skin is thin. Waxing also lifts a layer of skin cells, which can leave sensitive skin red. Threading touches only the hair line being removed.
 - **How long it lasts:** both remove hair from the root, so results are similar. Usually 2–4 weeks, depending on your hair growth.
 - **Fine hair:** threading can catch very short or fine hairs that wax may miss.
 
-**Upper lip threading** at Ready2Glow takes about 5 minutes and costs {{price:upper-lip-threading}}.
+**Upper lip threading** at Ready2Glow costs {{price:upper-lip-threading}}.
 
 ## Threading vs waxing for full face
 
-For the forehead, chin and sides of the face, the same points apply. **Full face threading** at Ready2Glow covers the forehead, upper lip, chin and sides of the face in about 20 minutes, for {{price:face-threading}}.
+For the forehead, chin and sides of the face, the same points apply. **Full face threading** at Ready2Glow covers the forehead, upper lip, chin and sides of the face, for {{price:face-threading}}.
 
 If you're using strong skincare such as retinol or prescription creams, or you've had a recent chemical peel, tell your beautician before any hair removal on the face, and check with your dermatologist.
 

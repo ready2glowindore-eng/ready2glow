@@ -36,15 +36,15 @@ See every option in the [full service menu](/services/).
 
 ### The busy professional
 
-Book **Glow Essentials** ({{price:pkg-glow-essentials}}, about 75 minutes): cleanup, eyebrow and upper lip threading, and full arms waxing.
+Book **Glow Essentials** ({{price:pkg-glow-essentials}}): cleanup, eyebrow and upper lip threading, and full arms waxing.
 
 ### The "I need a Sunday off" woman
 
-Choose **Monthly Pamper** ({{price:pkg-monthly-pamper}}, about 3 hours): fruit facial, full legs waxing, manicure and pedicure.
+Choose **Monthly Pamper** ({{price:pkg-monthly-pamper}}): fruit facial, full legs waxing, manicure and pedicure.
 
 ### The wedding guest
 
-Go for **Party Ready** ({{price:pkg-party-ready}}, about 2 hours 45 minutes): gold facial, party makeup and saree draping. Facials look best done 2–3 days ahead, so tell us your function date and ask to split the visit.
+Go for **Party Ready** ({{price:pkg-party-ready}}): gold facial, party makeup and saree draping. Facials look best done 2–3 days ahead, so tell us your function date and ask to split the visit.
 
 ## What to keep ready
 

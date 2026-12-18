@@ -35,7 +35,7 @@ published: 2026-11-14
 ### How often should you get a facial in your 20s, 30s and 40s?
 
 - **20s:** a cleanup every 3–4 weeks is usually enough. Add a facial before events.
-- **30s and 40s:** many women move to a monthly facial because skin tends to look duller and drier. A Fruit Facial (about 60 minutes) is gentle for regular use.
+- **30s and 40s:** many women move to a monthly facial because skin tends to look duller and drier. A Fruit Facial is gentle for regular use.
 - **Any age with sensitive or acne-prone skin:** keep it simple and mention it on WhatsApp when you book. For active acne or a skin condition, follow your dermatologist's advice on frequency.
 
 Not sure whether you need a cleanup or a facial? Read [cleanup vs facial: what's the difference](/blog/cleanup-vs-facial/), or see [facial and cleanup prices](/facial-cleanup-at-home-indore/).
@@ -48,7 +48,7 @@ With regular waxing, many women find regrowth gets slower and finer over time, a
 
 ## Threading: every 2–3 weeks for brows
 
-Eyebrows usually need threading **every 2–3 weeks** to keep their shape. Upper lip and full face threading can often stretch a bit longer, depending on your hair growth. Threading is quick (eyebrows about 10 minutes, upper lip about 5), so it's easy to add [eyebrow threading at home](/threading-at-home-indore/) to any other visit.
+Eyebrows usually need threading **every 2–3 weeks** to keep their shape. Upper lip and full face threading can often stretch a bit longer, depending on your hair growth. Threading is quick, so it's easy to add [eyebrow threading at home](/threading-at-home-indore/) to any other visit.
 
 ## Manicure and pedicure
 
@@ -65,24 +65,24 @@ A hair spa **every 3–4 weeks** suits most hair types. If your hair is very dry
 
 Instead of booking ten separate appointments, group services into one or two visits a month.
 
-**Visit 1 (start of the month), about 2.5–3 hours:**
+**Visit 1 (start of the month), the longer visit:**
 
 - Cleanup or facial
 - Waxing (arms, legs, underarms as needed)
 - Eyebrow and upper lip threading
 - Pedicure
 
-**Visit 2 (mid-month), about 30–60 minutes:**
+**Visit 2 (mid-month), a short top-up:**
 
 - Eyebrow threading touch-up
 - Manicure, or hair spa if it's due
 
-The **Monthly Pamper** package covers Fruit Facial, Full Legs Waxing, Manicure and Pedicure in one visit (about 3 hours), which fits neatly into Visit 1. The **Glow Essentials** package (Cleanup, Eyebrow Threading, Upper Lip Threading, Full Arms Waxing; about 75 minutes) is a shorter alternative. See [beauty packages at home](/beauty-packages-indore/).
+The **Monthly Pamper** package covers Fruit Facial, Full Legs Waxing, Manicure and Pedicure in one visit, which fits neatly into Visit 1. The **Glow Essentials** package (Cleanup, Eyebrow Threading, Upper Lip Threading, Full Arms Waxing) is a lighter alternative. See [beauty packages at home](/beauty-packages-indore/).
 
 ## Adjusting for events and seasons
 
 - **Before a function:** facial 2–3 days before; waxing about a week before; threading 1–2 days before. Planning a wedding? Use our [pre-wedding beauty timeline](/blog/pre-wedding-beauty-timeline/).
-- **After summer or travel:** add a D-Tan Pack (about 30 minutes) to your cleanup visit.
+- **After summer or travel:** add a D-Tan Pack to your cleanup visit.
 - **Winter:** dry skin and cracked heels mean pedicures and moisturising matter more. Follow our [winter skin care routine](/blog/winter-skin-care-indore/) between appointments.
 - **Festival season:** book early. [Makeup](/makeup-artist-at-home-indore/) slots for festival dates should be booked 3–7 days ahead.
 

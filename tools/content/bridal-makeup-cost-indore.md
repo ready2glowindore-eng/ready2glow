@@ -19,11 +19,11 @@ On 11 December 2026 we looked at the [WeddingBazaar list of Indore bridal makeup
 
 At Ready2Glow the prices are:
 
-| Look | Time | Price |
-|---|---|---|
-| Bridal Makeup | 3 hr | {{price:bridal-makeup}} |
-| HD Bridal Makeup | 3 hr | {{price:hd-bridal-makeup}} |
-| Airbrush Bridal Makeup | 3 hr | {{price:airbrush-bridal-makeup}} |
+| Look | Price |
+|---|---|
+| Bridal Makeup | {{price:bridal-makeup}} |
+| HD Bridal Makeup | {{price:hd-bridal-makeup}} |
+| Airbrush Bridal Makeup | {{price:airbrush-bridal-makeup}} |
 
 *The final price is confirmed on WhatsApp.*
 

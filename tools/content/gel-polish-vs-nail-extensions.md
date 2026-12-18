@@ -25,10 +25,9 @@ release: 2027-01-22
 | | Gel polish | Extensions |
 |---|---|---|
 | Adds length | No | Yes |
-| Sitting time | About 45 min | Often 1.5 to 3 hours |
 | Lasts | 2–3 weeks | 3–4 weeks, then a refill |
 | Cooking, typing, childcare | Easy | Takes practice |
-| Removal | About 20 min | Longer, best done by a professional |
+| Removal | Quicker and simpler | Longer, best done by a professional |
 | Risk to your nails | Low if removed properly | Higher, because of filing and weight |
 | Offered by Ready2Glow | Yes, {{price:gel-polish-hands}} for hands | No |
 

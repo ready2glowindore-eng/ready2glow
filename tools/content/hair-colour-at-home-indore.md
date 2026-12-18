@@ -16,12 +16,12 @@ release: 2027-01-01
 ---
 ## Hair colour price in Indore
 
-| Service | Time | Price |
-|---|---|---|
-| Root touch-up, we apply your colour | 30 min | {{price:root-touch-up-application}} |
-| Root touch-up with L'Oréal colour | 45 min | {{price:root-touch-up}} |
-| Global hair colour, shoulder length | 90 min | from {{price:global-hair-colour}} |
-| Henna application, your own henna | 30 min | {{price:henna-application}} |
+| Service | Price |
+|---|---|
+| Root touch-up, we apply your colour | {{price:root-touch-up-application}} |
+| Root touch-up with L'Oréal colour | {{price:root-touch-up}} |
+| Global hair colour, shoulder length | from {{price:global-hair-colour}} |
+| Henna application, your own henna | {{price:henna-application}} |
 
 Global colour costs more for hair below the shoulders, because it needs more product. Send a photo on WhatsApp to get your price.
 

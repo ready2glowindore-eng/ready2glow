@@ -18,7 +18,7 @@ published: 2026-12-19
 ---
 ## Why women in Rau book a parlour at home
 
-Rau lies on the southern edge of Indore, along AB Road towards Mhow, with Silicon City close by. Many families here live in spacious houses and newer townships, but the nearest busy market can be a long drive away. If you want a good beauty parlour in Rau, Indore, a trip into the city for a two-hour facial can easily become half a day.
+Rau lies on the southern edge of Indore, along AB Road towards Mhow, with Silicon City close by. Many families here live in spacious houses and newer townships, but the nearest busy market can be a long drive away. If you want a good beauty parlour in Rau, Indore, a trip into the city for a facial can easily take up half a day.
 
 A home visit solves that. Ready2Glow has no shop in Rau. One of our female beauticians travels to your home with her kit, so you can relax in your own room while she works.
 

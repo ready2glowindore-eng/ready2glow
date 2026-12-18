@@ -16,11 +16,11 @@ release: 2026-12-15
 ---
 ## Keratin treatment price in Indore
 
-| Service | Time | Price |
-|---|---|---|
-| Keratin / Smoothening, shoulder length | about 3 hr | from {{price:keratin-treatment}} |
-| Keratin Hair Spa | 75 min | {{price:keratin-hair-spa}} |
-| Hair Spa (L'Oréal) | 60 min | {{price:hair-spa}} |
+| Service | Price |
+|---|---|
+| Keratin / Smoothening, shoulder length | from {{price:keratin-treatment}} |
+| Keratin Hair Spa | {{price:keratin-hair-spa}} |
+| Hair Spa (L'Oréal) | {{price:hair-spa}} |
 
 The {{price:keratin-treatment}} price is for shoulder-length hair. Longer or thicker hair needs more product and more time, so it costs more. Send a photo of your hair from the back on WhatsApp and the team will confirm your price before you book.
 
@@ -45,7 +45,7 @@ Some smoothing products release formaldehyde when heated, which can irritate the
 2. Keep a chair, two old towels and a mirror ready.
 3. Make sure you have running water for the wash.
 4. Skip hair oil for two days before the visit.
-5. Keep about three hours free, and more for long hair.
+5. Plan for a long sitting, especially if you have long hair.
 
 ## Aftercare that makes it last
 

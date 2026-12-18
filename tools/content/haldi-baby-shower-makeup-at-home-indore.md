@@ -65,7 +65,7 @@ We start at 8 AM. For an earlier slot, ask on WhatsApp before you book.
 
 ### Can my family get makeup too?
 
-Yes. Guest makeup is {{price:guest-makeup}} per person and takes about an hour each.
+Yes. Guest makeup is {{price:guest-makeup}} per person.
 
 ### Do you do makeup for children?
 

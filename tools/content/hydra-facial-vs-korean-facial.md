@@ -38,7 +38,7 @@ We also don't quote other businesses' prices here. HydraFacial prices vary a lot
 
 A Korean glass-skin facial is a hands-on facial inspired by Korean skincare. The goal is "glass skin": skin that looks smooth, even and dewy, as if lit from inside. It builds hydration in thin layers instead of using one heavy cream.
 
-At Ready2Glow, the Korean Glass-Skin Facial takes about 80 minutes at your home and costs {{price:korean-glass-facial}}. A typical session looks like this:
+At Ready2Glow, the Korean Glass-Skin Facial is done at your home and costs {{price:korean-glass-facial}}. A typical session looks like this:
 
 1. Double cleanse to remove makeup, sunscreen and oil
 2. Gentle exfoliation
@@ -60,7 +60,6 @@ There is no machine and no suction. The glow comes from cleansing, hydration and
 | Where it is done | Clinic or salon with the device | At a salon, or at your home |
 | Extraction | Suction through the machine tip | Gentle manual extraction, only where needed |
 | Massage | Little or none | Yes, a relaxing facial massage |
-| Time | Ask the clinic | About 80 min |
 | At home with Ready2Glow | No | Yes, {{price:korean-glass-facial}} |
 
 Neither is a medical treatment. Neither will cure acne, pigmentation or melasma. For those, see a dermatologist.
@@ -69,18 +68,18 @@ Neither is a medical treatment. Neither will cure acne, pigmentation or melasma.
 
 Here are hydration-friendly options at Ready2Glow, all done by a female beautician at your home.
 
-| Service | Best for | Time | Price |
-|---|---|---|---|
-| Hydrating Glow Cleanup | Dry or tired skin, quick refresh | About 50 min | {{price:hydrating-cleanup}} |
-| Fruit Facial | Gentle glow, first facial | About 60 min | {{price:fruit-facial}} |
-| Korean Glass-Skin Facial | Dewy, hydrated, even-looking skin | About 80 min | {{price:korean-glass-facial}} |
-| O3+ Shine & Glow Facial | Bright glow before a function | About 80 min | {{price:o3-shine-glow-facial}} |
+| Service | Best for | Price |
+|---|---|---|
+| Hydrating Glow Cleanup | Dry or tired skin, quick refresh | {{price:hydrating-cleanup}} |
+| Fruit Facial | Gentle glow, first facial | {{price:fruit-facial}} |
+| Korean Glass-Skin Facial | Dewy, hydrated, even-looking skin | {{price:korean-glass-facial}} |
+| O3+ Shine & Glow Facial | Bright glow before a function | {{price:o3-shine-glow-facial}} |
 
 *Prices are estimates. The final price is confirmed on WhatsApp before the visit.*
 
 ## Which one should you choose?
 
-**Choose a hydrating cleanup if** your skin feels tight or dull and you want a quick refresh every few weeks. It costs less and takes under an hour. Our [cleanup vs facial](/blog/cleanup-vs-facial/) guide explains the difference.
+**Choose a hydrating cleanup if** your skin feels tight or dull and you want a quick refresh every few weeks. It costs less and is a shorter session. Our [cleanup vs facial](/blog/cleanup-vs-facial/) guide explains the difference.
 
 **Choose a Korean glass-skin facial if** you want a dewy finish, your skin is dry or combination, and you enjoy a longer, relaxing session. It is a good pick in winter, when Indore air turns dry. See our [winter skin care tips](/blog/winter-skin-care-indore/) too.
 
@@ -128,7 +127,7 @@ No. HydraFacial needs a special suction machine and is done in clinics and salon
 
 ### What is the Korean facial cost at home in Indore?
 
-The Ready2Glow Korean Glass-Skin Facial is {{price:korean-glass-facial}} at your home, and takes about 80 minutes. The final price is confirmed on WhatsApp.
+The Ready2Glow Korean Glass-Skin Facial is {{price:korean-glass-facial}} at your home. The final price is confirmed on WhatsApp.
 
 ### Is a Korean facial better than a hydra facial?
 

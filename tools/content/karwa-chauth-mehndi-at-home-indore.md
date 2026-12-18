@@ -16,13 +16,13 @@ release: 2027-08-31
 ---
 ## Karwa Chauth mehndi price
 
-| Design | Time | Price |
-|---|---|---|
-| Quick design, per hand | 15 min | {{price:guest-mehndi}} |
-| Arabic, one hand (front) | 20 min | {{price:mehndi-one-hand}} |
-| Arabic, both hands (front) | 40 min | {{price:mehndi-both-hands}} |
-| Both hands, front and back | 75 min | {{price:mehndi-both-hands-full}} |
-| Feet (pair) | 40 min | {{price:mehndi-feet}} |
+| Design | Price |
+|---|---|
+| Quick design, per hand | {{price:guest-mehndi}} |
+| Arabic, one hand (front) | {{price:mehndi-one-hand}} |
+| Arabic, both hands (front) | {{price:mehndi-both-hands}} |
+| Both hands, front and back | {{price:mehndi-both-hands-full}} |
+| Feet (pair) | {{price:mehndi-feet}} |
 
 ## When should you get it done?
 
@@ -34,8 +34,8 @@ Evening slots the day before fill up first. Book at least a week ahead, or choos
 
 One booking can cover your whole group at one address:
 
-- **4 friends, both palms:** about 2 hours 40 minutes with one artist, {{price:4*mehndi-both-hands}} in total
-- **6 friends, one quick hand each:** about 1 hour 30 minutes, {{price:6*guest-mehndi}} in total
+- **4 friends, both palms:** {{price:4*mehndi-both-hands}} in total with one artist
+- **6 friends, one quick hand each:** {{price:6*guest-mehndi}} in total
 
 For more than six people, ask on WhatsApp about a second artist.
 

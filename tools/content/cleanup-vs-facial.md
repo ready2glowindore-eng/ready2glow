@@ -2,7 +2,7 @@
 slug: blog/cleanup-vs-facial
 type: article
 title: Cleanup vs Facial: Difference & Which to Choose | Ready2Glow
-description: Cleanup or facial – which one do you need? Steps, time, price and when to pick each, plus where D-Tan fits. A simple guide from Ready2Glow, Indore.
+description: Cleanup or facial – which one do you need? Steps, benefits, price and when to pick each, plus where D-Tan fits. A simple guide from Ready2Glow, Indore.
 h1: Cleanup vs Facial: What's the Difference and Which One Do You Need?
 crumb: Cleanup vs Facial
 intro: A cleanup cleans your skin. A facial cleans it too, then spends extra time nourishing it with a longer massage and a richer pack. Here is the detail to help you decide what to book.
@@ -17,7 +17,6 @@ published: 2026-11-14
 |---|---|---|
 | Main goal | Remove dirt, oil and dead skin | Clean and nourish, for visible glow |
 | Key steps | Cleansing, scrub, steam, mask | Cleansing, scrub, steam, **facial massage**, face pack, toner and moisturiser |
-| Time at Ready2Glow | About 45 min | Fruit Facial about 60 min, Gold Facial about 75 min |
 | Ready2Glow price | {{price:cleanup}} | Fruit Facial {{price:fruit-facial}}, Gold Facial {{price:gold-facial}} |
 | Best for | Monthly maintenance, busy weeks | Dull or tired skin, events and festivals |
 
@@ -31,7 +30,7 @@ A cleanup is like a deep wash for your face. It unclogs pores and leaves skin fr
 
 ## What happens in a cleanup
 
-A Ready2Glow cleanup at home takes about 45 minutes:
+A Ready2Glow cleanup at home has four steps:
 
 1. **Cleansing** to remove surface dirt, oil and sunscreen.
 2. **Scrub** to lift dead skin cells.
@@ -50,9 +49,9 @@ A facial follows the same base steps and then goes further:
 4. **Face pack or mask** suited to the facial type
 5. Toner and moisturiser to finish
 
-**Fruit Facial ({{price:fruit-facial}}, about 60 min):** gentle and refreshing, and suitable for most skin types. A good choice when your skin looks dull or tired.
+**Fruit Facial ({{price:fruit-facial}}):** gentle and refreshing, and suitable for most skin types. A good choice when your skin looks dull or tired.
 
-**Gold Facial ({{price:gold-facial}}, about 75 min):** a popular pick 2–3 days before weddings, parties and festivals, for a radiant finish.
+**Gold Facial ({{price:gold-facial}}):** a popular pick 2–3 days before weddings, parties and festivals, for a radiant finish.
 
 ## Cleanup or facial: which is better?
 
@@ -74,7 +73,7 @@ Mention sensitivity, allergies or acne on WhatsApp when you book, so the beautic
 
 People often compare all three. Here's where D-Tan fits:
 
-- **D-Tan Pack ({{price:d-tan}}, about 30 min)** helps reduce sun tan on the face and neck. It isn't a full cleanup or facial. Think of it as a targeted treatment.
+- **D-Tan Pack ({{price:d-tan}})** helps reduce sun tan on the face and neck. It isn't a full cleanup or facial. Think of it as a targeted treatment.
 - It's a useful add-on after summer, a trip or a lot of time outdoors.
 - You can book it alongside a cleanup in the same home visit, so you get clean skin and tan care in one appointment.
 
@@ -126,6 +125,6 @@ Yes. Both can be booked in the same home appointment. Add both services before y
 
 Gold Facial is a popular choice. Book it 2–3 days before the function so any redness settles and your skin looks its best on the day.
 
-### How long does a home facial take?
+### What do I need to keep ready for a home facial?
 
-About 45 minutes for a cleanup, about 60 minutes for a Fruit Facial and about 75 minutes for a Gold Facial.
+Just a bed or reclining chair, a pillow and access to water. The beautician brings the products, towels and disposable items.

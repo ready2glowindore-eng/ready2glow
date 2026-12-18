@@ -26,7 +26,7 @@ published: 2026-12-11
 | **Total if booked alone** | **{{price:pkg-pre-bridal.mrp}}** |
 | **Pre-Bridal Glow Package** | **{{price:pkg-pre-bridal}}** |
 
-The package saves you {{price:pkg-pre-bridal.mrp - pkg-pre-bridal}}. It takes about five hours. Bikini waxing, bridal makeup and mehndi are not included, but you can book them separately.
+The package saves you {{price:pkg-pre-bridal.mrp - pkg-pre-bridal}}. Bikini waxing, bridal makeup and mehndi are not included, but you can book them separately.
 
 ## One visit or several?
 

@@ -17,12 +17,12 @@ A saree that keeps slipping, or pleats that open up halfway through the function
 
 ## Saree and lehenga draping prices
 
-| Service | Time | Price |
-|---|---|---|
-| Saree Draping | 20 min | {{price:saree-draping}} |
-| Lehenga / Dupatta Draping | 20 min | {{price:lehenga-draping}} |
-| Party Hairstyle / Bun | 45 min | {{price:party-hairstyle}} |
-| Party Makeup | 90 min | {{price:party-makeup}} |
+| Service | Price |
+|---|---|
+| Saree Draping | {{price:saree-draping}} |
+| Lehenga / Dupatta Draping | {{price:lehenga-draping}} |
+| Party Hairstyle / Bun | {{price:party-hairstyle}} |
+| Party Makeup | {{price:party-makeup}} |
 
 Prices are per person. The final price is confirmed on WhatsApp.
 
@@ -63,7 +63,7 @@ Wear your jewellery and finish your hair before draping where possible, so the p
 
 ## Pair it with party makeup
 
-You can add Saree Draping on its own, or together with [party makeup at home](/makeup-artist-at-home-indore/) ({{price:party-makeup}}, about 90 minutes). If you book both, makeup is usually done first, then draping, so the saree doesn't get powder or foundation on it.
+You can add Saree Draping on its own, or together with [party makeup at home](/makeup-artist-at-home-indore/) ({{price:party-makeup}}). If you book both, makeup is usually done first, then draping, so the saree doesn't get powder or foundation on it.
 
 For a function, a [gold facial a few days before](/facial-cleanup-at-home-indore/) ({{price:gold-facial}}) and neat [eyebrow threading](/threading-at-home-indore/) ({{price:eyebrow-threading}}) help your makeup sit better. Book the facial 2–3 days before the event, not on the same day.
 
@@ -71,7 +71,7 @@ Getting ready for a big event? See our [beauty packages](/beauty-packages-indore
 
 ## Draping for the whole family
 
-Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and tell us on WhatsApp the number of people and the time everyone must be ready. Our team will confirm the plan there.
+Weddings often mean several sarees to drape on the same day. With one beautician, each person is draped in turn, so a large group needs extra time. Add Saree Draping to your booking and tell us on WhatsApp the number of people and the time everyone must be ready. Our team will confirm the plan there.
 
 Is the bride getting ready at the same address? See [bridal makeup at home](/bridal-makeup-at-home-indore/), which includes draping.
 

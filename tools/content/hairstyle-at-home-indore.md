@@ -16,11 +16,11 @@ release: 2027-01-08
 ---
 ## Hairstyle price list
 
-| Style | Time | Price |
-|---|---|---|
-| Party hairstyle: bun, braid or open style | 45 min | {{price:party-hairstyle}} |
-| Straightening or curls, temporary | 40 min | {{price:hair-styling}} |
-| Blow dry | 30 min | {{price:blow-dry}} |
+| Style | Price |
+|---|---|
+| Party hairstyle: bun, braid or open style | {{price:party-hairstyle}} |
+| Straightening or curls, temporary | {{price:hair-styling}} |
+| Blow dry | {{price:blow-dry}} |
 
 Add [party makeup](/makeup-artist-at-home-indore/) at {{price:party-makeup}} and your makeup with hairstyle comes to {{price:party-makeup + party-hairstyle}}. Engagement and bridal makeup already include a hairstyle.
 
@@ -69,7 +69,7 @@ Ask on WhatsApp when you book. If you have your own, keep them washed and dry.
 
 ### Can several people get hairstyles in one visit?
 
-Yes. Plan about 45 minutes per person for one stylist, and tell us when everyone must be ready.
+Yes. Tell us how many people need hairstyles and when everyone must be ready, so the team can plan enough time.
 
 ### Do you cut hair too?
 

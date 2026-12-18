@@ -15,15 +15,15 @@ published: 2026-12-11
 ---
 ## Haircut and hairstyle prices at home
 
-| Service | Time | Price |
-|---|---|---|
-| Straight, U or V cut | 30 min | {{price:hair-cut}} |
-| Layers, step or feather cut | 45 min | {{price:hair-cut-layers}} |
-| Fringe or bangs | 15 min | {{price:fringe-cut}} |
-| Girls' haircut (under 10) | 20 min | {{price:kids-hair-cut}} |
-| Blow dry | 30 min | {{price:blow-dry}} |
-| Straightening or curls (temporary) | 40 min | {{price:hair-styling}} |
-| Party hairstyle or bun | 45 min | {{price:party-hairstyle}} |
+| Service | Price |
+|---|---|
+| Straight, U or V cut | {{price:hair-cut}} |
+| Layers, step or feather cut | {{price:hair-cut-layers}} |
+| Fringe or bangs | {{price:fringe-cut}} |
+| Girls' haircut (under 10) | {{price:kids-hair-cut}} |
+| Blow dry | {{price:blow-dry}} |
+| Straightening or curls (temporary) | {{price:hair-styling}} |
+| Party hairstyle or bun | {{price:party-hairstyle}} |
 
 Prices are estimates, and the final price is confirmed on WhatsApp.
 

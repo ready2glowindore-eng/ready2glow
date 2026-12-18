@@ -19,7 +19,6 @@ release: 2026-12-25
 | | Bikini line | Full bikini / Brazilian |
 |---|---|---|
 | Hair removed | Only what shows outside your underwear | All hair in the bikini area |
-| Time | About 20 min | About 40 min |
 | Discomfort | Mild to medium | Stronger, mostly the first time |
 | Good for first-timers? | Yes | Better after you have tried the bikini line |
 | Price at Ready2Glow | from {{price:bikini-line-waxing-rica}} | from {{price:brazilian-waxing-rica}} |

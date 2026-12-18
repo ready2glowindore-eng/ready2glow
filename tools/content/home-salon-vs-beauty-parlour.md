@@ -29,11 +29,11 @@ published: 2026-11-14
 
 ### 1. You save the time you'd lose in between
 
-A 45-minute cleanup at a parlour often turns into two hours once you add travel, parking and waiting. At home, the appointment takes about as long as the service itself.
+A simple cleanup at a parlour often turns into a much longer outing once you add travel, parking and waiting. At home, the appointment takes about as long as the service itself.
 
 ### 2. Privacy and comfort
 
-Waxing, especially full body waxing (about 90 minutes), is something many women prefer to do in their own room rather than a shared cubicle. You also get to relax afterwards instead of travelling home with freshly waxed skin or a just-done facial in the dust.
+Waxing, especially full body waxing, is something many women prefer to do in their own room rather than a shared cubicle. You also get to relax afterwards instead of travelling home with freshly waxed skin or a just-done facial in the dust.
 
 ### 3. You can watch the hygiene
 

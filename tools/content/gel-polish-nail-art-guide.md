@@ -20,14 +20,13 @@ updated: 2026-12-11
 |---|---|---|---|---|
 | What it is | Normal nail paint that air-dries | Gel colour cured under a UV/LED lamp | Classic white-tip finish | Designs, glitter or stones on chosen nails |
 | How long it lasts | Usually a few days before chipping | 2–3 weeks without chipping | Depends on the polish used | Lasts as long as the polish underneath |
-| Time at Ready2Glow | About 15 min (Cut, File & Polish) | About 45 min hands, 40 min feet | About 30 min | About 5 min per nail |
 | Ready2Glow price | {{price:cut-file-polish-hands}} hands, {{price:cut-file-polish-feet}} feet | {{price:gel-polish-hands}} hands, {{price:gel-polish-feet}} feet | {{price:french-tips}} | {{price:nail-art}} per nail |
 
-*Prices are from our current price list. The final price is confirmed on WhatsApp. Gel Polish Removal is {{price:gel-removal}} (about 20 min).*
+*Prices are from our current price list. The final price is confirmed on WhatsApp. Gel Polish Removal is {{price:gel-removal}}.*
 
 ## Regular polish: quick and budget-friendly
 
-Regular polish is what most of us use at home. Our **Cut, File & Polish** service ({{price:cut-file-polish-hands}} for hands, {{price:cut-file-polish-feet}} for feet, about 15 minutes) shapes your nails and applies a neat coat of colour. A Classic Manicure ({{price:manicure}}) also ends with regular polish.
+Regular polish is what most of us use at home. Our **Cut, File & Polish** service ({{price:cut-file-polish-hands}} for hands, {{price:cut-file-polish-feet}} for feet) shapes your nails and applies a neat coat of colour. A Classic Manicure ({{price:manicure}}) also ends with regular polish.
 
 **Good for:** a one-day function, trying out a colour, or if you like changing shades often.
 
@@ -37,7 +36,7 @@ Regular polish is what most of us use at home. Our **Cut, File & Polish** servic
 
 Gel polish is a special polish that stays soft until it's cured (hardened) under a UV/LED lamp. Once cured, it's dry straight away and much tougher than regular polish.
 
-**Gel Polish – Hands costs {{price:gel-polish-hands}} (about 45 minutes) and Gel Polish – Feet costs {{price:gel-polish-feet}} (about 40 minutes).**
+**Gel Polish – Hands costs {{price:gel-polish-hands}} and Gel Polish – Feet costs {{price:gel-polish-feet}}.**
 
 **Good for:** weddings, holidays and festival weeks when you don't want to worry about chipped nails, and busy women who want nails that look neat for weeks.
 
@@ -59,11 +58,11 @@ You only need a table, a chair and a power socket near you. Your nails are fully
 
 ## French tips: the classic look
 
-French tips give a natural pink-nude nail with a clean white tip. They look elegant with both Indian and western outfits and suit office wear as well as functions. **French Tips cost {{price:french-tips}} (about 30 minutes).** If you want them in a gel finish so they last longer, mention it when you book and we'll confirm the total on WhatsApp.
+French tips give a natural pink-nude nail with a clean white tip. They look elegant with both Indian and western outfits and suit office wear as well as functions. **French Tips cost {{price:french-tips}}.** If you want them in a gel finish so they last longer, mention it when you book and we'll confirm the total on WhatsApp.
 
 ## Nail art: add as much or as little as you like
 
-Nail art is priced **per nail at {{price:nail-art}} (about 5 minutes each)**, so you control the cost. Popular choices:
+Nail art is priced **per nail at {{price:nail-art}}**, so you control the cost. Popular choices:
 
 - **One accent nail** on each hand (2 nails, {{price:2*nail-art}}) with glitter or a stone
 - **Simple designs** like dots, lines or a small flower on a few nails
@@ -77,7 +76,7 @@ See all prices and book on our [nail art and gel polish at home](/nail-art-gel-p
 
 When gel starts lifting at the edges after 2–3 weeks, it's tempting to peel it off. **Please don't.** Gel sticks firmly to the top layer of your nail, so peeling it pulls off thin layers of the nail too. That leaves nails thin, weak and rough, and they may bend or split for weeks.
 
-Our **Gel Polish Removal ({{price:gel-removal}}, about 20 minutes)** softens the gel with a remover, gently lifts it off without force and finishes with a light buff and nourishing oil. If you're getting a fresh gel set, mention it when you book so removal can be done in the same visit.
+Our **Gel Polish Removal ({{price:gel-removal}})** softens the gel with a remover, gently lifts it off without force and finishes with a light buff and nourishing oil. If you're getting a fresh gel set, mention it when you book so removal can be done in the same visit.
 
 ## Nail care tips between appointments
 
@@ -107,7 +106,7 @@ Gel itself is generally fine when applied and removed properly. Most damage come
 
 ### Can I remove gel polish at home?
 
-We don't recommend peeling it. If you can't book a removal, don't force it off. Our Gel Polish Removal takes about 20 minutes and protects your natural nails.
+We don't recommend peeling it. If you can't book a removal, don't force it off. Our Gel Polish Removal lifts it off gently and protects your natural nails.
 
 ### How much does nail art cost at Ready2Glow?
 

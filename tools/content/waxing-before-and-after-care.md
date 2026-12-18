@@ -51,19 +51,19 @@ The beautician brings the wax, strips, spatulas and post-wax lotion. Keep ready:
 
 ### Underarms
 
-Skip deodorant, roll-on or powder that morning. Wear a loose, sleeveless or short-sleeved top so the area stays uncovered after waxing. Underarm waxing takes about 10 minutes.
+Skip deodorant, roll-on or powder that morning. Wear a loose, sleeveless or short-sleeved top so the area stays uncovered after waxing.
 
 ### Legs
 
-Stop shaving 2–3 weeks before. Keep loose trousers or a skirt to change into afterwards. Tight jeans right after waxing can rub and irritate the skin. Full legs waxing takes about 40 minutes.
+Stop shaving 2–3 weeks before. Keep loose trousers or a skirt to change into afterwards. Tight jeans right after waxing can rub and irritate the skin.
 
 ### Arms
 
-Remove bangles, watches and rings beforehand. Full arms waxing takes about 30 minutes.
+Remove bangles, watches and rings beforehand.
 
 ### Full body
 
-Plan for about 90 minutes and keep the rest of the day free of the gym or swimming.
+Full body waxing is a longer sitting, so keep the rest of the day free of the gym or swimming.
 
 ## Does waxing hurt? Small things that help
 

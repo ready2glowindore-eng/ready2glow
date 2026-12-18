@@ -19,15 +19,15 @@ Looking for a pedicure at home in Indore? Ready2Glow sends a trained female beau
 
 ## Pedicure price list at home
 
-| Service | Time | Price |
-|---|---|---|
-| Cut, File & Polish – Feet | 15 min | {{price:cut-file-polish-feet}} |
-| Classic Pedicure | 50 min | {{price:pedicure}} |
-| Crystal Spa Pedicure | 60 min | {{price:spa-pedicure}} |
-| Candle Spa Pedicure | 70 min | {{price:candle-spa-pedicure}} |
-| Heel Peel Add-on | 20 min | {{price:heel-peel}} |
-| Classic Mani-Pedi Combo | 90 min | {{price:mani-pedi-classic}} |
-| Spa Mani-Pedi Combo | 2 hr | {{price:mani-pedi-spa}} |
+| Service | Price |
+|---|---|
+| Cut, File & Polish – Feet | {{price:cut-file-polish-feet}} |
+| Classic Pedicure | {{price:pedicure}} |
+| Crystal Spa Pedicure | {{price:spa-pedicure}} |
+| Candle Spa Pedicure | {{price:candle-spa-pedicure}} |
+| Heel Peel Add-on | {{price:heel-peel}} |
+| Classic Mani-Pedi Combo | {{price:mani-pedi-classic}} |
+| Spa Mani-Pedi Combo | {{price:mani-pedi-spa}} |
 
 *Prices are estimates. The final price is confirmed on WhatsApp before the visit.*
 
@@ -56,8 +56,6 @@ Still deciding? Read [manicure vs pedicure vs spa pedicure](/blog/manicure-vs-pe
 7. Foot and calf massage
 8. Polish of your choice, or keep them bare
 
-It takes 50 to 70 minutes, depending on the type.
-
 ![Toenail polish being applied at home](/images/blog-pedicure-polish.jpg "Pick your own colour, or ask for gel polish") ![Spa pedicure at home](/images/spa-pedicure.jpg "Spa pedicures add a mask and a longer massage")
 
 ## What to keep ready
@@ -67,7 +65,7 @@ You need very little. The beautician brings the tub, tools, products and towels.
 - A comfortable chair, near a window or good light
 - Access to warm water
 - Your favourite nail polish, if you have one
-- A free hour, with your phone on silent
+- Some free time, with your phone on silent
 
 Tell us on WhatsApp if you want a manicure, a facial or threading in the same visit. One trip covers it all.
 
@@ -117,6 +115,6 @@ We cover most areas of Indore between 8 AM and 8 PM. Send your locality on Whats
 
 Yes. The beautician brings the tub, tools, products and towels. You only need a chair and warm water.
 
-### Pedicure mein kitna time lagta hai?
+### Classic aur spa pedicure mein kya fark hai?
 
-Classic pedicure mein lagbhag 50 minute, aur spa ya candle spa pedicure mein 60 se 70 minute lagte hain.
+Spa aur candle spa pedicure mein classic pedicure ke saath mask aur lambi massage bhi hoti hai.

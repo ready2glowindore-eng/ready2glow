@@ -45,7 +45,7 @@ When several women are getting ready, a little planning saves a lot of rush:
 - **Count the people and the services.** Tell us on WhatsApp, for example, "three facials, two saree drapings, mehndi for four". The team can then plan enough time or send more than one beautician if available.
 - **Do skin work a day or two before.** Facials, waxing and bleach are best done ahead, so any redness settles. Keep the function day for makeup, hair and draping.
 - **Mehndi the evening before.** Guest mehndi dries overnight and the colour deepens by morning. See our [mehndi artist at home](/mehndi-artist-at-home-indore/) page.
-- **Draping last.** [Saree draping](/saree-draping-at-home-indore/) takes about fifteen to twenty minutes per person, so keep it for the final hour.
+- **Draping last.** [Saree draping](/saree-draping-at-home-indore/) is done one person at a time, so keep it for the end, just before you leave.
 
 Our guide to [wedding guest beauty prep](/blog/wedding-guest-beauty-prep/) has a simple day-by-day plan.
 

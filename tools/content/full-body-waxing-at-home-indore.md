@@ -22,7 +22,7 @@ release: 2026-12-15
 | Rica | {{price:full-body-waxing-rica}} | Your skin is sensitive or turns red |
 | Chocolate | {{price:full-body-waxing-chocolate}} | You want a premium, gentle wax before a function |
 
-It takes about 90 minutes. The final price is confirmed on WhatsApp.
+The final price is confirmed on WhatsApp.
 
 ## What does a full body wax include?
 
@@ -60,9 +60,9 @@ For the day before and the two days after, follow our [waxing prep and aftercare
 
 ## Frequently asked questions
 
-### How long does full body waxing take?
+### Is bikini waxing included in full body waxing?
 
-About 90 minutes. Add 20 to 40 minutes if you include bikini waxing.
+No. Bikini waxing is not part of full body waxing, but you can add it to the same visit.
 
 ### How long does it last?
 

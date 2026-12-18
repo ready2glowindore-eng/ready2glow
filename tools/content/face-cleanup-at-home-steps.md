@@ -105,7 +105,7 @@ A home routine keeps skin fresh. A professional cleanup goes a step further: pro
 - Blackheads keep coming back on your nose and chin
 - Your skin looks dull or tanned after travel or a wedding season
 - You have a function coming up and want an even, fresh look
-- You simply want an hour to relax while someone else does the work
+- You simply want some time to relax while someone else does the work
 
 | Cleanup at home in Indore | Best for | Price |
 |---|---|---|
@@ -127,10 +127,6 @@ Cleanse, scrub gently, steam, mask, tone and moisturise. A professional cleanup 
 ### Can I do a cleanup at home if I have pimples?
 
 Keep it gentle: cleanse, use a mild mask on areas without broken skin and moisturise. Skip scrubs, steam and squeezing. For frequent or painful acne, see a dermatologist first.
-
-### How long does a face cleanup take?
-
-A home DIY cleanup takes about 30–40 minutes. A professional cleanup at home usually takes 45–50 minutes.
 
 ### Ghar par cleanup kitne din mein karna chahiye?
 

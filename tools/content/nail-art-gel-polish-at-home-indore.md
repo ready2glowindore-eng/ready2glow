@@ -14,13 +14,13 @@ published: 2026-12-11
 ---
 ## Nail art and gel polish price list
 
-| Service | Time | Price |
-|---|---|---|
-| Gel Polish, hands | 45 min | {{price:gel-polish-hands}} |
-| Gel Polish, feet | 40 min | {{price:gel-polish-feet}} |
-| French Tips | 30 min | {{price:french-tips}} |
-| Nail Art | about 5 min per nail | {{price:nail-art}} per nail |
-| Gel Polish Removal | 20 min | {{price:gel-removal}} |
+| Service | Price |
+|---|---|
+| Gel Polish, hands | {{price:gel-polish-hands}} |
+| Gel Polish, feet | {{price:gel-polish-feet}} |
+| French Tips | {{price:french-tips}} |
+| Nail Art | {{price:nail-art}} per nail |
+| Gel Polish Removal | {{price:gel-removal}} |
 
 You can mix these. Gel polish on both hands with one accent nail on each hand comes to {{price:gel-polish-hands + 2*nail-art}}. Gel polish with nail art on all ten nails comes to {{price:gel-polish-hands + 10*nail-art}}. The final price is confirmed on WhatsApp.
 
@@ -32,7 +32,7 @@ Nail art is charged per nail, so you decide how much you want:
 - **Simple designs:** dots, lines or small flowers
 - **Full set:** a design on every nail for a wedding or festival
 
-Send a photo of the design on WhatsApp first. The team will tell you whether the beautician can do it, how long it needs and the total price.
+Send a photo of the design on WhatsApp first. The team will tell you whether the beautician can do it and the total price.
 
 ## Is it gel polish or nail extensions?
 

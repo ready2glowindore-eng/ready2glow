@@ -20,14 +20,14 @@ Mehndi colour usually deepens over the first day or two. Apply it **1–2 days b
 
 ## Choose your style
 
-| Option | Time | Price |
-|---|---|---|
-| Guest mehndi | 15 min | {{price:guest-mehndi}} |
-| One hand | 20 min | {{price:mehndi-one-hand}} |
-| Both hands | 40 min | {{price:mehndi-both-hands}} |
-| Both hands, full | 75 min | {{price:mehndi-both-hands-full}} |
-| Feet | 40 min | {{price:mehndi-feet}} |
-| Bridal mehndi | 4–5 hr | from {{price:bridal-mehndi}} |
+| Option | Price |
+|---|---|
+| Guest mehndi | {{price:guest-mehndi}} |
+| One hand | {{price:mehndi-one-hand}} |
+| Both hands | {{price:mehndi-both-hands}} |
+| Both hands, full | {{price:mehndi-both-hands-full}} |
+| Feet | {{price:mehndi-feet}} |
+| Bridal mehndi | from {{price:bridal-mehndi}} |
 
 *The final price is confirmed on WhatsApp.* Ready to book? See our [mehndi artist at home](/mehndi-artist-at-home-indore/) page.
 

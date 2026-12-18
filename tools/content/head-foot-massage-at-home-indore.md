@@ -16,21 +16,21 @@ release: 2027-01-19
 ---
 ## Massage price list
 
-| Massage | Time | Price |
-|---|---|---|
-| Head massage, dry and quick | 15 min | {{price:head-massage-short}} |
-| Head massage with oil | 30 min | {{price:head-massage}} |
-| Foot massage | 15 min | {{price:foot-massage}} |
-| Back and shoulder massage | 20 min | {{price:back-shoulder-massage}} |
+| Massage | Price |
+|---|---|
+| Head massage, dry and quick | {{price:head-massage-short}} |
+| Head massage with oil | {{price:head-massage}} |
+| Foot massage | {{price:foot-massage}} |
+| Back and shoulder massage | {{price:back-shoulder-massage}} |
 
-Head (30 minutes), foot and shoulder massage together cost {{price:head-massage + foot-massage + back-shoulder-massage}} and take a little over an hour.
+Head massage with oil, foot and shoulder massage together cost {{price:head-massage + foot-massage + back-shoulder-massage}}.
 
 ## Which massage should you pick?
 
 - **Screen all day:** back and shoulder massage.
 - **Standing job or a day of shopping:** foot massage.
 - **Trouble switching off in the evening:** head massage with oil.
-- **Short on time:** the 15-minute head massage, added to a facial or pedicure.
+- **Short on time:** the quick dry head massage, added to a facial or pedicure.
 
 ## Head massage or hair spa?
 

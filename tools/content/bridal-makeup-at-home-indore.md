@@ -16,12 +16,12 @@ published: 2026-12-11
 ---
 ## Bridal makeup packages and prices
 
-| Look | Time | Price |
-|---|---|---|
-| Engagement / Reception Makeup | 2 hr | {{price:engagement-makeup}} |
-| Bridal Makeup | 3 hr | {{price:bridal-makeup}} |
-| HD Bridal Makeup | 3 hr | {{price:hd-bridal-makeup}} |
-| Airbrush Bridal Makeup | 3 hr | {{price:airbrush-bridal-makeup}} |
+| Look | Price |
+|---|---|
+| Engagement / Reception Makeup | {{price:engagement-makeup}} |
+| Bridal Makeup | {{price:bridal-makeup}} |
+| HD Bridal Makeup | {{price:hd-bridal-makeup}} |
+| Airbrush Bridal Makeup | {{price:airbrush-bridal-makeup}} |
 
 Bridal Makeup includes the hairstyle and draping. Prices are estimates, and the final price is confirmed on WhatsApp before you book.
 
@@ -52,9 +52,9 @@ Ask about a trial and the advance payment at the same time. The team will tell y
 2. Your outfit, ironed, with the blouse already fitted.
 3. Jewellery, dupatta, bangles and footwear in one place.
 4. A front-open or button-up top to wear during makeup.
-5. A light meal before the artist starts. Three hours is a long time to sit.
+5. A light meal before the artist starts, as you will be sitting for a while.
 
-Count backwards from the time you leave. Allow three hours for bridal makeup, and a little extra for photos and family.
+Count backwards from the time you leave. Bridal makeup is a long sitting, so start early and allow a little extra for photos and family.
 
 ## Plan the rest of your pre-wedding care
 

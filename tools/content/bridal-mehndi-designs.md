@@ -77,15 +77,15 @@ Trends change every season, but these ideas are popular right now:
 
 ## How to choose: outfit, time and comfort
 
-| Your situation | Design that usually works | Approx. time |
-|---|---|---|
-| Heavy red or maroon lehenga | Full traditional hands to elbow + feet | 4–5 hours |
-| Pastel lehenga or light saree | Arabic or minimal bridal | 1.5–3 hours |
-| Short on time | Both hands front and back, simple feet | 2 hours |
-| Engagement or roka | Front of both hands | about 40 min |
-| Guests and family | Small Arabic design per hand | about 15 min per hand |
+| Your situation | Design that usually works |
+|---|---|
+| Heavy red or maroon lehenga | Full traditional hands to elbow + feet |
+| Pastel lehenga or light saree | Arabic or minimal bridal |
+| Short on time | Both hands front and back, simple feet |
+| Engagement or roka | Front of both hands |
+| Guests and family | Small Arabic design per hand |
 
-These are rough timings. Very detailed portrait work can take longer. Plan a full afternoon for bridal mehndi and eat before you start.
+Full bridal mehndi is a long sitting, and very detailed portrait work needs even more time. Plan a full afternoon for bridal mehndi and eat before you start.
 
 A few quick rules:
 
@@ -132,9 +132,9 @@ Finish waxing, manicure and pedicure before mehndi day. Our [pre-wedding beauty 
 
 ## Frequently asked questions
 
-### How long does bridal mehndi take?
+### How should I plan my day for bridal mehndi?
 
-Full bridal mehndi on hands to elbow and feet usually takes 4–5 hours. A simple or Arabic bridal design can take less. Very detailed portrait work can take more.
+Full bridal mehndi on hands to elbow and feet is a long sitting, so keep the afternoon free and eat before you start. A simple or Arabic bridal design is quicker. Very detailed portrait work needs more time.
 
 ### Which is better for a bride, Arabic or traditional mehndi?
 

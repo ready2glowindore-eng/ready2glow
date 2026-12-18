@@ -6,7 +6,7 @@ title: Underarm Waxing: Price, Pain and Dark Underarms | Ready2Glow
 description: Which wax is best for underarms, how much it costs, how long it lasts, how to prevent bumps and what really helps with dark underarms.
 h1: Underarm Waxing: Best Wax, Price, Bumps and Dark Underarms
 crumb: Underarm Waxing Guide
-intro: It takes ten minutes, yet underarms raise more questions than any other area. Here are clear answers.
+intro: It is a small area, yet underarms raise more questions than any other area. Here are clear answers.
 image: images/underarms-waxing.jpg
 image_alt: Smooth underarm after waxing
 cards: underarms-waxing, full-arms-waxing, half-arms-waxing
