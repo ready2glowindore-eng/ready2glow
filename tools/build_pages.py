@@ -665,25 +665,31 @@ def render_pkg_card(p):
         </article>'''
 
 def render_offer_card(o, up=""):
-    """Offer card, all HTML/CSS (no poster image); bookable like any service."""
-    note = f'\n            <p class="oc-note">{E(o["note"])}</p>' if o.get("note") else ""
-    lines = "".join(f'<li><span>{E(l)}</span><span class="oc-lp">{rupee(pr)}</span></li>' for l, pr in o["lines"])
-    return f'''        <article class="svc offer-card oc-{o["group"]}" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="offers" data-group="{o["group"]}">
-          <header class="oc-head">
+    """Picture-led offer card: photo collage with name and % off, then price and buttons.
+    The list of services folds away under "What's included"."""
+    photos = [x for x in o.get("photos", []) if img_exists(x)][:3] or [o["image"]]
+    imgs = "".join(f'<img class="oc-p{n + 1}" src="{up}images/{x}" alt="" width="300" height="300" loading="lazy" decoding="async">'
+                   for n, x in enumerate(photos))
+    lines = "".join(f'<li><span>{E(l)}</span><span>{rupee(pr)}</span></li>' for l, pr in o["lines"])
+    note = f'<p class="oc-note">{E(o["note"])}</p>' if o.get("note") else ""
+    return f'''        <article class="svc offer-card" data-id="{o["id"]}" data-name="{E(o["name"])}" data-price="{o["price"]}" data-cat="offers" data-group="{o["group"]}">
+          <div class="oc-media oc-n{len(photos)}">
+            {imgs}
             <span class="oc-tag">{E(o["tag"])}</span>
-            <span class="oc-off" aria-label="{o["off"]}% off"><b>{o["off"]}%</b>OFF</span>
-            <h3 class="oc-name">{E(o["name"])}</h3>
-            <p class="oc-for">{E(o["tagline"])}</p>
-            <span class="svc-added" aria-hidden="true">✓ Added</span>
-          </header>
-          <div class="oc-body">
-            <ul class="oc-lines">{lines}</ul>
-            <div class="oc-price">
-              <div><span class="oc-lbl">Worth</span><s>{rupee(o["mrp"])}</s></div>
-              <div class="oc-now"><span class="oc-lbl">Combo price</span><strong>{rupee(o["price"])}</strong></div>
+            <span class="oc-off"><b>{o["off"]}%</b>OFF</span>
+            <div class="oc-title">
+              <h3 class="oc-name">{E(o["name"])}</h3>
+              <p class="oc-for">{E(o["tagline"])}</p>
             </div>
-            <p class="oc-save">You save {rupee(o["mrp"] - o["price"])}</p>{note}
-            <div class="svc-actions oc-actions">
+            <span class="svc-added" aria-hidden="true">✓ Added</span>
+          </div>
+          <div class="oc-body">
+            <div class="oc-price"><p><strong>{rupee(o["price"])}</strong> <s>{rupee(o["mrp"])}</s></p><span class="oc-save">You save {rupee(o["mrp"] - o["price"])}</span></div>
+            <details class="oc-inc">
+              <summary>What’s included · {len(o["lines"])} services</summary>
+              <ul>{lines}</ul>{note}
+            </details>
+            <div class="oc-actions">
               <button type="button" class="pill pill-outline js-toggle" aria-pressed="false">Add</button>
               <button type="button" class="pill pill-solid js-book">Book Now</button>
             </div>
