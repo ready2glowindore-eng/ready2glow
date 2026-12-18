@@ -723,6 +723,10 @@ def render_offers_sections(up="../"):
     </section>
 '''
 
+def home_offers_block():
+    feat = [o for o in OFFERS if o.get("featured")][:4] or OFFERS[:4]
+    return "\n".join(render_offer_card(o) for o in feat)
+
 def offers_cta_block():
     """Home page banner that sends visitors to the offers page (no cards on the home page)."""
     if not OFFERS:
@@ -929,7 +933,7 @@ def patch_index(text):
     text = gen_block(text, "reviews", reviews_block("home"))
     text = gen_block(text, "services", home_services_block())
     text = gen_block(text, "deals", "\n".join(render_pkg_card(p) for p in PACKAGES))
-    text = gen_block(text, "offers_cta", offers_cta_block())
+    text = gen_block(text, "offers", home_offers_block())
     text = gen_block(text, "popular", "\n".join(render_card(ITEM_BY_ID[i], n + 1) for n, i in enumerate(SERVICES["home_popular"])))
     # "Starting at" prices on the category tiles
     for p in PAGES:
@@ -988,7 +992,7 @@ header = between('  <header class="site-header">', "  </header>")
 tail = between("  <!-- ============ FOOTER ============ -->", "</body>", include_end=False)
 head_assets = between('  <link rel="icon" href="favicon.ico"', re.search(r'  <link rel="stylesheet" href="css/style\.css[^"]*">', index).group(0))
 
-HOME_ANCHORS = ("services", "deals", "popular", "faq", "contact", "book", "about")
+HOME_ANCHORS = ("services", "deals", "offers", "popular", "faq", "contact", "book", "about")
 
 def relink(block, up="../"):
     """Make shared HTML (written for the site root) work from a page `up` levels deep."""
