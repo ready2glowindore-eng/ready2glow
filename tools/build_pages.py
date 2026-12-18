@@ -1047,7 +1047,10 @@ def services_links_html():
 def areas_html():
     out = []
     for region, names in AREAS.items():
-        items = "".join(f"<li>{E(n)}</li>" for n in names)
+        def item(n):   # an area with its own page (tools/content/beauty-parlour-<area>-indore.md) becomes a link
+            slug = "beauty-parlour-" + re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-") + "-indore"
+            return f'<li><a href="../{slug}/">{E(n)}</a></li>' if any(c["slug"] == slug for c in CONTENT) else f"<li>{E(n)}</li>"
+        items = "".join(item(n) for n in names)
         out.append(f'        <h2 class="h-sm">{E(region)}</h2>\n        <ul class="area-list">{items}</ul>')
     return "\n".join(out)
 
@@ -1128,7 +1131,7 @@ def render_info(p):
       </div>
     </section>
 {reviews_block("about") if p["slug"] == "about-us" else ""}
-  </main>
+{children_html(p["slug"])}  </main>
 
 {page_tail}</body>
 </html>
@@ -1225,6 +1228,7 @@ def load_content():
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta["release"]):
                 raise SystemExit(f"{fn}: release must look like 2026-12-15")
             meta["published"] = meta["release"]
+        image_size(meta["image"])
         meta["body"] = m.group(2).strip()
         meta["cards"] = [c.strip() for c in meta.get("cards", "").split(",") if c.strip()]
         meta["related"] = [c.strip() for c in meta.get("related", "").split(",") if c.strip()]
@@ -1274,6 +1278,44 @@ def children_html(slug, prefix="/"):
     </section>
 '''
 
+def image_size(rel):
+    """(width, height) of a JPEG or PNG under the site root, read with the standard library."""
+    path = os.path.join(ROOT, rel.lstrip("/"))
+    if not os.path.isfile(path):
+        if os.environ.get("R2G_DRAFT"):
+            print(f"warning: missing image {rel}")
+            return 960, 540
+        raise SystemExit(f"missing image {rel}")
+    with open(path, "rb") as f:
+        data = f.read()
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    i = 2
+    while i < len(data):
+        if data[i] != 0xFF:
+            i += 1; continue
+        marker, size = data[i + 1], int.from_bytes(data[i + 2:i + 4], "big")
+        if marker in (0xC0, 0xC1, 0xC2):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        i += 2 + size
+    raise SystemExit(f"cannot read the size of {rel}")
+
+IMG_TOKEN = re.compile(r'!\[([^\]]*)\]\(/(images/[^)\s]+)(?:\s+"([^"]*)")?\)')
+
+def figure_html(alt, src, caption, indent):
+    w, h = image_size(src)
+    cap = f"<figcaption>{md_inline(caption)}</figcaption>" if caption else ""
+    return (f'{indent}<figure class="article-fig"><a class="js-zoom" href="/{src}">'
+            f'<img src="/{src}" alt="{E(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>{cap}</figure>')
+
+def toc_html(md):
+    """Clickable contents list for long pages (4 or more sections)."""
+    heads = [h.strip() for h in re.findall(r"^## (.+)$", md, re.M)]
+    if len(heads) < 4:
+        return ""
+    items = "".join(f'<li><a href="#{anchor_id(h)}">{md_inline(h)}</a></li>' for h in heads)
+    return f'        <details class="toc" open><summary>In this guide</summary><ol>{items}</ol></details>\n'
+
 def md_inline(t):
     t = E(t, quote=False)
     def link(m):
@@ -1305,10 +1347,14 @@ def md_to_html(md, indent="        "):
         ln = lines[i].rstrip()
         if not ln.strip():
             flush(); i += 1; continue
-        img = re.fullmatch(r"!\[([^\]]*)\]\(/(images/[^)\s]+)\)", ln)
-        if img:   # ![alt](/images/file.jpg) on its own line, 960x540
+        imgs = IMG_TOKEN.findall(ln)
+        if imgs and not IMG_TOKEN.sub("", ln).strip():
+            # ![alt](/images/file.jpg "optional caption") alone on a line; two or more on one line make a gallery
             flush()
-            out.append(f'{indent}<img class="article-img" src="/{img.group(2)}" alt="{E(img.group(1))}" width="960" height="540" loading="lazy" decoding="async">')
+            if len(imgs) == 1:
+                out.append(figure_html(*imgs[0], indent))
+            else:
+                out.append(f'{indent}<div class="article-gallery">\n' + "\n".join(figure_html(*x, indent + "  ") for x in imgs) + f"\n{indent}</div>")
             i += 1; continue
         if ln.startswith("## "):
             flush(); t = ln[3:].strip()
@@ -1482,7 +1528,7 @@ def render_content(p, all_content):
 {cards_block}
     <section class="section">
       <div class="container prose article">
-{md_to_html(body_md)}
+{toc_html(body_md)}{md_to_html(body_md)}
       </div>
     </section>
 
@@ -1523,6 +1569,7 @@ def render_blog_index(articles):
     title = "Beauty Guides & Tips | Ready2Glow Blog"
     desc = "Practical guides on facials, waxing, threading, pre-wedding prep and booking a home salon for women in Indore."
     items = "\n".join(f'''        <article class="post-card">
+          <a class="post-thumb" href="{a["slug"][len("blog/"):]}/" tabindex="-1" aria-hidden="true"><img src="../{a["image"]}" alt="" width="320" height="180" loading="lazy" decoding="async"></a>
           <h2 class="h-xs"><a href="{a["slug"][len("blog/"):]}/">{E(a["h1"])}</a></h2>
           <p>{E(a["description"])}</p>
         </article>''' for a in articles)

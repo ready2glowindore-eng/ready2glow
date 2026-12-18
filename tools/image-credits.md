@@ -37,3 +37,8 @@ Blog photos added on 7 December 2026, all CC0.
 | images/blog-winter-moisturise.jpg | stocksnap (CC0) | https://stocksnap.io/photo/woman-skin-FA7UVQPL7W |
 | images/blog-mehndi.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/6039732/photo-image-public-domain-hand-celebration |
 | images/blog-mehndi-hands.jpg | rawpixel (CC0) | https://www.rawpixel.com/image/6036592/photo-image-background-public-domain-hand |
+| images/blog-mehndi-front-hand.jpg | stocksnap (cc0) | https://stocksnap.io/photo/henna-tattoos-617D5C3D03 |
+| images/blog-mehndi-feet.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/3284591/free-photo-image-foot-woman-philippines |
+| images/blog-pedicure-soak.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5960380/free-public-domain-cc0-photo |
+| images/blog-pedicure-polish.jpg | rawpixel (cc0) | https://www.rawpixel.com/image/5917999/image-public-domain-people-red |
+| images/blog-beauty-tools.jpg | stocksnap (cc0) | https://stocksnap.io/photo/makeup-brush-PZ0Z7K0JRR |

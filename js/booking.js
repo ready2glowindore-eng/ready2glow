@@ -595,6 +595,30 @@
     $('.js-cat-next').addEventListener('click', function () { step(1); });
   })();
 
+  /* ---------- Article photos: tap to enlarge ---------- */
+  (function initZoom() {
+    var box;
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('.js-zoom');
+      if (!link || typeof HTMLDialogElement !== 'function') return;   // old browsers just open the photo
+      e.preventDefault();
+      var img = link.querySelector('img');
+      if (!box) {
+        box = document.createElement('dialog');
+        box.className = 'lightbox';
+        box.innerHTML = '<button type="button" aria-label="Close photo">×</button><img alt=""><p></p>';
+        box.addEventListener('click', function () { box.close(); });
+        document.body.appendChild(box);
+      }
+      var cap = link.parentNode.querySelector('figcaption');
+      box.querySelector('img').src = link.getAttribute('href');
+      box.querySelector('img').alt = img ? img.alt : '';
+      box.querySelector('p').textContent = cap ? cap.textContent : (img ? img.alt : '');
+      box.showModal();
+      track('photo_zoom');
+    });
+  })();
+
   /* ---------- Init ---------- */
   $$('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   render();
