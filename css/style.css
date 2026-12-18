@@ -842,3 +842,50 @@ body.has-selection .toast { bottom: 96px; }
 .offer-group-note { color: var(--ink-2); font-size: 13.5px; margin: 4px 0 20px; }
 .offer-small { margin-top: 40px; font-size: 12px; color: var(--muted); text-align: center; }
 .section-offers .center { margin-top: 30px; }
+
+/* Home page banner linking to the offers page */
+.offers-cta {
+  display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 28px; overflow: hidden;
+  background: linear-gradient(120deg, var(--magenta-b), var(--magenta-a)); color: #fff; border-radius: 20px;
+  padding: 36px 40px; box-shadow: 0 14px 40px rgba(176, 18, 143, .25);
+}
+.ocb-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .9; }
+.ocb-title { color: #fff; font-size: clamp(26px, 3.2vw, 38px); font-weight: 800; line-height: 1.15; margin-top: 6px; }
+.ocb-sub { font-size: 15px; opacity: .95; margin-top: 8px; max-width: 460px; }
+.ocb-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.ocb-chip {
+  color: #fff; text-decoration: none; font-size: 12.5px; font-weight: 600; padding: 7px 14px; border-radius: 999px;
+  background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .5); transition: background .15s, color .15s;
+}
+.ocb-chip:hover { background: #fff; color: var(--pink); }
+.ocb-btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; background: #fff; color: var(--pink);
+  font-weight: 700; font-size: 15px; text-decoration: none; padding: 13px 28px; border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .18); transition: transform .15s;
+}
+.ocb-btn:hover { transform: translateY(-2px); }
+.ocb-pics { position: relative; display: flex; justify-content: center; align-items: center; min-height: 220px; }
+.ocb-pics img {
+  width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 5px solid #fff;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .25); margin-left: -34px;
+}
+.ocb-pics img:first-child { margin-left: 0; }
+.ocb-pics img:nth-child(2) { width: 180px; height: 180px; z-index: 1; }
+.ocb-badge {
+  position: absolute; z-index: 2; top: 6px; right: 10%; width: 76px; height: 76px; border-radius: 50%;
+  background: var(--yellow); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; line-height: 1; transform: rotate(-10deg); box-shadow: 0 6px 16px rgba(0, 0, 0, .2);
+}
+.ocb-badge b { font-size: 24px; font-weight: 800; margin-bottom: 2px; }
+@media (max-width: 860px) {
+  .offers-cta { grid-template-columns: 1fr; padding: 28px 22px; text-align: center; gap: 18px; }
+  .ocb-sub { margin-left: auto; margin-right: auto; }
+  .ocb-chips { justify-content: center; }
+  .ocb-pics { order: -1; min-height: 0; }
+  .ocb-pics img { width: 96px; height: 96px; margin-left: -24px; border-width: 4px; }
+  .ocb-pics img:nth-child(2) { width: 116px; height: 116px; }
+  .ocb-badge { width: 60px; height: 60px; top: -4px; right: 6%; }
+  .ocb-badge b { font-size: 19px; }
+}
+.offer-group { scroll-margin-top: calc(var(--header-h) + 16px); }
+.ocb-title { text-wrap: balance; }

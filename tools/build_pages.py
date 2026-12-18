@@ -11,6 +11,7 @@ Usage (from the project root):   python3 tools/build_pages.py
 Re-run it whenever you change services or prices in index.html.
 """
 import html
+import hashlib
 import json
 import os
 import re
@@ -722,9 +723,25 @@ def render_offers_sections(up="../"):
     </section>
 '''
 
-def home_offers_block():
-    feat = [o for o in OFFERS if o.get("featured")][:4] or OFFERS[:4]
-    return "\n".join(render_offer_card(o) for o in feat)
+def offers_cta_block():
+    """Home page banner that sends visitors to the offers page (no cards on the home page)."""
+    if not OFFERS:
+        return ""
+    best = max(o["off"] for o in OFFERS)
+    cheapest = min(OFFERS, key=lambda o: o["price"])
+    pics = [o["photos"][0] for o in OFFERS if o.get("featured") and o.get("photos")][:3]
+    imgs = "".join(f'<img src="images/{x}" alt="" width="300" height="300" loading="lazy" decoding="async">' for x in pics)
+    links = "".join(f'<a class="ocb-chip" href="{OFFERS_SLUG}/#offers-{g["id"]}">{E(g["name"].replace(" Combos", ""))}</a>' for g in OFFER_GROUPS)
+    return f'''        <div class="offers-cta">
+          <div class="ocb-text">
+            <p class="ocb-eyebrow">{len(OFFERS)} Combo Offers</p>
+            <h2 class="ocb-title">Book More, Save up to {best}%</h2>
+            <p class="ocb-sub">Combos for grooming, glow, weddings and pamper days – from just {rupee(cheapest["price"])}.</p>
+            <div class="ocb-chips">{links}</div>
+            <a class="ocb-btn" href="{OFFERS_SLUG}/">View All Offers <span aria-hidden="true">→</span></a>
+          </div>
+          <a class="ocb-pics" href="{OFFERS_SLUG}/" aria-label="See all combo offers">{imgs}<span class="ocb-badge"><b>{best}%</b>OFF</span></a>
+        </div>'''
 
 def render_offer_row(o, up):
     s = E(" ".join([o["name"], o["tagline"], o["desc"], "combo offer deal package"]).lower())
@@ -897,11 +914,22 @@ def tile_price(text, slug, label, price):
     return re.sub(rf'(<a class="cat-tile" href="{slug}/">.*?<span class="cat-from">)[^<]*<b>₹[\d,]+(</b>)',
                   lambda m: f"{m.group(1)}{E(label)} <b>{rupee(price)}{m.group(2)}", text, count=1, flags=re.S)
 
+def asset_versions(text):
+    """Add ?v=<hash of the file> to the stylesheet and script links, so browsers fetch new files after a change."""
+    def fix(m):
+        path = os.path.join(ROOT, m.group(2))
+        if not os.path.exists(path):
+            return m.group(0)
+        v = hashlib.md5(open(path, "rb").read()).hexdigest()[:8]
+        return f'{m.group(1)}{m.group(2)}?v={v}"'
+    return re.sub(r'((?:href|src)=")((?:css|js)/[\w.-]+\.(?:css|js))(?:\?v=\w+)?"', fix, text)
+
 def patch_index(text):
+    text = asset_versions(text)
     text = gen_block(text, "reviews", reviews_block("home"))
     text = gen_block(text, "services", home_services_block())
     text = gen_block(text, "deals", "\n".join(render_pkg_card(p) for p in PACKAGES))
-    text = gen_block(text, "offers", home_offers_block())
+    text = gen_block(text, "offers_cta", offers_cta_block())
     text = gen_block(text, "popular", "\n".join(render_card(ITEM_BY_ID[i], n + 1) for n, i in enumerate(SERVICES["home_popular"])))
     # "Starting at" prices on the category tiles
     for p in PAGES:
@@ -958,9 +986,9 @@ gtm_head = between("  <!-- Google Tag Manager -->", "<!-- End Google Tag Manager
 gtm_body = between("  <!-- Google Tag Manager (noscript) -->", "<!-- End Google Tag Manager (noscript) -->")
 header = between('  <header class="site-header">', "  </header>")
 tail = between("  <!-- ============ FOOTER ============ -->", "</body>", include_end=False)
-head_assets = between('  <link rel="icon" href="favicon.ico"', '  <link rel="stylesheet" href="css/style.css">')
+head_assets = between('  <link rel="icon" href="favicon.ico"', re.search(r'  <link rel="stylesheet" href="css/style\.css[^"]*">', index).group(0))
 
-HOME_ANCHORS = ("services", "deals", "offers", "popular", "faq", "contact", "book", "about")
+HOME_ANCHORS = ("services", "deals", "popular", "faq", "contact", "book", "about")
 
 def relink(block, up="../"):
     """Make shared HTML (written for the site root) work from a page `up` levels deep."""
