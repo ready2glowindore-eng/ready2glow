@@ -86,7 +86,7 @@ At home between facials, use a gentle cleanser instead of a harsh face wash, moi
 
 ## Book a facial at home in Indore
 
-Add the facial you want to your booking above, choose your date and time, and send the request on WhatsApp. The beautician brings the products, towels and disposable items. You just need a bed or reclining chair, a pillow and access to water. See all [facial and cleanup services](/facial-cleanup-at-home-indore/).
+Add the facial you want to your booking above, enter your name, and send the request on WhatsApp, where we agree the date and time. The beautician brings the products, towels and disposable items. You just need a bed or reclining chair, a pillow and access to water. See all [facial and cleanup services](/facial-cleanup-at-home-indore/).
 
 ## Frequently asked questions
 

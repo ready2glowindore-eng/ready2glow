@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://ready2glow.in/"
 # Today in India. R2G_DATE=2027-12-31 builds the site as it will look on that day (used by tools/preview.sh).
 TODAY = os.environ.get("R2G_DATE") or datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
-PRIVACY_UPDATED = "11 December 2026"  # change only when the policy text changes
+PRIVACY_UPDATED = "19 December 2026"  # change only when the policy text changes
 E = html.escape
 
 # --------------------------------------------------------------------------
@@ -56,7 +56,7 @@ It is a glow treatment, not a permanent skin-lightening one. Our [body polishing
         "aftercare": ["Avoid direct sun and heavy makeup for 24 hours.", "Don't use scrubs or face wash with strong actives for 2 days.", "Drink plenty of water and keep your skin moisturised.", "Book your facial 2–3 days before an event, not on the same day."],
         "faqs": [
             ("How often should I get a facial or cleanup?", "A cleanup every 3–4 weeks is ideal for most people. A facial such as fruit or gold facial can be done once a month or before special occasions."),
-            ("Is a home facial suitable for sensitive skin?", "Yes. Tell us about sensitivity, allergies or acne in the booking form's additional instructions and our beautician will choose suitable products and skip harsh steps."),
+            ("Is a home facial suitable for sensitive skin?", "Yes. Tell us about sensitivity, allergies or acne on WhatsApp and our beautician will choose suitable products and skip harsh steps."),
             ("What do I need to arrange at home?", "Just a bed or reclining chair, a pillow and access to water. Our beautician brings the products, towels and disposable items."),
             ("How long does a facial at home take?", "A cleanup takes about 45 minutes and a facial between 60 and 75 minutes, depending on the service you choose."),
         ],
@@ -160,7 +160,7 @@ A classic manicure and a classic pedicure cost {{price:manicure + pedicure}} whe
         "name": "Hair Care",
         "from": ("Hair spa from", "hair-spa"),
         "title": "Hair Spa at Home in Indore – Keratin, Colour | Ready2Glow",
-        "description": "Hair spa, keratin and hair colour at home for women in Indore, plus cuts and styling. See prices and times, choose your slot and book on WhatsApp.",
+        "description": "Hair spa, keratin and hair colour at home for women in Indore, plus cuts and styling. See prices and how long each takes, and book on WhatsApp.",
         "h1": "Hair Spa & Hair Care at Home in Indore",
         "intro": "Soft, shiny, healthy hair without stepping out. Ready2Glow brings deep-conditioning hair spas, stress-relieving head massages and stylish hair cuts to your home anywhere in Indore.",
         "guide_title": "Hair services",
@@ -245,8 +245,8 @@ The final price is confirmed on WhatsApp.
         "aftercare": ["Remove makeup gently with a cleanser or micellar water before sleeping.", "Moisturise well after removing makeup.", "For an event, book 2–3 days ahead so we can confirm your preferred time."],
         "faqs": [
             ("How early should I book a makeup artist?", "For weddings and festival dates, book 3–7 days in advance. For other days, 1–2 days' notice is usually enough."),
-            ("Do you use my makeup or yours?", "Our artist brings professional products. If you have allergies or prefer your own products, mention it in the booking form."),
-            ("Can you do makeup for more than one person?", "Yes. Add the services for each person to your booking and mention the number of people in the additional instructions."),
+            ("Do you use my makeup or yours?", "Our artist brings professional products. If you have allergies or prefer your own products, tell us on WhatsApp."),
+            ("Can you do makeup for more than one person?", "Yes. Add the services for each person to your booking and tell us the number of people on WhatsApp."),
         ],
     },
 ]
@@ -296,11 +296,11 @@ INFO_PAGES = [
         "schema_type": "WebPage",
         "body": "{areas_html}" + """
         <h2 class="h-sm">Don’t see your area?</h2>
-        <p>We are growing across Indore. Add your locality in the booking form and our team will tell you on WhatsApp if a beautician is available for your area and time slot.</p>
+        <p>We are growing across Indore. Send us your locality on WhatsApp and our team will tell you if a beautician is available for your area and time.</p>
         <h2 class="h-sm">How we plan a visit to your area</h2>
         <ul class="tick-list">
           <li><strong>Timings</strong> – appointments run from 8 AM to 8 PM, all seven days.</li>
-          <li><strong>Your locality</strong> – add a nearby landmark in the booking form so the beautician can find you easily.</li>
+          <li><strong>Your locality</strong> – add your address in the booking form, or send a landmark on WhatsApp, so the beautician can find you easily.</li>
           <li><strong>Your slot</strong> – the team checks who is available near you and confirms on WhatsApp. If your time is taken, they suggest another.</li>
           <li><strong>Final price</strong> – it is confirmed on WhatsApp before the visit, so there are no surprises at the door.</li>
           <li><strong>Busy dates</strong> – for weddings and festivals, book 3–7 days ahead.</li>
@@ -319,9 +319,9 @@ INFO_PAGES = [
         "schema_type": "AboutPage",
         "body": """
         <h2 class="h-sm">What we do</h2>
-        <p>We offer {services_links} at home. You choose the services you want, pick a date and time, and a trained beautician arrives at your door with everything needed for the appointment.</p>
+        <p>We offer {services_links} at home. You choose the services you want, agree a date and time with us on WhatsApp, and a trained beautician arrives at your door with everything needed for the appointment.</p>
         <h2 class="h-sm">Who comes to your home?</h2>
-        <p>A female beautician. Our team matches your booking to a beautician who does the services you chose, then confirms her visit and time on WhatsApp. If you liked someone who visited before, mention her name in the booking form and we will check if she is free.</p>
+        <p>A female beautician. Our team matches your booking to a beautician who does the services you chose, then confirms her visit and time on WhatsApp. If you liked someone who visited before, mention her name on WhatsApp and we will check if she is free.</p>
         <p>First time booking a beautician at home? Read our <a href="../blog/is-home-salon-service-safe/">home salon safety checklist</a> and <a href="../blog/home-beauty-parlour-indore/">first-visit guide</a>.</p>
         <h2 class="h-sm">Our promise</h2>
         <ul class="tick-list">
@@ -333,9 +333,9 @@ INFO_PAGES = [
         <h2 class="h-sm">How booking works</h2>
         <ol class="step-list">
           <li>Add the services you want to your booking.</li>
-          <li>Enter your name, phone, area and preferred slot.</li>
+          <li>Enter your name. You can add your address too.</li>
           <li>WhatsApp opens with your booking request – just press Send.</li>
-          <li>Our team replies to confirm your beautician and time.</li>
+          <li>Our team replies to fix the date and time and confirm your beautician.</li>
         </ol>
         <h2 class="h-sm">Find us on Google</h2>
         <p>You can see Ready2Glow on <a href="https://maps.app.goo.gl/eJLZRbQXYgYMX61b9" target="_blank" rel="noopener">Google Maps</a>. If we have visited you, an honest review there helps other women in Indore decide.</p>
@@ -385,15 +385,15 @@ INFO_PAGES = [
         "body": """
         <p><em>Last updated: {today_long}</em></p>
         <h2 class="h-sm">Information you share</h2>
-        <p>When you book, the booking form asks for your name, mobile number, area in Indore, preferred date and time, and any instructions you choose to add. This information is <strong>not sent to or stored on our website’s servers</strong>. It is placed into a WhatsApp message on your own device, and it is only shared with us if you choose to press Send in WhatsApp.</p>
+        <p>When you book, the booking form asks for your name and, if you want to add it, your address. This information is <strong>not sent to or stored on our website’s servers</strong>. It is placed into a WhatsApp message on your own device, and it is only shared with us if you choose to press Send in WhatsApp. When you send it, we also see your WhatsApp number and anything else you write in the chat, such as your preferred date and time.</p>
         <h2 class="h-sm">How we use it</h2>
-        <p>We use the details in your WhatsApp message only to confirm and provide your appointment, contact you about it, and reply to your questions. We do not sell or rent your information.</p>
+        <p>We use the details in your WhatsApp messages only to confirm and provide your appointment, contact you about it, and reply to your questions. We do not sell or rent your information.</p>
         <h2 class="h-sm">WhatsApp</h2>
         <p>Messages you send us are delivered through WhatsApp, which is operated by WhatsApp LLC under its own privacy policy and terms.</p>
         <h2 class="h-sm">Information stored in your browser</h2>
-        <p>To keep your selected services while you browse, the website stores the list of selected services in your browser’s local storage. It does not include your name or phone number, and you can clear it at any time by removing the services or clearing your browser data.</p>
+        <p>To keep your selected services while you browse, the website stores the list of selected services in your browser’s local storage. It does not include your name or address, and you can clear it at any time by removing the services or clearing your browser data.</p>
         <h2 class="h-sm">Website analytics</h2>
-        <p>We use Google Tag Manager and Google Analytics to understand how the website is used, such as which pages are visited, which services are added to a booking request, and whether the WhatsApp or call buttons are tapped. Google Analytics uses cookies and receives technical details such as your device type and approximate location. We do not send it your name, phone number, locality or instructions from the booking form. You can block analytics cookies in your browser settings.</p>
+        <p>We use Google Tag Manager and Google Analytics to understand how the website is used, such as which pages are visited, which services are added to a booking request, and whether the WhatsApp or call buttons are tapped. Google Analytics uses cookies and receives technical details such as your device type and approximate location. We do not send it the name or address you enter in the booking form. You can block analytics cookies in your browser settings.</p>
         <h2 class="h-sm">Third-party services</h2>
         <p>The website loads fonts from Google Fonts, which may receive your IP address as part of delivering the font files. The site is hosted on GitHub Pages.</p>
         <h2 class="h-sm">Contact</h2>

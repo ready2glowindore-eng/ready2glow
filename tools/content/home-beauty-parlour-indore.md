@@ -56,9 +56,9 @@ Go for **Party Ready** ({{price:pkg-party-ready}}, about 2 hours 45 minutes): go
 ## Your appointment in four steps
 
 1. Add services to your booking on the website.
-2. Fill in your name, number, area and preferred slot.
+2. Tap Book Now and enter your name. The address is optional.
 3. Press Send on the WhatsApp message that opens.
-4. Wait for our team to confirm your beautician and time.
+4. Agree the date and time in the chat, and wait for our team to confirm.
 
 ## A quick hygiene check
 

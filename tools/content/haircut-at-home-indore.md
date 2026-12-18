@@ -69,8 +69,8 @@ Yes, clean and dry hair is easiest to cut evenly. Skip heavy oil that day.
 
 ### Can my mother and I both book a haircut?
 
-Yes. Add the cut each person wants and mention the number of people in the booking form.
+Yes. Add the cut each person wants and tell us the number of people on WhatsApp.
 
 ### Can I book only a blow dry or a hairstyle?
 
-Yes. Add the service you need and choose a time that finishes before you have to leave.
+Yes. Add the service you need and tell us on WhatsApp when you have to leave.

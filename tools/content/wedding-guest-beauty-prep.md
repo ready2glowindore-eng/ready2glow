@@ -66,7 +66,7 @@ Share a photo of your outfit when you book. It helps plan the look.
 
 ## Getting ready with family
 
-If several women in the family need makeup or draping, add the services for each person to one booking and mention the number of people in the additional instructions. Our team will confirm on WhatsApp how many people can be done for your time slot.
+If several women in the family need makeup or draping, add the services for each person to one booking and tell us the number of people on WhatsApp. Our team will confirm how many people can be done in your time.
 
 ## Booking tips for wedding season
 

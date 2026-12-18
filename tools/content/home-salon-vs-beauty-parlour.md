@@ -98,7 +98,7 @@ Book with a provider that has clear contact details and confirms the appointment
 
 ### Can I book for more than one person at home?
 
-Yes. Add the services for each person and mention the number of people in the booking form's additional instructions.
+Yes. Add the services for each person and tell us the number of people on WhatsApp.
 
 ### Which services work best at home?
 

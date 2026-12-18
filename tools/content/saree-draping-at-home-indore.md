@@ -71,7 +71,7 @@ Getting ready for a big event? See our [beauty packages](/beauty-packages-indore
 
 ## Draping for the whole family
 
-Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and mention the number of people and the time everyone must be ready in **Additional Instructions**. Our team will confirm the plan on WhatsApp.
+Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and tell us on WhatsApp the number of people and the time everyone must be ready. Our team will confirm the plan there.
 
 Is the bride getting ready at the same address? See [bridal makeup at home](/bridal-makeup-at-home-indore/), which includes draping.
 
@@ -85,9 +85,9 @@ Is the bride getting ready at the same address? See [bridal makeup at home](/bri
 ## How to book
 
 1. Add **Saree Draping** (and any other services) to your booking.
-2. Enter your name, phone number, area in Indore, date and time.
-3. In Additional Instructions, mention the draping style, number of people and the function time.
-4. WhatsApp opens with your request – press Send.
+2. Tap **Book Now** and enter your name. The address is optional.
+3. WhatsApp opens with your request – press Send.
+4. Tell us the date, function time, draping style and number of people in the chat.
 5. Our team replies to confirm your slot.
 
 We cover homes across Indore, from Vijay Nagar and Palasia to Bhawarkuan, Rau and Annapurna – see all [areas we serve](/areas-we-serve-indore/). Prices for every service are on our [full price list](/home-salon-price-list-indore/).
@@ -112,4 +112,4 @@ For wedding and festival dates, book 3–7 days in advance. For other days, 1–
 
 ### Kya ek hi visit mein ghar ki sabhi ladies ki saree drape ho sakti hai?
 
-Mention the number of people in Additional Instructions when you book, and our team will confirm on WhatsApp.
+Tell us the number of people on WhatsApp when you book, and our team will confirm.

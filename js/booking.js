@@ -9,15 +9,12 @@
 
   var WHATSAPP_NUMBER = '918820369048';
   var STORAGE_KEY = 'r2g-selected-v2';
-  var SLOT_START = 8 * 60;   // 8:00 AM
-  var SLOT_END = 20 * 60;    // 8:00 PM
-  var SLOT_STEP = 30;        // minutes
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
   /* ---------- Analytics (Google Tag Manager) ----------
-     Never pass the customer's name, phone, area or notes here. */
+     Never pass the customer's name or address here. */
   function track(event, data) {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(Object.assign({ event: event, page_path: location.pathname }, data || {}));
@@ -97,23 +94,6 @@
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
-  }
-  function formatTime(mins) {
-    var h = Math.floor(mins / 60), m = mins % 60;
-    var suffix = h >= 12 ? 'PM' : 'AM';
-    var h12 = h % 12 === 0 ? 12 : h % 12;
-    return h12 + ':' + (m < 10 ? '0' : '') + m + ' ' + suffix;
-  }
-  function parseLocalDate(value) {           // "2026-11-15" -> local Date (avoids UTC shift)
-    var p = value.split('-');
-    return new Date(+p[0], +p[1] - 1, +p[2]);
-  }
-  function formatDate(value) {
-    return parseLocalDate(value).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-  }
-  function todayISO() {
-    var d = new Date();
-    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
 
   /* ---------- Rendering ---------- */
@@ -215,27 +195,10 @@
   modal.addEventListener('click', function (e) { if (e.target === modal) closeBooking(); }); // backdrop click
 
   /* ---------- Form setup ---------- */
-  (function initForm() {
-    var timeSel = $('#bf-time');
-    for (var m = SLOT_START; m <= SLOT_END; m += SLOT_STEP) {
-      var opt = document.createElement('option');
-      opt.value = String(m);
-      opt.textContent = formatTime(m);
-      timeSel.appendChild(opt);
-    }
-    var dateInput = $('#bf-date');
-    dateInput.min = todayISO();
-    var max = new Date(); max.setDate(max.getDate() + 90);
-    dateInput.max = max.getFullYear() + '-' + String(max.getMonth() + 1).padStart(2, '0') + '-' + String(max.getDate()).padStart(2, '0');
-
-    // Keep phone input numeric
-    $('#bf-phone').addEventListener('input', function (e) { e.target.value = e.target.value.replace(/[^\d+\s]/g, ''); });
-    // Clear field error on edit
-    $$('input, select, textarea', form).forEach(function (el) {
-      el.addEventListener('input', function () { setError(el.name, ''); });
-      el.addEventListener('change', function () { setError(el.name, ''); });
-    });
-  })();
+  // Clear field error on edit
+  $$('input', form).forEach(function (el) {
+    el.addEventListener('input', function () { setError(el.name, ''); });
+  });
 
   function setError(name, msg) {
     var input = form.elements[name];
@@ -247,73 +210,45 @@
     input.setAttribute('aria-invalid', msg ? 'true' : 'false');
   }
 
-  function normalisePhone(raw) {
-    var digits = raw.replace(/\D/g, '');
-    if (digits.length === 12 && digits.indexOf('91') === 0) digits = digits.slice(2);
-    if (digits.length === 11 && digits.charAt(0) === '0') digits = digits.slice(1);
-    return digits;
-  }
-
+  // Only the name is required. WhatsApp shows us the customer's number, and the
+  // date and time are agreed in the chat.
   function validate() {
-    var data = {
-      name: form.elements.name.value.trim().replace(/\s+/g, ' '),
-      phone: normalisePhone(form.elements.phone.value),
-      date: form.elements.date.value,
-      time: form.elements.time.value,
-      area: form.elements.area.value.trim().replace(/\s+/g, ' '),
-      notes: form.elements.notes.value.trim()
-    };
-    var errors = {};
-    if (data.name.length < 2) errors.name = 'Please enter your name.';
-    if (!/^[6-9]\d{9}$/.test(data.phone)) errors.phone = 'Please enter a valid 10-digit Indian mobile number.';
-    if (!data.date) errors.date = 'Please choose a date.';
-    else if (data.date < todayISO()) errors.date = 'Please choose today or a future date.';
-    if (!data.time) errors.time = 'Please choose a time.';
-    else if (data.date === todayISO()) {
-      var now = new Date();
-      if (+data.time <= now.getHours() * 60 + now.getMinutes()) errors.time = 'This time has passed – please pick a later slot.';
-    }
-    if (data.area.length < 2) errors.area = 'Please enter your area or locality.';
-
-    ['name', 'phone', 'date', 'time', 'area'].forEach(function (k) { setError(k, errors[k] || ''); });
-    var firstBad = Object.keys(errors)[0];
-    if (firstBad) form.elements[firstBad].focus();
-    return firstBad ? null : data;
+    var clean = function (el) { return el.value.trim().replace(/\s+/g, ' '); };
+    var data = { name: clean(form.elements.name), address: clean(form.elements.address) };
+    var ok = data.name.length >= 2;
+    setError('name', ok ? '' : 'Please enter your name.');
+    if (!ok) form.elements.name.focus();
+    return ok ? data : null;
   }
 
   /* ---------- WhatsApp message ---------- */
   function buildMessage(d) {
     var items = selectedItems();
-    var location = /indore/i.test(d.area) ? d.area : d.area + ', Indore';
     var lines = [
       'Hello Ready2Glow! 💗',
       '',
       'I would like to book a home beauty appointment.',
       '',
-      'My Details:',
-      'Name: ' + d.name,
-      'Phone: ' + d.phone,
-      'Location: ' + location,
-      '',
-      'Selected Services:'
+      'Name: ' + d.name
     ];
+    if (d.address) lines.push('Address: ' + d.address);
+    lines.push('', 'Selected Services:');
     items.forEach(function (s, i) { lines.push((i + 1) + '. ' + s.name + ' – ' + rupee(s.price)); });
     lines.push(
       '',
       'Estimated Total: ' + rupee(total()),
       '',
-      'Preferred Date: ' + formatDate(d.date),
-      'Preferred Time: ' + formatTime(+d.time)
+      'Please tell me which date and time are available.',
+      '',
+      'Thank you!'
     );
-    if (d.notes) lines.push('', 'Additional Instructions: ' + d.notes);
-    lines.push('', 'Please confirm availability for my appointment.', '', 'Thank you!');
     return lines.join('\n');
   }
   function whatsappUrl(message) {
     return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
   }
 
-  // The full booking link holds the customer's name and phone, so it is kept out of the
+  // The full booking link holds the customer's name and address, so it is kept out of the
   // page's links (analytics records the address of clicked links).
   var lastBookingUrl = '';
 

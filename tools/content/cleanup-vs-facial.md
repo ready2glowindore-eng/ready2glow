@@ -64,11 +64,11 @@ Neither is "better". They do different jobs. Use these simple rules:
 
 ### Cleanup or facial for oily skin?
 
-For oily skin, a regular cleanup is often the more practical choice because it focuses on clearing oil and dead skin from pores. You can still enjoy a facial before events. Just mention that your skin is oily in your booking notes. If you have active acne, painful breakouts or a skin condition, ask a dermatologist first.
+For oily skin, a regular cleanup is often the more practical choice because it focuses on clearing oil and dead skin from pores. You can still enjoy a facial before events. Just mention that your skin is oily on WhatsApp when you book. If you have active acne, painful breakouts or a skin condition, ask a dermatologist first.
 
 ### For sensitive skin
 
-Mention sensitivity, allergies or acne in the booking form's **Additional Instructions**, so the beautician can choose suitable products and skip harsh steps. If you've reacted to a product before, tell us its name.
+Mention sensitivity, allergies or acne on WhatsApp when you book, so the beautician can choose suitable products and skip harsh steps. If you've reacted to a product before, tell us its name.
 
 ## Cleanup vs facial vs D-Tan
 
@@ -110,7 +110,7 @@ A few more tips:
 
 ## Book a cleanup or facial at home in Indore
 
-Still not sure? Book a cleanup if it's routine care, or a facial if you want glow. You can also add a note in the booking form and we'll help you choose on WhatsApp. See [facial and cleanup prices and book at home](/facial-cleanup-at-home-indore/), or pair it with the [Glow Essentials package](/beauty-packages-indore/) (cleanup, eyebrow and upper lip threading, full arms waxing).
+Still not sure? Book a cleanup if it's routine care, or a facial if you want glow. You can also ask us on WhatsApp and we'll help you choose. See [facial and cleanup prices and book at home](/facial-cleanup-at-home-indore/), or pair it with the [Glow Essentials package](/beauty-packages-indore/) (cleanup, eyebrow and upper lip threading, full arms waxing).
 
 ## Frequently asked questions
 

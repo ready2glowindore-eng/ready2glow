@@ -37,7 +37,7 @@ A gentle scrub or loofah a day or two before helps lift dead skin, so hair comes
 
 ### 5. Tell us what we need to know
 
-Mention sensitive skin, allergies or a past reaction in the **Additional Instructions** box of the booking form. That helps the beautician take extra care.
+Mention sensitive skin, allergies or a past reaction on WhatsApp when you book. That helps the beautician take extra care.
 
 ### 6. Set up your space (for home waxing)
 

@@ -156,7 +156,7 @@
       "name": "Kya ek hi visit mein ghar ki sabhi ladies ki saree drape ho sakti hai?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mention the number of people in Additional Instructions when you book, and our team will confirm on WhatsApp."
+        "text": "Tell us the number of people on WhatsApp when you book, and our team will confirm."
       }
     }
   ]
@@ -317,12 +317,12 @@
         <p>For a function, a <a href="/facial-cleanup-at-home-indore/">gold facial a few days before</a> (₹1,099) and neat <a href="/threading-at-home-indore/">eyebrow threading</a> (₹59) help your makeup sit better. Book the facial 2–3 days before the event, not on the same day.</p>
         <p>Getting ready for a big event? See our <a href="/beauty-packages-indore/">beauty packages</a> – one of them combines Gold Facial + Party Makeup + Saree Draping.</p>
         <h2 class="h-sm" id="draping-for-the-whole-family">Draping for the whole family</h2>
-        <p>Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and mention the number of people and the time everyone must be ready in <strong>Additional Instructions</strong>. Our team will confirm the plan on WhatsApp.</p>
+        <p>Weddings often mean several sarees to drape on the same day. Each one takes about 20 minutes, so five people need close to two hours with one beautician. Add Saree Draping to your booking and tell us on WhatsApp the number of people and the time everyone must be ready. Our team will confirm the plan there.</p>
         <p>Is the bride getting ready at the same address? See <a href="/bridal-makeup-at-home-indore/">bridal makeup at home</a>, which includes draping.</p>
         <h2 class="h-sm" id="booking-tips-for-weddings-and-festivals">Booking tips for weddings and festivals</h2>
         <ul class="dot-list"><li><strong>Book 3–7 days in advance</strong> for wedding and festival dates. Those days fill up first.</li><li>Work backwards from the time you need to leave home, and include makeup time if you've booked it.</li><li>Our timings are 8 AM to 8 PM, all days.</li><li>Your WhatsApp message is a booking request. The appointment is confirmed once our team replies.</li></ul>
         <h2 class="h-sm" id="how-to-book">How to book</h2>
-        <ol class="step-list"><li>Add <strong>Saree Draping</strong> (and any other services) to your booking.</li><li>Enter your name, phone number, area in Indore, date and time.</li><li>In Additional Instructions, mention the draping style, number of people and the function time.</li><li>WhatsApp opens with your request – press Send.</li><li>Our team replies to confirm your slot.</li></ol>
+        <ol class="step-list"><li>Add <strong>Saree Draping</strong> (and any other services) to your booking.</li><li>Tap <strong>Book Now</strong> and enter your name. The address is optional.</li><li>WhatsApp opens with your request – press Send.</li><li>Tell us the date, function time, draping style and number of people in the chat.</li><li>Our team replies to confirm your slot.</li></ol>
         <p>We cover homes across Indore, from Vijay Nagar and Palasia to Bhawarkuan, Rau and Annapurna – see all <a href="/areas-we-serve-indore/">areas we serve</a>. Prices for every service are on our <a href="/home-salon-price-list-indore/">full price list</a>.</p>
       </div>
     </section>
@@ -358,7 +358,7 @@
         </details>
         <details class="faq-item">
           <summary>Kya ek hi visit mein ghar ki sabhi ladies ki saree drape ho sakti hai?</summary>
-          <p>Mention the number of people in Additional Instructions when you book, and our team will confirm on WhatsApp.</p>
+          <p>Tell us the number of people on WhatsApp when you book, and our team will confirm.</p>
         </details>
       </div>
     </section>
@@ -503,27 +503,8 @@
             <p class="field-error" id="bf-name-err"></p>
           </div>
           <div class="field">
-            <label for="bf-phone">Mobile Number <span class="req" aria-hidden="true">*</span></label>
-            <input id="bf-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="14" placeholder="10-digit mobile number" aria-describedby="bf-phone-err">
-            <p class="field-error" id="bf-phone-err"></p>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="bf-date">Preferred Date <span class="req" aria-hidden="true">*</span></label>
-              <input id="bf-date" name="date" type="date" required aria-describedby="bf-date-err">
-              <p class="field-error" id="bf-date-err"></p>
-            </div>
-            <div class="field">
-              <label for="bf-time">Preferred Time <span class="req" aria-hidden="true">*</span></label>
-              <select id="bf-time" name="time" required aria-describedby="bf-time-err">
-                <option value="">Select time</option>
-              </select>
-              <p class="field-error" id="bf-time-err"></p>
-            </div>
-          </div>
-          <div class="field">
-            <label for="bf-area">Area / Locality in Indore <span class="req" aria-hidden="true">*</span></label>
-            <input id="bf-area" name="area" type="text" list="indore-areas" autocomplete="address-level3" required maxlength="80" placeholder="e.g. Vijay Nagar" aria-describedby="bf-area-err">
+            <label for="bf-address">Your Address <span class="optional">(optional)</span></label>
+            <input id="bf-address" name="address" type="text" list="indore-areas" autocomplete="street-address" maxlength="160" placeholder="House no., street, area">
             <datalist id="indore-areas">
             <option value="Vijay Nagar"></option>
             <option value="Palasia"></option>
@@ -549,15 +530,10 @@
             <option value="LIG Colony"></option>
             <option value="Tilak Nagar"></option>
             </datalist>
-            <p class="field-error" id="bf-area-err"></p>
-          </div>
-          <div class="field">
-            <label for="bf-notes">Additional Instructions <span class="optional">(optional)</span></label>
-            <textarea id="bf-notes" name="notes" rows="2" maxlength="300" placeholder="Landmark, skin sensitivity, etc."></textarea>
           </div>
           <p class="form-error js-form-error" role="alert"></p>
           <button type="submit" class="btn-wa btn-block"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg> Continue to WhatsApp</button>
-          <p class="fine-print">Opens WhatsApp with your booking request filled in. Your appointment is confirmed only after Ready2Glow replies.</p>
+          <p class="fine-print">Opens WhatsApp with your request filled in. We agree the date and time with you there. Your appointment is confirmed only after Ready2Glow replies.</p>
         </form>
       </div>
 

@@ -42,7 +42,7 @@ A written confirmation (a message with the date, time and services) protects bot
 ### 6. Share your details sensibly
 
 - Share your address only with the business you've booked, through its official number.
-- It's normal to give your name, phone number and locality. You shouldn't need to share anything more personal, like ID numbers or bank details, to book a beauty service.
+- It's normal to give your name, phone number and address. You shouldn't need to share anything more personal, like ID numbers or bank details, to book a beauty service.
 - If you're alone at home, it's fine to tell a family member about the booking.
 
 ### 7. Ask about the person who's coming
@@ -61,7 +61,7 @@ Ready2Glow is a home beauty service for women in Indore. Here's how we work:
 |---|---|
 | Single-use items | Fresh wax strips and spatulas for every customer, and used spatulas are never dipped back into the wax. A fresh cotton thread for every threading. Disposable items such as nail files are fresh for each customer. |
 | Sanitised tools | Metal tools are sanitised before every appointment. |
-| Products | The beautician brings the products, towels and disposable items. Mention allergies or sensitive skin in the booking form, and suitable products will be chosen. |
+| Products | The beautician brings the products, towels and disposable items. Mention allergies or sensitive skin on WhatsApp, and suitable products will be chosen. |
 | Clear prices | Every price is on our [published price list](/home-salon-price-list-indore/), and your estimated total is shown before you book. The final price is confirmed on WhatsApp. |
 | Written confirmation | You send your booking on WhatsApp, and the appointment is confirmed only when our team replies with your beautician and time – so you always have it in writing. See [how booking works](/blog/how-to-book-salon-at-home-indore/). |
 | Your details | The booking form doesn't send your details to our website's servers. They go into a WhatsApp message on your own phone and reach us only when you press Send. |
@@ -93,7 +93,7 @@ Yes. Ready2Glow is a home beauty service for women in Indore.
 
 ### What if I have sensitive skin or allergies?
 
-Mention it in the booking form's Additional Instructions. The beautician will choose suitable products and skip harsh steps.
+Mention it on WhatsApp when you book. The beautician will choose suitable products and skip harsh steps.
 
 ### Ghar pe waxing karwana safe hai kya?
 

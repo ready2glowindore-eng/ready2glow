@@ -86,7 +86,7 @@ If you'd rather not spread services out, the **Pre-Bridal Glow** package bundles
 - Final waxing about 1 week before
 - Manicure before mehendi
 - Gold facial 2–3 days before, never the same day
-- Any skin allergies noted in the booking form
+- Any skin allergies mentioned to us on WhatsApp
 - Bed or reclining chair, pillow and water ready for each home visit
 
 ## Plan your pre-bridal services at home

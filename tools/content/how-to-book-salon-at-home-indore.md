@@ -2,7 +2,7 @@
 slug: blog/how-to-book-salon-at-home-indore
 type: article
 title: How to Book a Salon at Home in Indore | Ready2Glow
-description: Book a beautician at home in Indore in 5 steps: pick services, choose a slot, send on WhatsApp. Plus what to keep ready before your appointment.
+description: Book a beautician at home in Indore in 5 steps: pick services, add your name, send on WhatsApp. Plus what to keep ready before your appointment.
 h1: How to Book a Salon at Home in Indore: A Step-by-Step Guide
 crumb: How to Book
 intro: Booking a beautician at home should take less time than the service itself. Here's exactly how it works with Ready2Glow, what to write so the beautician comes prepared, and how to get your room ready.
@@ -26,32 +26,31 @@ Your estimated total updates as you add services. You can [see every price befor
 
 **Tip:** your selection is saved in your browser while you move between pages, so you can add a facial from one page and waxing from another.
 
-## Step 2: Tap Book Now and fill in your details
+## Step 2: Tap Book Now and enter your name
 
-The booking form asks for:
+The booking form has only two boxes:
 
-- **Name** and **10-digit mobile number**
-- **Area or locality** in Indore (for example, Vijay Nagar, Scheme No. 78, Rajendra Nagar)
-- **Preferred date** – any day up to 90 days ahead
-- **Preferred time** – slots every 30 minutes between 8 AM and 8 PM
+- **Name**
+- **Address**, which is optional. You can fill it in now or send it on WhatsApp later.
 
-Check the [localities we cover](/areas-we-serve-indore/). If your area isn't listed, enter it anyway – our team will tell you on WhatsApp whether a beautician is available.
+Not sure we come to your area? Check the [localities we cover](/areas-we-serve-indore/). If yours isn't listed, ask on WhatsApp and our team will tell you whether a beautician is available.
 
-## Step 3: Use Additional Instructions well
+## Step 3: Send the message on WhatsApp
 
-This optional box makes a real difference. Mention:
+When you submit the form, WhatsApp opens with a ready message containing your name, services and estimated total. **Nothing is sent until you press Send in WhatsApp.**
 
+If WhatsApp doesn't open (some browsers block pop-ups), the page shows a button to open it again.
+
+## Step 4: Tell us your date, time and anything special
+
+Add these to the message before you send it, or write them in the chat afterwards:
+
+- **Date and time:** we work 8 AM to 8 PM, all days. A second choice helps.
 - **Skin or health notes:** sensitive skin, acne, allergies to any product, recent skin treatment
 - **Number of people:** if your mother or sister is also booking, list who gets what
 - **Occasion and deadline:** "wedding function at 7 PM, need to be ready by 5:30"
 - **Preferences:** a particular brow shape or nail colour, or that you'd like your own makeup products used
 - **Directions:** landmark, gate number, tower and floor
-
-## Step 4: Send the message on WhatsApp
-
-When you submit the form, WhatsApp opens with a ready message containing your details, services, estimated total, date and time. **Nothing is sent until you press Send in WhatsApp.**
-
-If WhatsApp doesn't open (some browsers block pop-ups), the page shows a button to open it again.
 
 ## Step 5: Wait for confirmation
 
@@ -80,7 +79,7 @@ A few more tips:
 
 - **Weddings and festival dates:** book 3–7 days in advance.
 - **Other makeup bookings:** 1–2 days' notice is usually enough.
-- **Regular services** like cleanup, waxing, threading or mani-pedi: pick your preferred date and time, and our team will confirm availability on WhatsApp.
+- **Regular services** like cleanup, waxing, threading or mani-pedi: send your preferred date and time on WhatsApp, and our team will confirm availability.
 
 ## Payment, changes and the final price
 
@@ -104,12 +103,12 @@ No. It's a request. Your appointment is confirmed only after our team replies to
 
 ### Can I book services for two or three people in one visit?
 
-Yes. Add the services for each person and mention the number of people in Additional Instructions.
+Yes. Add the services for each person and tell us the number of people on WhatsApp.
 
 ### Is my phone number stored on your website?
 
-No. The details you enter are placed into a WhatsApp message on your own device. They're shared with us only if you press Send.
+No. The booking form doesn't ask for it. We see your number only when you send us a WhatsApp message.
 
 ### Ghar pe parlour wali ko kaise bulaye?
 
-Pick your services on ready2glow.in, fill in your area and time, and send the ready-made WhatsApp message. Our team confirms the beautician and slot on WhatsApp.
+Pick your services on ready2glow.in, enter your name, and send the ready-made WhatsApp message. Our team fixes the time and confirms the beautician on WhatsApp.

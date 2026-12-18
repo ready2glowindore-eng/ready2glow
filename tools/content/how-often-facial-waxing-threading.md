@@ -36,7 +36,7 @@ published: 2026-11-14
 
 - **20s:** a cleanup every 3–4 weeks is usually enough. Add a facial before events.
 - **30s and 40s:** many women move to a monthly facial because skin tends to look duller and drier. A Fruit Facial (about 60 minutes) is gentle for regular use.
-- **Any age with sensitive or acne-prone skin:** keep it simple and mention it in your booking notes. For active acne or a skin condition, follow your dermatologist's advice on frequency.
+- **Any age with sensitive or acne-prone skin:** keep it simple and mention it on WhatsApp when you book. For active acne or a skin condition, follow your dermatologist's advice on frequency.
 
 Not sure whether you need a cleanup or a facial? Read [cleanup vs facial: what's the difference](/blog/cleanup-vs-facial/), or see [facial and cleanup prices](/facial-cleanup-at-home-indore/).
 
