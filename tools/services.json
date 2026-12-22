@@ -1389,7 +1389,6 @@
         "half-legs-waxing-honey"
       ],
       "image": "upper-lip-threading.jpg",
-      "featured": true,
       "photos": [
         "upper-lip-threading.jpg",
         "underarms-waxing.jpg",
@@ -1467,7 +1466,6 @@
         "eyebrow-upper-lip-threading"
       ],
       "image": "full-body-waxing.jpg",
-      "featured": true,
       "photos": [
         "full-body-waxing.jpg",
         "cleanup.jpg",
@@ -1526,7 +1524,6 @@
         "heel-peel"
       ],
       "image": "blog-winter-moisturise.jpg",
-      "featured": true,
       "photos": [
         "blog-winter-moisturise.jpg",
         "head-massage.jpg",
@@ -1642,7 +1639,6 @@
       ],
       "image": "promo-party.jpg",
       "note": "For 3 people at one address. Book 3–7 days ahead for wedding dates.",
-      "featured": true,
       "photos": [
         "party-makeup.jpg",
         "promo-party.jpg",
@@ -1688,7 +1684,8 @@
         "facial-massage.jpg",
         "hair-styling.jpg",
         "gel-polish.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "offer-weekend-relax",
@@ -1708,7 +1705,8 @@
         "head-massage.jpg",
         "back-massage.jpg",
         "pedicure.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "offer-hair-rescue",
@@ -1765,7 +1763,8 @@
         "hair-colour.jpg",
         "head-massage.jpg",
         "pedicure.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "offer-mother-daughter",
@@ -1798,7 +1797,8 @@
         "fruit-facial.jpg",
         "cleanup.jpg",
         "eyebrow-threading.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "offer-colour-care",
