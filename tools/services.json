@@ -1,5 +1,5 @@
 {
-  "_readme": "Ready2Glow service menu – the single source of truth for every service, price and package. Edit here, then run: python3 tools/build_pages.py. Items with 'variants' get a type selector (e.g. Honey / Rica / Chocolate). Ids must stay unique and stable – old bookings and blog pages refer to them.",
+  "_readme": "Ready2Glow service menu – the single source of truth for every service, price and package. Edit here, then run: python3 tools/build_pages.py. Items with 'variants' get a type selector (e.g. Honey / Rica / Chocolate). Ids must stay unique and stable – old bookings and blog pages refer to them. 'home_order' sets the order of photo cards in the home page service grid (the first 12 show before View All); photo services not listed follow at the end.",
   "home_popular": [
     "cleanup",
     "full-arms-waxing",
@@ -7,6 +7,33 @@
     "pedicure",
     "fruit-facial",
     "hair-spa"
+  ],
+  "home_order": [
+    "cleanup",
+    "full-arms-waxing",
+    "eyebrow-threading",
+    "pedicure",
+    "hair-spa",
+    "party-makeup",
+    "d-tan",
+    "body-polishing",
+    "gel-polish-hands",
+    "mehndi-both-hands",
+    "bridal-makeup",
+    "full-body-waxing",
+    "gold-facial",
+    "full-legs-waxing",
+    "upper-lip-threading",
+    "manicure",
+    "hair-cut",
+    "saree-draping",
+    "fruit-facial",
+    "underarms-waxing",
+    "spa-pedicure",
+    "nail-art",
+    "head-massage",
+    "bleach-face-neck",
+    "face-threading"
   ],
   "categories": [
     {

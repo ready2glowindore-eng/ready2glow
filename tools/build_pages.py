@@ -897,7 +897,11 @@ def gen_block(text, name, content):
 
 def home_services_block():
     photo = [it for it in ITEMS if it.get("image") and img_exists(it["image"])]
-    cats_with = [c for c in CATS if any(it["cat"] == c["id"] for it in photo)]
+    # Curated order (services.json "home_order"): variety and popular services first, the rest after
+    rank = {i: n for n, i in enumerate(SERVICES.get("home_order", []))}
+    photo.sort(key=lambda it: rank.get(it["id"], len(rank)))
+    first_seen = [it["cat"] for it in photo]
+    cats_with = sorted((c for c in CATS if c["id"] in first_seen), key=lambda c: first_seen.index(c["id"]))
     chips = "\n".join(f'          <button type="button" class="chip" data-filter="{c["id"]}" aria-pressed="false">{E(c["name"])}</button>' for c in cats_with)
     cards_html = "\n".join(render_card(it, n, extra=n >= 12) for n, it in enumerate(photo))
     total = len(ITEMS) + len(PACKAGES)
