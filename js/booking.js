@@ -643,3 +643,39 @@
     });
   });
 })();
+
+/* Home page combo offers: on phones the cards sit in a swipe row; move it
+   to the next card every few seconds. Stops for good once the visitor
+   touches or swipes the row, or opens a card, and only runs while the row is on screen. */
+(function () {
+  var row = document.querySelector('.section-offers .offer-grid');
+  if (!row || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var DELAY = 3500, timer = null, visible = false, stopped = false;
+
+  function cards() { return row.querySelectorAll('.offer-card'); }
+  function scrollable() { return row.scrollWidth > row.clientWidth + 4; }
+  function next() {
+    if (stopped || !visible || document.hidden || !scrollable()) return;
+    var list = cards(), box = row.getBoundingClientRect(), mid = box.left + box.width / 2, cur = 0, best = Infinity;
+    for (var i = 0; i < list.length; i++) {             // the card nearest the middle is the one showing
+      var r = list[i].getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+      if (d < best) { best = d; cur = i; }
+    }
+    var nxt = list[(cur + 1) % list.length].getBoundingClientRect();
+    var target = cur + 1 >= list.length ? 0 : row.scrollLeft + (nxt.left + nxt.width / 2) - mid;   // centre the next card, or go back to the first
+    row.scrollTo({ left: target, behavior: 'smooth' });
+  }
+  function start() { if (!timer && !stopped) timer = setInterval(next, DELAY); }
+  function stop() { stopped = true; clearInterval(timer); timer = null; }
+
+  ['touchstart', 'pointerdown', 'wheel', 'focusin'].forEach(function (ev) {
+    row.addEventListener(ev, stop, { passive: true });
+  });
+  row.addEventListener('toggle', stop, true);   // a "What's included" panel was opened
+
+  new IntersectionObserver(function (entries) {
+    visible = entries[0].isIntersecting;
+    if (visible) start(); else { clearInterval(timer); timer = null; }
+  }, { threshold: 0.5 }).observe(row);
+})();
